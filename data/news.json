@@ -4,10 +4,10 @@
     "status": "published",
     "publishFrom": null,
     "publishUntil": null,
-    "category": "turniere",
+    "category": "resort",
     "categoryLabel": {
-      "de": "Turniere & Events",
-      "en": "Tournaments & Events"
+      "de": "Neues aus dem Golfresort",
+      "en": "Golfresort News"
     },
     "featured": false,
     "date": "2026-12-05",
