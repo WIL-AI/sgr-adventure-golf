@@ -14,11 +14,11 @@
     "note": "VIP Carts auf Nachfrage gestattet."
   },
   "courseStatus": {
-    "status": "closed",
-    "course": "Witterungsbedingt gesperrt",
+    "status": "open",
+    "course": "geöffnet",
     "greens": "Sommergrüns",
     "note": ""
   },
-  "lastUpdated": "2026-12-07T06:44:36.212Z",
+  "lastUpdated": "2026-12-11T07:39:05.348Z",
   "updatedBy": "Admin Studio"
 }
