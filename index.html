@@ -13,7 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="home.css?v=1793200000000">
+    <link rel="stylesheet" href="home.css?v=2026121601">
 
     
     <!-- Canonical Domain Routing: Ensure all traffic and admin sessions run on wissmannshof.golf -->
@@ -158,6 +158,20 @@
                 <span class="hero-opening-label" data-i18n="heroOpeningLabel">Aktuelle Öffnungszeit:</span>
                 <strong class="hero-opening-time" id="hero-opening-time">9 – 15 Uhr</strong>
             </div>
+            <script>
+                (function(){
+                    var el = document.getElementById('hero-opening-time');
+                    if (!el) return;
+                    var d = new Date();
+                    var pad = function(n){ return String(n).padStart(2, '0'); };
+                    var iso = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+                    if (iso >= '2026-12-24' && iso <= '2027-01-03') {
+                        el.textContent = '24.12.–03.01. nicht besetzt';
+                    } else if ((iso >= '2026-12-15' && iso <= '2026-12-23') || (iso >= '2027-01-04' && iso <= '2027-01-15')) {
+                        el.textContent = '10 – 14 Uhr';
+                    }
+                })();
+            </script>
             <div class="container hero-container">
                 <!-- Weihnachtskugel für Gutscheine (Automatisches Ausblenden ab 25.12.) -->
                 <a href="gutscheine.html" id="hero-xmas-bauble" class="hero-xmas-bauble" aria-label="Weihnachtsgutscheine verschenken - Das passende Geschenk">
@@ -257,7 +271,7 @@
                     <!-- Wettspielkalender -->
                     <div class="status-item-card">
                         <span class="status-title" data-i18n="calendarTitle">Wettspielkalender</span>
-                        <a href="https://www.wissmannshof.de/wp-content/uploads/2026/05/2026-Wettspielkalender-SGR-WIHO.pdf" target="_blank" class="status-link-btn" data-i18n="calendarLink">Kalender 2026 ↗</a>
+                        <span class="status-info-gold" data-i18n="calendarNotice">Wir arbeiten aktuell am Kalender 2027, den wir Ende Januar 2027 veröffentlichen werden.</span>
                     </div>
 
                     <!-- Restaurant & Wochenkarte -->
@@ -671,8 +685,8 @@
 
     <!-- Scripts -->
     <script src="news-data.js?v=1792840000000"></script>
-    <script src="status-data.js?v=1793085200000"></script>
-    <script src="home.js?v=1793085200000"></script>
+    <script src="status-data.js?v=2026121601"></script>
+    <script src="home.js?v=2026121601"></script>
     <script src="cookie-consent.js?v=1790864300000"></script>
     <!-- Datenschutzkonformer SGR Live-Analytics Tracker -->
     <script src="analytics-tracker.js?v=1790864300000" defer></script>

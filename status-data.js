@@ -3,11 +3,56 @@
  * Manages daily live status for Opening Hours, Trolleys, Carts, and Course Status.
  */
 
+function getBerlinDateISO(dateObj) {
+    const d = dateObj instanceof Date ? dateObj : new Date();
+    try {
+        return new Intl.DateTimeFormat('en-CA', {
+            timeZone: 'Europe/Berlin',
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+        }).format(d);
+    } catch (e) {
+        const pad = n => String(n).padStart(2, '0');
+        return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    }
+}
+
 function getSeasonalOpeningHours(dateObj, lang = 'de') {
     const d = dateObj instanceof Date ? dateObj : new Date();
     const month = d.getMonth(); // 0 = Jan, 1 = Feb, 2 = Mar, 3 = Apr ... 9 = Oct, 10 = Nov, 11 = Dec
     const day = d.getDate();
     const isEn = (lang === 'en');
+    const iso = getBerlinDateISO(d);
+
+    // Zeitgesteuerte Winter- & Feiertagsregelung:
+    // 15.12.2026 – 23.12.2026: reduzierte Zeiten (10–14 Uhr), Hinweis auf Schließzeit 24.12.–03.01.
+    if (iso >= '2026-12-15' && iso <= '2026-12-23') {
+        return {
+            short: isEn ? '10:00 – 14:00' : '10 – 14 Uhr',
+            daily: isEn
+                ? '10:00 – 14:00 · Closed Dec 24 – Jan 3 (urgent: please contact our telephone assistant)'
+                : '10:00 – 14:00 Uhr · 24.12.–03.01. nicht besetzt (dringend: kontaktieren Sie unsere Telefonassistentin)'
+        };
+    }
+    // 24.12.2026 – einschl. 03.01.2027: Service Center nicht besetzt
+    if (iso >= '2026-12-24' && iso <= '2027-01-03') {
+        return {
+            short: isEn ? 'Closed (Dec 24 – Jan 3)' : '24.12.–03.01. nicht besetzt',
+            daily: isEn
+                ? 'Closed Dec 24 – Jan 3 (urgent: please contact our telephone assistant)'
+                : '24.12.–03.01. nicht besetzt (dringend: kontaktieren Sie unsere Telefonassistentin)'
+        };
+    }
+    // 04.01.2027 – einschl. 15.01.2027: reduzierte Zeiten (10–14 Uhr), ab 16.01. wieder regulär
+    if (iso >= '2027-01-04' && iso <= '2027-01-15') {
+        return {
+            short: isEn ? '10:00 – 14:00' : '10 – 14 Uhr',
+            daily: isEn
+                ? '10:00 – 14:00 until Jan 15 (urgent: please contact our telephone assistant)'
+                : '10:00 – 14:00 Uhr bis 15.01. (dringend: kontaktieren Sie unsere Telefonassistentin)'
+        };
+    }
 
     // 1. November bis Ende Februar (28./29. Februar): 9 – 15 Uhr
     if (month === 10 || month === 11 || month === 0 || month === 1) {

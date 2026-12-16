@@ -72,7 +72,7 @@
             courseStatusTitle: 'Platzstatus',
             courseStatusVal: '<span class="status-dot-green"></span> geöffnet',
             calendarTitle: 'Wettspielkalender',
-            calendarLink: 'Kalender 2026 ↗',
+            calendarNotice: 'Wir arbeiten aktuell am Kalender 2027, den wir Ende Januar 2027 veröffentlichen werden.',
             restaurantTitle: 'Restaurant',
             restaurantVal: 'Tisch reservieren',
             menuLink: 'Wochenkarte ↗',
@@ -234,7 +234,7 @@
             courseStatusTitle: 'Course Status',
             courseStatusVal: '<span class="status-dot-green"></span> open',
             calendarTitle: 'Tournament Calendar',
-            calendarLink: 'Calendar 2026 ↗',
+            calendarNotice: 'We are currently working on the 2027 calendar, which we will publish at the end of January 2027.',
             restaurantTitle: 'Restaurant',
             restaurantVal: 'Book a Table',
             menuLink: 'Weekly Menu ↗',
@@ -449,17 +449,21 @@
         // Ensure Hero seasonal opening hours are always up-to-date
         const heroOpeningTimeEl = document.getElementById('hero-opening-time');
         if (heroOpeningTimeEl) {
-            const d = new Date();
-            const m = d.getMonth();
-            const day = d.getDate();
-            const isEn = (lang === 'en');
-            let timeStr = isEn ? '08:00 – 18:00' : '8 – 18 Uhr';
-            if (m === 10 || m === 11 || m === 0 || m === 1) {
-                timeStr = isEn ? '09:00 – 15:00' : '9 – 15 Uhr';
-            } else if (m === 2 || (m === 9 && day >= 16)) {
-                timeStr = isEn ? '09:00 – 17:00' : '9 – 17 Uhr';
+            if (typeof getSeasonalOpeningHours === 'function') {
+                heroOpeningTimeEl.textContent = getSeasonalOpeningHours(new Date(), lang).short;
+            } else {
+                const d = new Date();
+                const m = d.getMonth();
+                const day = d.getDate();
+                const isEn = (lang === 'en');
+                let timeStr = isEn ? '08:00 – 18:00' : '8 – 18 Uhr';
+                if (m === 10 || m === 11 || m === 0 || m === 1) {
+                    timeStr = isEn ? '09:00 – 15:00' : '9 – 15 Uhr';
+                } else if (m === 2 || (m === 9 && day >= 16)) {
+                    timeStr = isEn ? '09:00 – 17:00' : '9 – 17 Uhr';
+                }
+                heroOpeningTimeEl.textContent = timeStr;
             }
-            heroOpeningTimeEl.textContent = timeStr;
         }
 
         // Render dynamic news ticker in active language

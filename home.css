@@ -1159,6 +1159,14 @@ img {
     text-decoration: underline;
 }
 
+.status-info-gold {
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--color-gold);
+    margin-top: 4px;
+}
+
 /* ==========================================================================
    Schnellzugriffe (Quick 4-Grid)
    ========================================================================== */
