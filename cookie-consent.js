@@ -38,11 +38,67 @@
         }
     }
 
+    const CONSENT_I18N = {
+        de: {
+            mapTitle: 'Interaktive Karte deaktiviert',
+            mapText: 'Zum Schutz Ihrer Privatsphäre (§ 25 TDDDG / DSGVO) wird Google Maps erst nach Ihrer Zustimmung geladen.',
+            mapBtn: '🗺️ Karte laden & anzeigen',
+            mapNotice: 'Dabei werden Daten an Google (USA) übertragen.',
+            privacyLink: 'Datenschutzerklärung',
+            imprintLink: 'Impressum',
+            bannerTitle: 'Privatsphäre-Einstellungen',
+            bannerText: 'Wir setzen technisch notwendige Funktionen ein. Externe Medien (wie <strong>Google Maps</strong>) laden wir gemäß <strong>§ 25 TDDDG</strong> erst nach Ihrer Einwilligung, um Ihre Privatsphäre zu schützen.',
+            btnAll: 'Alle akzeptieren',
+            btnEssential: 'Nur essenzielle'
+        },
+        en: {
+            mapTitle: 'Interactive Map Disabled',
+            mapText: 'To protect your privacy (§ 25 TDDDG / GDPR), Google Maps is only loaded after your consent.',
+            mapBtn: '🗺️ Load & Show Map',
+            mapNotice: 'Data will be transmitted to Google (USA).',
+            privacyLink: 'Privacy Policy',
+            imprintLink: 'Imprint',
+            bannerTitle: 'Privacy Settings',
+            bannerText: 'We use technically necessary functions. External media (such as <strong>Google Maps</strong>) are only loaded after your consent in accordance with <strong>§ 25 TDDDG</strong>.',
+            btnAll: 'Accept All',
+            btnEssential: 'Essential Only'
+        },
+        nl: {
+            mapTitle: 'Interactieve kaart uitgeschakeld',
+            mapText: 'Om uw privacy te beschermen (§ 25 TDDDG / AVG) wordt Google Maps pas geladen na uw toestemming.',
+            mapBtn: '🗺️ Kaart laden & tonen',
+            mapNotice: 'Hierbij worden gegevens naar Google (VS) verzonden.',
+            privacyLink: 'Privacyverklaring',
+            imprintLink: 'Colofon',
+            bannerTitle: 'Privacy-instellingen',
+            bannerText: 'Wij gebruiken technisch noodzakelijke functies. Externe media (zoals <strong>Google Maps</strong>) laden wij conform <strong>§ 25 TDDDG</strong> pas na uw toestemming om uw privacy te beschermen.',
+            btnAll: 'Alles accepteren',
+            btnEssential: 'Alleen noodzakelijke'
+        }
+    };
+
+    function getConsentLang() {
+        try {
+            const urlLang = new URLSearchParams(window.location.search).get('lang');
+            if (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') return urlLang;
+            const docLang = document.documentElement.lang;
+            if (docLang === 'en' || docLang === 'nl' || docLang === 'de') return docLang;
+            const saved = localStorage.getItem('sgr_lang');
+            if (saved === 'en' || saved === 'nl' || saved === 'de') return saved;
+        } catch (e) {}
+        return 'de';
+    }
+
+    function getConsentDict() {
+        return CONSENT_I18N[getConsentLang()] || CONSENT_I18N.de;
+    }
+
     /* ----------------------------------------------------
        2-Click Google Maps Handler
     ---------------------------------------------------- */
     function init2ClickMaps() {
         const mapContainers = document.querySelectorAll('.google-map-wrap, .map-container-frame, .map-frame');
+        const t = getConsentDict();
         
         mapContainers.forEach(container => {
             const iframe = container.querySelector('iframe');
@@ -64,19 +120,19 @@
                         box-sizing: border-box;
                     ">
                         <div style="font-size: 2.2rem; margin-bottom: 10px;">📍</div>
-                        <h4 style="font-size: 1.15rem; font-weight: 700; color: #D4AF37; margin: 0 0 8px;">Interaktive Karte deaktiviert</h4>
+                        <h4 style="font-size: 1.15rem; font-weight: 700; color: #D4AF37; margin: 0 0 8px;">${t.mapTitle}</h4>
                         <p style="font-size: 0.88rem; max-width: 440px; color: rgba(255,255,255,0.85); line-height: 1.5; margin: 0 0 16px;">
-                            Zum Schutz Ihrer Privatsphäre (§ 25 TDDDG / DSGVO) wird Google Maps erst nach Ihrer Zustimmung geladen.
+                            ${t.mapText}
                         </p>
                         <button class="sgr-btn-load-map" style="
                             background: #D4AF37; color: #143324; border: none;
                             padding: 10px 20px; border-radius: 6px; font-weight: 700;
                             font-size: 0.88rem; cursor: pointer; transition: all 0.2s ease;
                         ">
-                            🗺️ Karte laden & anzeigen
+                            ${t.mapBtn}
                         </button>
                         <span style="font-size: 0.75rem; color: rgba(255,255,255,0.55); margin-top: 10px;">
-                            Dabei werden Daten an Google (USA) übertragen. <a href="datenschutz.html" style="color: #D4AF37; text-decoration: underline;">Datenschutzerklärung</a>
+                            ${t.mapNotice} <a href="datenschutz.html" style="color: #D4AF37; text-decoration: underline;">${t.privacyLink}</a>
                         </span>
                     </div>
                 `;
@@ -113,6 +169,7 @@
     ---------------------------------------------------- */
     function injectBanner() {
         if (document.getElementById('sgr-cookie-banner')) return;
+        const t = getConsentDict();
 
         const banner = document.createElement('div');
         banner.id = 'sgr-cookie-banner';
@@ -129,25 +186,25 @@
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;">
                 <div style="display: flex; align-items: center; gap: 10px;">
                     <span style="font-size: 1.5rem;">🛡️</span>
-                    <h3 style="margin: 0; font-size: 1.15rem; color: #143324; font-weight: 700;">Privatsphäre-Einstellungen</h3>
+                    <h3 style="margin: 0; font-size: 1.15rem; color: #143324; font-weight: 700;">${t.bannerTitle}</h3>
                 </div>
             </div>
             <p style="margin: 0; font-size: 0.88rem; color: #555; line-height: 1.55;">
-                Wir setzen technisch notwendige Funktionen ein. Externe Medien (wie <strong>Google Maps</strong>) laden wir gemäß <strong>§ 25 TDDDG</strong> erst nach Ihrer Einwilligung, um Ihre Privatsphäre zu schützen.
+                ${t.bannerText}
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
                 <button id="sgr-consent-all" style="
                     background: #143324; color: #FFFFFF; border: none; padding: 11px 18px;
                     border-radius: 6px; font-weight: 700; font-size: 0.86rem; cursor: pointer; flex: 1 1 auto;
-                ">Alle akzeptieren</button>
+                ">${t.btnAll}</button>
                 <button id="sgr-consent-essential" style="
                     background: #F4F6F5; color: #143324; border: 1px solid #D0D7D4; padding: 11px 18px;
                     border-radius: 6px; font-weight: 600; font-size: 0.86rem; cursor: pointer; flex: 1 1 auto;
-                ">Nur essenzielle</button>
+                ">${t.btnEssential}</button>
             </div>
             <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #EEE; padding-top: 10px; font-size: 0.78rem;">
-                <a href="datenschutz.html" style="color: #143324; text-decoration: underline;">Datenschutzerklärung</a>
-                <a href="impressum.html" style="color: #666; text-decoration: none;">Impressum</a>
+                <a href="datenschutz.html" style="color: #143324; text-decoration: underline;">${t.privacyLink}</a>
+                <a href="impressum.html" style="color: #666; text-decoration: none;">${t.imprintLink}</a>
             </div>
         `;
 

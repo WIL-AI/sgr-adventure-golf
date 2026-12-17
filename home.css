@@ -188,7 +188,7 @@ img {
 .main-nav {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 16px;
 }
 
 .nav-link {
@@ -197,6 +197,7 @@ img {
     color: var(--color-primary);
     padding: 6px 4px;
     position: relative;
+    white-space: nowrap;
 }
 
 .nav-link:hover, .nav-link.active {

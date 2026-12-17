@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
  Gut Wissmannshof - Golf Course & Interactive 18-Hole Guide Engine
  Bilingual Support (DE / EN), Interactive Hole Viewer, Lightbox
  ========================================================================== */
@@ -9,171 +9,189 @@ const HOLE_DATA = [
         id: 1,
         loop: 'blau',
         holeNumber: 1,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 1 – Der Auftakt', en: 'Hole 1 – The Opener' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 1 – Der Auftakt', en: 'Hole 1 – The Opener', nl: 'Hole 1 – De Opening' },
         par: 5,
         hcp: 3,
         tees: { white: 471, yellow: 459, blue: 448, red: 409 },
         image: 'assets/course_holes/blau_1.jpg',
         desc: {
             de: 'Ein meisterhaftes Par 5 zum Start mit weitem Blick über das nordhessische Hügelland. Ein solider Abschlag eröffnet gute Chancen auf ein sicheres Par.',
-            en: 'A masterful opening Par 5 with sweeping views across the rolling countryside. A solid tee shot opens up great opportunities for a safe Par.'
+            en: 'A masterful opening Par 5 with sweeping views across the rolling countryside. A solid tee shot opens up great opportunities for a safe Par.',
+            nl: 'Een meesterlijke openings-par 5 met weids uitzicht over het Noord-Hessische heuvellandschap. Een solide afslag biedt uitstekende kansen op een veilige par.'
         },
         protip: {
             de: 'Zielen Sie leicht rechts der Mitte, um den optimalen Winkel für den zweiten Schlag in Richtung Grün zu haben.',
-            en: 'Target slightly right of center to set up the ideal angle for your second shot towards the green.'
+            en: 'Target slightly right of center to set up the ideal angle for your second shot towards the green.',
+            nl: 'Richt iets rechts van het midden om de optimale hoek te creëren voor uw tweede slag richting de green.'
         }
     },
     {
         id: 2,
         loop: 'blau',
         holeNumber: 2,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 2 – Das sanfte Dogleg', en: 'Hole 2 – The Gentle Dogleg' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 2 – Das sanfte Dogleg', en: 'Hole 2 – The Gentle Dogleg', nl: 'Hole 2 – De Zachte Dogleg' },
         par: 4,
         hcp: 13,
         tees: { white: 328, yellow: 304, blue: 293, red: 278 },
         image: 'assets/course_holes/blau_2.jpg',
         desc: {
             de: 'Ein kürzeres Par 4, das Taktik vor Weite belohnt. Der Landebereich wird von Bunkern und dem Semirough geschützt.',
-            en: 'A shorter Par 4 that rewards strategy over distance. The landing area is framed by sand hazards and semi-rough.'
+            en: 'A shorter Par 4 that rewards strategy over distance. The landing area is framed by sand hazards and semi-rough.',
+            nl: 'Een kortere par 4 waarbij tactiek belangrijker is dan afstand. De landingszone wordt beschermd door bunkers en semi-rough.'
         },
         protip: {
             de: 'Ein langes Eisen oder Holz 3 vom Abschlag reicht völlig aus, um mit einem kurzen Wedge das Grün anzuspielen.',
-            en: 'A long iron or 3-wood off the tee is ideal to leave a comfortable short wedge into the putting surface.'
+            en: 'A long iron or 3-wood off the tee is ideal to leave a comfortable short wedge into the putting surface.',
+            nl: 'Een lang ijzer of houten 3 vanaf de tee volstaat om met een korte wedge de green aan te spelen.'
         }
     },
     {
         id: 3,
         loop: 'blau',
         holeNumber: 3,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 3 – Die Klippe', en: 'Hole 3 – The Ridge' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 3 – Die Klippe', en: 'Hole 3 – The Ridge', nl: 'Hole 3 – De Heuvelrug' },
         par: 4,
         hcp: 5,
         tees: { white: 425, yellow: 400, blue: 374, red: 355 },
         image: 'assets/course_holes/blau_3.jpg',
         desc: {
             de: 'Ein langes und anspruchsvolles Par 4. Hier ist ein kontrollierter, kraftvoller Abschlag gefragt.',
-            en: 'A demanding, long Par 4 requiring a powerful and controlled drive to reach the landing corridor.'
+            en: 'A demanding, long Par 4 requiring a powerful and controlled drive to reach the landing corridor.',
+            nl: 'Een lange en uitdagende par 4. Hier is een gecontroleerde, krachtige afslag vereist.'
         },
         protip: {
             de: 'Spielen Sie das Grün defensiv über die Mitte an, da die vorderen Bunker Schläge festhalten.',
-            en: 'Play defensively towards the center of the green to avoid the guarding front bunkers.'
+            en: 'Play defensively towards the center of the green to avoid the guarding front bunkers.',
+            nl: 'Speel de green defensief via het midden aan, want de voorste bunkers vangen korte slagen op.'
         }
     },
     {
         id: 4,
         loop: 'blau',
         holeNumber: 4,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 4 – Der Waldkorridor', en: 'Hole 4 – Forest Corridor' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 4 – Der Waldkorridor', en: 'Hole 4 – Forest Corridor', nl: 'Hole 4 – De Boscorridor' },
         par: 5,
         hcp: 11,
         tees: { white: 451, yellow: 441, blue: 434, red: 413 },
         image: 'assets/course_holes/blau_4.jpg',
         desc: {
             de: 'Ein strategisches Par 5 entlang sanfter Hügelkuppen mit herrlichem Panorama.',
-            en: 'A strategic Par 5 undulating along gentle ridges offering scenic views across the resort.'
+            en: 'A strategic Par 5 undulating along gentle ridges offering scenic views across the resort.',
+            nl: 'Een strategische par 5 langs glooiende heuveltoppen met een prachtig panorama.'
         },
         protip: {
             de: 'Legen Sie den zweiten Schlag clever ab, um einen vollen Schlag mit Spin auf die Fahne zu haben.',
-            en: 'Position your layup carefully to leave a full, spin-controlled wedge approach into the pin.'
+            en: 'Position your layup carefully to leave a full, spin-controlled wedge approach into the pin.',
+            nl: 'Leg uw tweede slag slim neer, zodat u een volle slag met spin naar de vlag overhoudt.'
         }
     },
     {
         id: 5,
         loop: 'blau',
         holeNumber: 5,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 5 – Das Präzisions-Par 3', en: 'Hole 5 – Precision Par 3' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 5 – Das Präzisions-Par 3', en: 'Hole 5 – Precision Par 3', nl: 'Hole 5 – De Precisie Par 3' },
         par: 3,
         hcp: 15,
         tees: { white: 138, yellow: 117, blue: 107, red: 99 },
         image: 'assets/course_holes/blau_5.jpg',
         desc: {
             de: 'Ein kurzes, feines Par 3. Die richtige Schlägerwahl entscheidet über den Birdie-Putt.',
-            en: 'A short, crisp Par 3 where precise club selection sets up great birdie opportunities.'
+            en: 'A short, crisp Par 3 where precise club selection sets up great birdie opportunities.',
+            nl: 'Een korte, verfijnde par 3. De juiste clubkeuze bepaalt uw kans op een birdie-putt.'
         },
         protip: {
             de: 'Achten Sie auf die Fahnenposition auf dem ondulierten Grün – die Mitte ist immer sicher.',
-            en: 'Observe the daily pin position closely on this tiered green; center green is always the safe play.'
+            en: 'Observe the daily pin position closely on this tiered green; center green is always the safe play.',
+            nl: 'Let goed op de vlagpositie op de golvende green – het midden is altijd een veilige keuze.'
         }
     },
     {
         id: 6,
         loop: 'blau',
         holeNumber: 6,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 6 – Schluchten-Schwung', en: 'Hole 6 – Gorge Swing' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 6 – Schluchten-Schwung', en: 'Hole 6 – Gorge Swing', nl: 'Hole 6 – Kloof-Swing' },
         par: 4,
         hcp: 7,
         tees: { white: 334, yellow: 310, blue: 283, red: 264 },
         image: 'assets/course_holes/blau_6.jpg',
         desc: {
             de: 'Ein flüssig geformtes Par 4, das Genauigkeit vom Abschlag bis zum Loch belohnt.',
-            en: 'A beautifully sculpted Par 4 rewarding precision from tee to green.'
+            en: 'A beautifully sculpted Par 4 rewarding precision from tee to green.',
+            nl: 'Een vloeiend gevormde par 4 die nauwkeurigheid van afslag tot hole beloont.'
         },
         protip: {
             de: 'Vermeiden Sie das seitliche Rough rechts – der linke Fairwaybereich eröffnet den besten Anspielwinkel.',
-            en: 'Steer clear of the rough on the right; the left fairway section opens the cleanest angle to the pin.'
+            en: 'Steer clear of the rough on the right; the left fairway section opens the cleanest angle to the pin.',
+            nl: 'Vermijd de rough aan de rechterkant – de linkerzijde van de fairway biedt de beste aanvalshoek.'
         }
     },
     {
         id: 7,
         loop: 'blau',
         holeNumber: 7,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 7 – Das Tannen-Par 3', en: 'Hole 7 – Pine Par 3' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 7 – Das Tannen-Par 3', en: 'Hole 7 – Pine Par 3', nl: 'Hole 7 – De Dennen Par 3' },
         par: 3,
         hcp: 9,
         tees: { white: 185, yellow: 173, blue: 137, red: 127 },
         image: 'assets/course_holes/blau_7.webp',
         desc: {
             de: 'Ein knackiges Par 3 über 170 Meter von Gelb. Gut verteidigt durch Bunker und Geländeondulationen.',
-            en: 'A testing Par 3 playing over 170 meters from yellow tees, well defended by sand traps.'
+            en: 'A testing Par 3 playing over 170 meters from yellow tees, well defended by sand traps.',
+            nl: 'Een stevige par 3 van meer dan 170 meter vanaf geel, goed verdedigd door bunkers en glooiingen.'
         },
         protip: {
             de: 'Nehmen Sie im Zweifel einen Schläger mehr, um die vordere Bunkerkante sicher zu überwinden.',
-            en: 'Take one club extra to comfortably clear the front bunker edges.'
+            en: 'Take one club extra to comfortably clear the front bunker edges.',
+            nl: 'Neem bij twijfel één club extra om de voorste bunkerrand veilig te overbruggen.'
         }
     },
     {
         id: 8,
         loop: 'blau',
         holeNumber: 8,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 8 – Eichenallee', en: 'Hole 8 – Oak Avenue' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 8 – Eichenallee', en: 'Hole 8 – Oak Avenue', nl: 'Hole 8 – Eikenlaan' },
         par: 4,
         hcp: 17,
         tees: { white: 284, yellow: 261, blue: 236, red: 227 },
         image: 'assets/course_holes/blau_8.jpg',
         desc: {
             de: 'Ein kurzes Par 4 mit Birdie-Potenzial. Longhitter können das Grün direkt attackieren.',
-            en: 'A short, sporty Par 4 with great birdie potential. Long hitters can challenge the green directly.'
+            en: 'A short, sporty Par 4 with great birdie potential. Long hitters can challenge the green directly.',
+            nl: 'Een korte par 4 met birdie-potentieel. Longhitters kunnen de green direct aanvallen.'
         },
         protip: {
             de: 'Ein defensiver Schlag mit dem Eisen in die Fairwaymitte lässt ein einfaches Wedge zur Fahne.',
-            en: 'A controlled iron to the fairway center leaves an easy wedge for a tap-in chance.'
+            en: 'A controlled iron to the fairway center leaves an easy wedge for a tap-in chance.',
+            nl: 'Een gecontroleerd ijzer naar het midden van de fairway laat een eenvoudige wedge naar de vlag over.'
         }
     },
     {
         id: 9,
         loop: 'blau',
         holeNumber: 9,
-        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)' },
-        name: { de: 'Bahn 9 – Heimkehr zum Gutshof', en: 'Hole 9 – Manor Homecoming' },
+        loopName: { de: 'Kurs Blau (Hole 1–9)', en: 'Course Blue (Hole 1–9)', nl: 'Baan Blauw (Hole 1–9)' },
+        name: { de: 'Bahn 9 – Heimkehr zum Gutshof', en: 'Hole 9 – Manor Homecoming', nl: 'Hole 9 – Terug naar de Hoeve' },
         par: 4,
         hcp: 1,
         tees: { white: 371, yellow: 342, blue: 316, red: 291 },
         image: 'assets/course_holes/blau_9.webp',
         desc: {
             de: 'Die schwerste Bahn auf Kurs Blau (HCP 1). Ein anspruchsvolles Finish der ersten Neun vor dem Clubhaus.',
-            en: 'The handicap 1 challenge on Course Blue. A demanding and rewarding finish of the front nine.'
+            en: 'The handicap 1 challenge on Course Blue. A demanding and rewarding finish of the front nine.',
+            nl: 'De moeilijkste hole van Baan Blauw (HCP 1). Een uitdagende finale van de eerste negen voor het clubhuis.'
         },
         protip: {
             de: 'Spielen Sie hier auf Nummer sicher: Mitte Fairway, Mitte Grün – ein Par fühlt sich hier wie ein Birdie an!',
-            en: 'Play for position: center fairway, center green – a Par on Hole 9 feels like a Birdie!'
+            en: 'Play for position: center fairway, center green – a Par on Hole 9 feels like a Birdie!',
+            nl: 'Speel hier op zeker: midden fairway, midden green – een par voelt hier als een birdie!'
         }
     },
 
@@ -183,19 +201,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 10,
         loopHoleNumber: 1,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 10 (Gelb 1) – Der Neustart', en: 'Hole 10 (Yellow 1) – The Restart' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 10 (Gelb 1) – Der Neustart', en: 'Hole 10 (Yellow 1) – The Restart', nl: 'Hole 10 (Geel 1) – De Herstart' },
         par: 4,
         hcp: 4,
         tees: { white: 406, yellow: 358, blue: 326, red: 299 },
         image: 'assets/course_holes/gelb_1.jpg',
         desc: {
             de: 'Ein starker Auftakt in die zweiten Neun über 358 Meter von Gelb mit HCP 4.',
-            en: 'A formidable start to the back nine measuring 358 meters from yellow tees with handicap 4.'
+            en: 'A formidable start to the back nine measuring 358 meters from yellow tees with handicap 4.',
+            nl: 'Een krachtige start van de tweede negen over 358 meter vanaf geel met HCP 4.'
         },
         protip: {
             de: 'Ein langer Drive auf die rechte Fairwayhälfte eröffnet den besten Blick auf das leicht erhöhte Grün.',
-            en: 'A strong drive down the right half of the fairway opens up the clearest line to the green.'
+            en: 'A strong drive down the right half of the fairway opens up the clearest line to the green.',
+            nl: 'Een lange drive naar de rechterhelft van de fairway biedt het beste zicht op de licht verhoogde green.'
         }
     },
     {
@@ -203,19 +223,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 11,
         loopHoleNumber: 2,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 11 (Gelb 2) – Präzisions-Challenge', en: 'Hole 11 (Yellow 2) – Precision Challenge' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 11 (Gelb 2) – Präzisions-Challenge', en: 'Hole 11 (Yellow 2) – Precision Challenge', nl: 'Hole 11 (Geel 2) – Precisie-Uitdaging' },
         par: 4,
         hcp: 6,
         tees: { white: 318, yellow: 303, blue: 285, red: 260 },
         image: 'assets/course_holes/gelb_2.jpg',
         desc: {
             de: 'Ein tückisches Par 4 mit anspruchsvoll verteidigter Grünzone.',
-            en: 'A tactical Par 4 demanding high accuracy on the approach into a well-bunkered green.'
+            en: 'A tactical Par 4 demanding high accuracy on the approach into a well-bunkered green.',
+            nl: 'Een listige par 4 met een uitdagend verdedigde greenzone.'
         },
         protip: {
             de: 'Spielen Sie den Abschlag kontrolliert und vertrauen Sie auf Ihr kurzes Spiel.',
-            en: 'Keep your tee shot under control and trust your short game into the pin.'
+            en: 'Keep your tee shot under control and trust your short game into the pin.',
+            nl: 'Speel uw afslag gecontroleerd en vertrouw op uw korte spel richting de vlag.'
         }
     },
     {
@@ -223,19 +245,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 12,
         loopHoleNumber: 3,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 12 (Gelb 3) – Das Schuss-Par 3', en: 'Hole 12 (Yellow 3) – The Shoot Par 3' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 12 (Gelb 3) – Das Schuss-Par 3', en: 'Hole 12 (Yellow 3) – The Shoot Par 3', nl: 'Hole 12 (Geel 3) – De Schot Par 3' },
         par: 3,
         hcp: 14,
         tees: { white: 142, yellow: 135, blue: 128, red: 106 },
         image: 'assets/course_holes/gelb_3.jpg',
         desc: {
             de: 'Ein attraktives Par 3 mit 135 Metern von Gelb – präzises Eisen gefragt!',
-            en: 'An attractive Par 3 playing 135 meters from yellow tees – pure iron precision.'
+            en: 'An attractive Par 3 playing 135 meters from yellow tees – pure iron precision.',
+            nl: 'Een aantrekkelijke par 3 van 135 meter vanaf geel – een nauwkeurig ijzer is vereist!'
         },
         protip: {
             de: 'Zielen Sie auf das Grünzentrum, um den Ball sicher zum Putt zu positionieren.',
-            en: 'Aim for the center of the green to guarantee an easy two-putt Par.'
+            en: 'Aim for the center of the green to guarantee an easy two-putt Par.',
+            nl: 'Richt op het midden van de green om de bal veilig in putt-positie te leggen.'
         }
     },
     {
@@ -243,19 +267,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 13,
         loopHoleNumber: 4,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 13 (Gelb 4) – Das Weiten-Par 5', en: 'Hole 13 (Yellow 4) – The Long Par 5' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 13 (Gelb 4) – Das Weiten-Par 5', en: 'Hole 13 (Yellow 4) – The Long Par 5', nl: 'Hole 13 (Geel 4) – De Lange Par 5' },
         par: 5,
         hcp: 10,
         tees: { white: 493, yellow: 474, blue: 455, red: 428 },
         image: 'assets/course_holes/gelb_4.jpg',
         desc: {
             de: 'Ein großartiges Par 5 mit 474 Metern von Gelb entlang sanft geschwungener Fairways.',
-            en: 'A great Par 5 stretching 474 meters from yellow tees along rolling fairways.'
+            en: 'A great Par 5 stretching 474 meters from yellow tees along rolling fairways.',
+            nl: 'Een geweldige par 5 van 474 meter vanaf geel langs zacht glooiende fairways.'
         },
         protip: {
             de: 'Teilen Sie die Bahn in drei komfortable Schläge ein, um das Par souverän zu sichern.',
-            en: 'Divide the hole into three controlled shots to secure your regulation Par.'
+            en: 'Divide the hole into three controlled shots to secure your regulation Par.',
+            nl: 'Verdeel de hole in drie comfortabele slagen om uw par overtuigend veilig te stellen.'
         }
     },
     {
@@ -263,19 +289,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 14,
         loopHoleNumber: 5,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 14 (Gelb 5) – Das Insel-Gefühl', en: 'Hole 14 (Yellow 5) – Island Feeling' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 14 (Gelb 5) – Das Insel-Gefühl', en: 'Hole 14 (Yellow 5) – Island Feeling', nl: 'Hole 14 (Geel 5) – Het Eilandgevoel' },
         par: 3,
         hcp: 18,
         tees: { white: 159, yellow: 142, blue: 133, red: 109 },
         image: 'assets/course_holes/gelb_5.webp',
         desc: {
             de: 'Ein malerisches Par 3 (HCP 18), das Konzentration und Gefühl verlangt.',
-            en: 'A scenic Par 3 (Handicap 18) demanding steady nerves and pure club contact.'
+            en: 'A scenic Par 3 (Handicap 18) demanding steady nerves and pure club contact.',
+            nl: 'Een schilderachtige par 3 (HCP 18) die concentratie en gevoel vraagt.'
         },
         protip: {
             de: 'Wählen Sie den passenden Schläger für die exakte Distanz und schwingen Sie locker durch.',
-            en: 'Select the exact yardage club and commit to a smooth, balanced swing.'
+            en: 'Select the exact yardage club and commit to a smooth, balanced swing.',
+            nl: 'Kies de juiste club voor de exacte afstand en maak een ontspannen, gebalanceerde swing.'
         }
     },
     {
@@ -283,19 +311,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 15,
         loopHoleNumber: 6,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 15 (Gelb 6) – Die Höhenlinie', en: 'Hole 15 (Yellow 6) – The Ridge' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 15 (Gelb 6) – Die Höhenlinie', en: 'Hole 15 (Yellow 6) – The Ridge', nl: 'Hole 15 (Geel 6) – De Hoogtelijn' },
         par: 4,
         hcp: 8,
         tees: { white: 358, yellow: 341, blue: 318, red: 294 },
         image: 'assets/course_holes/gelb_6.jpg',
         desc: {
             de: 'Ein sportliches Par 4 mit weitem Blick über die Anlage.',
-            en: 'A sporty Par 4 with grand panoramic views across the resort course.'
+            en: 'A sporty Par 4 with grand panoramic views across the resort course.',
+            nl: 'Een sportieve par 4 met weids uitzicht over het golfresort.'
         },
         protip: {
             de: 'Vermeiden Sie die linken Bunker und spielen Sie den zweiten Schlag mit ausreichend Schläger.',
-            en: 'Avoid the left fairway bunkers and ensure sufficient club on your approach.'
+            en: 'Avoid the left fairway bunkers and ensure sufficient club on your approach.',
+            nl: 'Vermijd de linker bunkers en kies voldoende club voor uw tweede slag.'
         }
     },
     {
@@ -303,19 +333,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 16,
         loopHoleNumber: 7,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 16 (Gelb 7) – Das Monster Par 5', en: 'Hole 16 (Yellow 7) – The Monster Par 5' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 16 (Gelb 7) – Das Monster Par 5', en: 'Hole 16 (Yellow 7) – The Monster Par 5', nl: 'Hole 16 (Geel 7) – De Monster Par 5' },
         par: 5,
         hcp: 2,
         tees: { white: 526, yellow: 502, blue: 468, red: 446 },
         image: 'assets/course_holes/gelb_7.jpg',
         desc: {
             de: 'Die schwerste Bahn der zweiten Neun (HCP 2). Über 500 Meter von Gelb mit Wasser und Sand.',
-            en: 'The stroke index 2 monster on the back nine stretching over 500 meters from yellow tees.'
+            en: 'The stroke index 2 monster on the back nine stretching over 500 meters from yellow tees.',
+            nl: 'De moeilijkste hole van de tweede negen (HCP 2). Meer dan 500 meter vanaf geel met water en zand.'
         },
         protip: {
             de: 'Hier ist intelligentes Course-Management der Schlüssel zum Erfolg. Drei präzise Schläge spielen.',
-            en: 'Intelligent course management is key here. Execute three calculated, clean shots.'
+            en: 'Intelligent course management is key here. Execute three calculated, clean shots.',
+            nl: 'Slim baanmanagement is hier de sleutel tot succes. Speel drie nauwkeurige slagen.'
         }
     },
     {
@@ -323,19 +355,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 17,
         loopHoleNumber: 8,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 17 (Gelb 8) – Am See', en: 'Hole 17 (Yellow 8) – Lakeside' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 17 (Gelb 8) – Am See', en: 'Hole 17 (Yellow 8) – Lakeside', nl: 'Hole 17 (Geel 8) – Aan het Meer' },
         par: 3,
         hcp: 16,
         tees: { white: 168, yellow: 145, blue: 136, red: 127 },
         image: 'assets/course_holes/gelb_8.jpg',
         desc: {
             de: 'Ein spektakuläres Par 3 am Wasser. Ein Postkarten-Motiv vor dem großen Finale.',
-            en: 'A breathtaking Par 3 right along the water hazard – a postcard view before the finale.'
+            en: 'A breathtaking Par 3 right along the water hazard – a postcard view before the finale.',
+            nl: 'Een spectaculaire par 3 langs het water. Een ansichtkaart-uitzicht vlak voor de grote finale.'
         },
         protip: {
             de: 'Lassen Sie sich vom Wasser nicht einschüchtern – ein satter Schlag auf Grünmitte reicht.',
-            en: 'Do not let the water hazard distract you – commit to the center of the green.'
+            en: 'Do not let the water hazard distract you – commit to the center of the green.',
+            nl: 'Laat u niet afleiden door het water – een zuivere slag naar het midden van de green is voldoende.'
         }
     },
     {
@@ -343,19 +377,21 @@ const HOLE_DATA = [
         loop: 'gelb',
         holeNumber: 18,
         loopHoleNumber: 9,
-        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)' },
-        name: { de: 'Bahn 18 (Gelb 9) – Das Grand Finale', en: 'Hole 18 (Yellow 9) – The Grand Finale' },
+        loopName: { de: 'Kurs Gelb (Back Nine)', en: 'Course Yellow (Back Nine)', nl: 'Baan Geel (Back Nine)' },
+        name: { de: 'Bahn 18 (Gelb 9) – Das Grand Finale', en: 'Hole 18 (Yellow 9) – The Grand Finale', nl: 'Hole 18 (Geel 9) – De Grote Finale' },
         par: 5,
         hcp: 12,
         tees: { white: 529, yellow: 488, blue: 457, red: 428 },
         image: 'assets/course_holes/gelb_9.jpg',
         desc: {
             de: 'Ein fulminantes Par 5 mit 488 Metern von Gelb direkt vor die Sonnenterrasse des Resorthotels.',
-            en: 'A glorious finishing Par 5 measuring 488 meters from yellow right in front of the sun terrace.'
+            en: 'A glorious finishing Par 5 measuring 488 meters from yellow right in front of the sun terrace.',
+            nl: 'Een schitterende slot-par 5 van 488 meter vanaf geel, recht voor het zonneterras van het resorthotel.'
         },
         protip: {
             de: 'Genießen Sie den finalen Annäherungsschlag vor den Zuschauern auf der Clubhausterrasse!',
-            en: 'Enjoy your final approach shot framed by the spectators on the clubhouse terrace!'
+            en: 'Enjoy your final approach shot framed by the spectators on the clubhouse terrace!',
+            nl: 'Geniet van uw laatste approach voor het publiek op het clubhuisterras!'
         }
     }
 ];
@@ -363,10 +399,11 @@ const HOLE_DATA = [
 /// Canyon Course Extra Card Info
 const CANYON_COURSE_DATA = {
 	image: 'assets/course_holes/canyon_course.jpg',
-	name: { de: 'Canyon Academy Kurs', en: 'Canyon Academy Course' },
+	name: { de: 'Canyon Academy Kurs', en: 'Canyon Academy Course', nl: 'Canyon Academy Course' },
 	desc: {
 		de: 'Unser anspruchsvoller Canyon Academy Kurs (6 Loch, in Kürze auf 9 Loch erweitert) bietet sowohl Einsteigern als auch passionierten Golfern das ideale Terrain für präzises Spiel, Training und Platzreife unter realen Platzbedingungen. Auch ohne Platzreife bespielbar!',
-		en: 'Our challenging Canyon Academy Course (6 holes, expanding to 9 holes shortly) provides beginners and passionate golfers with the ideal setting for accurate ball striking, scoring practice, and course qualification under real-world conditions. Playable without handicap certificate!'
+		en: 'Our challenging Canyon Academy Course (6 holes, expanding to 9 holes shortly) provides beginners and passionate golfers with the ideal setting for accurate ball striking, scoring practice, and course qualification under real-world conditions. Playable without handicap certificate!',
+		nl: 'Onze uitdagende Canyon Academy Course (6 holes, binnenkort uitgebreid naar 9 holes) biedt zowel beginners als ervaren golfers het ideale terrein voor nauwkeurig spel, training en baanpermissie onder echte baanomstandigheden. Ook zonder baanpermissie bespeelbaar!'
 	}
 };
 
@@ -377,8 +414,8 @@ let currentHoleIndex = 0; // 0 -> Hole 1 (Blau 1)
 let currentLoopFilter = 'blau'; // 'blau', 'gelb', 'canyon'
 const urlParams = new URLSearchParams(window.location.search);
 const urlLang = urlParams.get('lang');
-let currentLang = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
+let currentLang = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') currentLang = 'de';
 
 const TRANSLATIONS = {
     de: {
@@ -686,6 +723,159 @@ const TRANSLATIONS = {
         tip2Title: 'Free Parking &amp; EV Charging:',
         tip2Desc: 'Spacious parking available directly adjacent to the clubhouse and resort hotel.',
         btnGoogleRoute: 'Calculate Fast Route with Google Maps ↗'
+    },
+    nl: {
+        navHome: 'Startpagina',
+        navOverview: 'Golfbaan',
+        navHoles: 'Holes 1–18',
+        navGallery: 'Impressies',
+        navSpecs: 'Course Rating',
+        navDownloads: 'Downloads',
+        navPractice: 'Oefenfaciliteiten',
+        navBtnBooking: 'Starttijd boeken',
+        heroBadge: '18-Holes Resort Course &amp; Canyon Academy Course',
+        heroTitle: 'De <span>Golfholes</span> op Gut Wissmannshof.',
+        heroLead: 'Spectaculaire uitzichten over het landschap rond Kassel, meesterlijke fairways en uitdagende championship-architectuur.',
+        btnHeroExplore: 'Holes 1–18 ontdekken ↓',
+        btnHeroSpecs: 'Course Rating &amp; Slope',
+        btnHeroBook: 'Starttijd reserveren',
+        fact1Number: '18',
+        fact1Label: 'Holes Resort Course (+ 9 in planning)',
+        fact2Number: '6',
+        fact2Label: 'Holes Canyon Academy Course (binnenkort 9)',
+        fact3Number: '4',
+        fact3Label: 'Afslagplaatsen per hole (W / G / B / R)',
+        fact4Number: '365',
+        fact4Label: 'Dagen per jaar bespeelbaar',
+
+        tagLoops: 'Baanarchitectuur',
+        loopsHeading: 'Onze Baancombinaties',
+        loopsSub: 'Gut Wissmannshof biedt een uitdagende 18-holes Resort Course (Baan Geel & Baan Blauw), de Canyon Academy Course en 9 extra championship-holes in ontwikkeling.',
+
+        lblDistance: 'Afstand:',
+        lblParCourse: 'Par:',
+        lblFormat: 'Format:',
+        lblAccess: 'Toegang:',
+        lblStatus: 'Status:',
+        lblGoal: 'Doel:',
+
+        loopBlauTitle: 'Baan Blauw (Hole 1–9)',
+        loopBlauBadge: 'Hole 1–9',
+        loopBlauSpec1: 'Wit: 2.987 m | Geel: 2.807 m | Rood: 2.463 m',
+        loopBlauPar: '36 (Out) · 9 Holes',
+        loopBlauDesc: 'Weidse uitzichten over de zachte heuvels, afwisselende hoogteverschillen en strategisch geplaatste water- en zandhindernissen.',
+        btnViewBlau: 'Holes 1–9 bekijken',
+
+        loopGelbTitle: 'Baan Geel',
+        loopGelbBadge: 'Hole 10–18',
+        loopGelbSpec1: 'Wit: 3.099 m | Geel: 2.888 m | Rood: 2.497 m',
+        loopGelbPar: '36 (In) · 9 Holes',
+        loopGelbDesc: 'Vloeiend ingebed in het glooiende terrein met een spectaculaire finale recht voor het zonneterras van het resorthotel.',
+        btnViewGelb: 'Holes 10–18 bekijken',
+
+        loopCanyonTitle: 'Canyon Academy Course',
+        loopCanyonBadge: '6 Holes (uitbreiding naar 9)',
+        loopCanyonFormat: '6 uitdagende Academy-holes (binnenkort 9 holes)',
+        loopCanyonAccess: 'Zonder baanpermissie / handicap bespeelbaar',
+        loopCanyonDesc: 'Perfect voor effectieve training, een snelle ronde na het werk en een gedegen baanpermissie-opleiding. Binnenkort uitgebreid naar 9 holes!',
+        btnViewCanyon: 'Canyon Academy Course bekijken',
+
+        loopRotTitle: 'Baan Rood (Vooruitblik)',
+        loopRotBadge: 'In ontwikkeling',
+        loopRotSpec1: '9 extra Resort-holes',
+        loopRotSpec2: 'Uitbreiding van de Resort Course met 9 holes',
+        loopRotDesc: 'De geplande derde 9-holes lus breidt onze Resort Course in de toekomst uit met nog eens 9 spectaculaire holes.',
+        btnViewRot: 'In planning',
+
+        tagGuide: 'Interactieve Baangids',
+        guideHeading: 'Ontdek Hole 1 t/m 18 in detail',
+        guideSub: 'Selecteer een hole om de gedetailleerde baankaart, afstanden van alle tees en pro-tips te bekijken.',
+
+        tabBlau: '🔵 Baan Blauw (Hole 1–9)',
+        tabGelb: '🟡 Baan Geel (Hole 10–18)',
+        tabCanyon: '🟢 Canyon Academy Course',
+        selectorTitle: 'Kies hole:',
+        zoomHint: 'Klik om te vergroten',
+
+        lblPar: 'Par',
+        lblHcp: 'HCP / Index',
+        lblTeeWhite: 'Wit (Champ.)',
+        lblTeeYellow: 'Geel (Heren)',
+        lblTeeBlue: 'Blauw (Heren)',
+        lblTeeRed: 'Rood (Dames)',
+        lblTeeMeters: 'm',
+
+        lblTactic: 'Strategie & Holebeschrijving',
+        lblProTip: 'Pro-Tip',
+        btnPrevHole: '← Vorige hole',
+        btnNextHole: 'Volgende hole →',
+
+        tagGallery: 'Sfeer &amp; Natuur',
+        galleryHeading: 'Impressies van onze Golfbaan',
+        gallerySub: 'Perfect gemodelleerde fairways, kristalheldere waterhindernissen, sneeuwwitte zandbunkers en bloeiende natuur in het hart van het Kasseler Land.',
+
+        tagSpecs: 'DGV Course Rating &amp; Slope',
+        specsHeading: 'Handicaptabel &amp; Baangegevens',
+        specsSub: 'Officiële DGV-rating van de 18-holes Resort Course (combinatie Blauw/Geel).',
+        thTee: 'Tee / Kleur',
+        thTarget: 'Categorie / Waardering',
+        thPar: 'Par',
+        thLength: 'Lengte',
+        thSlope: 'Slope',
+        thCR: 'Course Rating (CR)',
+        specsGroupMen: 'Heren – 18-Holes Resort Course (Lus Blauw/Geel)',
+        specsGroupWomen: 'Dames – 18-Holes Resort Course (Lus Blauw/Geel)',
+        teeWhiteMen: 'Champions-tee Wit',
+        teeYellowMen: 'Standaard Heren Geel',
+        teeBlueMen: 'Middelste Heren-tee Blauw',
+        teeRedMen: 'Voorste tee Rood',
+        teeOrangeMen: 'Kortebaan-tee Oranje',
+        teeGreenMen: 'Jeugd-tee Groen',
+        teeYellowWomen: 'Achterste Dames-tee Geel',
+        teeBlueWomen: 'Middelste Dames-tee Blauw',
+        teeRedWomen: 'Standaard Dames Rood',
+        teeOrangeWomen: 'Kortebaan-tee Oranje',
+        teeGreenWomen: 'Jeugd-tee Groen',
+
+        tagDownloads: 'Service &amp; Documenten',
+        downloadsHeading: 'Downloads &amp; Scorekaarten',
+        downloadsSub: 'Download de officiële scorekaarten en playing-handicaptabellen direct als PDF.',
+        dl1Title: '18-Holes Scorekaart',
+        dl1Desc: 'Officiële scorekaart voor Baan Blauw-Geel incl. baankaarten en handicapverdeling.',
+        btnDl1: 'Scorekaart downloaden (PDF)',
+        dl2Title: 'DGV Slope- &amp; Handicaptabellen',
+        dl2Desc: 'Volledige playing-handicapomrekening voor dames, heren en jeugd vanaf alle tees.',
+        btnDl2: 'Handicaptabel openen (PDF)',
+
+        tagPractice: 'Trainingsacademie',
+        practiceHeading: 'Ruime Oefenfaciliteiten',
+        practiceSub: 'Optimale trainingsomstandigheden voor golfers van elk niveau direct bij het clubhuis en hotel.',
+        pf1Title: 'Grote Driving Range met gras- &amp; overdekte afslagplaatsen',
+        pf1Desc: 'Talrijke doelgreens en weerbeschermde afslagboxen voor training het hele jaar door.',
+        pf2Title: 'Ruime Putting- &amp; Chipping-Green',
+        pf2Desc: 'Natuurgetrouwe snelheden en subtiele breaks vergelijkbaar met de greens op de baan.',
+        pf3Title: 'Oefenbunkers &amp; Pitching-Areal',
+        pf3Desc: 'Verfijn uw bunkerspel en approaches vanuit verschillende liggingen en afstanden.',
+        pf4Title: 'PGA Golfacademie &amp; Golflessen',
+        pf4Desc: 'Moderne swing- en videoanalyse en persoonlijke coaching voor beginners tot single-handicappers.',
+
+        tagBooking: 'Speeltijd reserveren',
+        ctaBookHeading: 'Klaar voor uw ronde op Gut Wissmannshof?',
+        ctaBookSub: 'Boek uw gewenste starttijd eenvoudig online via PC CADDIE of neem contact op met ons secretariaat.',
+        btnPCCaddieBook: 'Starttijd via PC CADDIE boeken ↗',
+        ctaCallDirect: 'Of telefonisch reserveren: +49 (0) 55 43 / 999 335',
+
+        tagMap: 'Ligging &amp; Route',
+        mapHeading: 'De weg naar Gut Wissmannshof',
+        mapSub: 'Gelegen in het schilderachtige drielandenpunt van Hessen, Nedersaksen en Thüringen – slechts 15 minuten van Kassel en enkele minuten vanaf de A7.',
+        mapCardTitle: 'Uw reis naar ons',
+        navAlertTitle: 'Belangrijke navigatietip:',
+        navAlertText: 'Voer voor een nauwkeurige routebegeleiding altijd het volledige adres <strong>„Wissmannshof 1“ (34355 Staufenberg)</strong> in uw navigatiesysteem in.',
+        tip1Title: 'Via de snelweg A7:',
+        tip1Desc: 'Afslag Kassel-Nord of Hedemünden / Hann. Münden – vanaf daar duidelijk bewegwijzerd.',
+        tip2Title: 'Gratis parkeren &amp; E-laadpalen:',
+        tip2Desc: 'Ruime parkeerplaatsen bevinden zich direct bij het clubhuis en resorthotel.',
+        btnGoogleRoute: 'Snelste route met Google Maps berekenen ↗'
     }
 };
 
@@ -703,7 +893,6 @@ function renderHole(index) {
  currentHoleIndex = index;
 
  const hole = HOLE_DATA[index];
- const isEn = (currentLang === 'en');
 
  // Update active state in hole button grid
  const holeBtns = document.querySelectorAll('.hole-btn');
@@ -721,12 +910,12 @@ function renderHole(index) {
  if (!showcaseContainer) return;
 
  const holeNumStr = hole.id < 10 ? `0${hole.id}` : `${hole.id}`;
- const holeTitle = isEn ? hole.name.en : hole.name.de;
- const holeDesc = isEn ? hole.desc.en : hole.desc.de;
- const holeProTip = isEn ? hole.protip.en : hole.protip.de;
- const loopNameStr = isEn ? hole.loopName.en : hole.loopName.de;
+ const holeTitle = hole.name[currentLang] || hole.name.de;
+ const holeDesc = hole.desc[currentLang] || hole.desc.de;
+ const holeProTip = hole.protip[currentLang] || hole.protip.de;
+ const loopNameStr = hole.loopName[currentLang] || hole.loopName.de;
 
- const t = TRANSLATIONS[currentLang];
+ const t = TRANSLATIONS[currentLang] || TRANSLATIONS.de;
 
  showcaseContainer.innerHTML = `
  <div class="hole-graphic-wrapper" onclick="openLightbox('${hole.image}', '${holeNumStr} – ${holeTitle}')">
@@ -801,11 +990,16 @@ function renderHole(index) {
 }
 
 function renderCanyonCourse() {
- const isEn = (currentLang === 'en');
- const t = TRANSLATIONS[currentLang];
+ const t = TRANSLATIONS[currentLang] || TRANSLATIONS.de;
  const cData = CANYON_COURSE_DATA;
- const title = isEn ? cData.name.en : cData.name.de;
- const desc = isEn ? cData.desc.en : cData.desc.de;
+ const title = cData.name[currentLang] || cData.name.de;
+ const desc = cData.desc[currentLang] || cData.desc.de;
+ const canyonTip = currentLang === 'en'
+  ? 'Ideal for sharpening wedge distances and short pitching shots before playing the 18-hole resort course.'
+  : (currentLang === 'nl'
+   ? 'Ideaal om voorafgaand aan uw 18-holes ronde uw wedge-afstanden en korte pitches scherp te stellen.'
+   : 'Ideal, um vor der großen 18-Loch-Runde das Annäherungsspiel und Distanzgefühl für die Wedges einzustellen.');
+ const holesWord = currentLang === 'de' ? 'Bahnen' : 'Holes';
 
  const showcaseContainer = document.getElementById('hole-showcase-container');
  if (!showcaseContainer) return;
@@ -819,12 +1013,12 @@ function renderCanyonCourse() {
  <div class="hole-info-content">
  <div class="hole-header-meta">
  <div class="hole-title-group">
- <div style="font-size:0.82rem; font-weight:700; color:var(--color-gold); text-transform:uppercase; letter-spacing:0.06em;">CANYON-KURSSYSTEM</div>
+ <div style="font-size:0.82rem; font-weight:700; color:var(--color-gold); text-transform:uppercase; letter-spacing:0.06em;">CANYON ACADEMY</div>
  <h3>${title}</h3>
  </div>
  <div class="hole-par-hcp-bar">
  <div class="meta-pill">
- <span>Bahnen</span>
+ <span>${holesWord}</span>
  <strong>6 (9)</strong>
  </div>
  </div>
@@ -839,7 +1033,7 @@ function renderCanyonCourse() {
  <div class="protip-icon">★</div>
  <div class="protip-text">
  <h5>${t.lblProTip}</h5>
- <p>${isEn ? 'Ideal for sharpening wedge distances and short pitching shots before playing the 18-hole resort course.' : 'Ideal, um vor der großen 18-Loch-Runde das Annäherungsspiel und Distanzgefühl für die Wedges einzustellen.'}</p>
+ <p>${canyonTip}</p>
  </div>
  </div>
 
@@ -965,22 +1159,25 @@ function closeLightbox() {
  Language Switching System
  ========================================================================== */
 window.setLanguage = function(lang) {
+ if (lang !== 'de' && lang !== 'en' && lang !== 'nl') lang = 'de';
  currentLang = lang;
+ try {
  localStorage.setItem('sgr_lang', lang);
+ const url = new URL(window.location.href);
+ if (url.searchParams.has('lang')) {
+ url.searchParams.set('lang', lang);
+ window.history.replaceState({}, '', url.toString());
+ }
+ } catch (e) {}
  document.documentElement.lang = lang;
 
  // Update active button state
  const deBtn = document.getElementById('lang-de');
  const enBtn = document.getElementById('lang-en');
- if (deBtn && enBtn) {
- if (lang === 'de') {
- deBtn.classList.add('active');
- enBtn.classList.remove('active');
- } else {
- enBtn.classList.add('active');
- deBtn.classList.remove('active');
- }
- }
+ const nlBtn = document.getElementById('lang-nl');
+ if (deBtn) deBtn.classList.toggle('active', lang === 'de');
+ if (enBtn) enBtn.classList.toggle('active', lang === 'en');
+ if (nlBtn) nlBtn.classList.toggle('active', lang === 'nl');
 
  // Apply translations to data-t elements
  const dict = TRANSLATIONS[lang] || TRANSLATIONS.de;
@@ -1003,9 +1200,8 @@ document.addEventListener('DOMContentLoaded', () => {
  rebuildHoleButtons();
  switchLoopTab('blau');
 
- // Apply saved language
- const savedLang = localStorage.getItem('sgr_lang') || 'de';
- window.setLanguage(savedLang);
+ // Apply saved/URL language
+ window.setLanguage(currentLang);
 
  // Mobile Menu Toggle
  const menuToggle = document.getElementById('mobile-menu-toggle');

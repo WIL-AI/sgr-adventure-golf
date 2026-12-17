@@ -135,7 +135,8 @@ const DEFAULT_NEWS = [
         "category": "turniere",
         "categoryLabel": {
             "de": "Turniere & Events",
-            "en": "Tournaments & Events"
+            "en": "Tournaments & Events",
+            "nl": "Toernooien & Events"
         },
         "featured": false,
         "date": "2026-09-15",
@@ -170,7 +171,8 @@ const DEFAULT_NEWS = [
         "category": "turniere",
         "categoryLabel": {
             "de": "Turniere & Events",
-            "en": "Tournaments & Events"
+            "en": "Tournaments & Events",
+            "nl": "Toernooien & Events"
         },
         "featured": false,
         "date": "2026-09-28",
@@ -205,7 +207,8 @@ const DEFAULT_NEWS = [
         "category": "golfschule",
         "categoryLabel": {
             "de": "Golfschule",
-            "en": "Golf Academy"
+            "en": "Golf Academy",
+            "nl": "Golfacademie"
         },
         "featured": false,
         "date": "2026-09-20",

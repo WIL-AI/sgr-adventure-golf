@@ -13,8 +13,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="home.css?v=1793200000000">
-    <link rel="stylesheet" href="gutscheine.css?v=1793200000000">
+    <link rel="stylesheet" href="home.css?v=1794000000000">
+    <link rel="stylesheet" href="gutscheine.css?v=1794000000000">
 
     <!-- Canonical Domain Routing -->
     <script>
@@ -25,6 +25,10 @@
 
     <!-- SEO & Social Meta -->
     <link rel="canonical" href="https://wissmannshof.golf/gutscheine.html">
+    <link rel="alternate" hreflang="de" href="https://wissmannshof.golf/gutscheine.html">
+    <link rel="alternate" hreflang="en" href="https://wissmannshof.golf/gutscheine.html?lang=en">
+    <link rel="alternate" hreflang="nl" href="https://wissmannshof.golf/gutscheine.html?lang=nl">
+    <link rel="alternate" hreflang="x-default" href="https://wissmannshof.golf/gutscheine.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sport- und Golf-Resort Gut Wissmannshof">
     <meta property="og:url" content="https://wissmannshof.golf/gutscheine.html">
@@ -44,14 +48,14 @@
             </a>
 
             <nav class="main-nav" id="main-nav">
-                <a href="golfcourse.html" class="nav-link">Golf Course</a>
-                <a href="adventure-golf.html" class="nav-link">Adventure Golf</a>
-                <a href="mitglied-werden.html" class="nav-link">Mitglied werden</a>
-                <a href="gast-info.html" class="nav-link">Gast-Info</a>
-                <a href="golfakademie.html" class="nav-link">Golf Akademie</a>
-                <a href="news.html" class="nav-link">WiHo-News</a>
-                <a href="karriere.html" class="nav-link">Karriere</a>
-                <a href="https://webcam.wissmannshof.golf/static-cam/" target="_blank" class="nav-link">WEBCAM</a>
+                <a href="golfcourse.html" class="nav-link" data-i18n="navCourse">Golf Course</a>
+                <a href="adventure-golf.html" class="nav-link" data-i18n="navAdvGolf">Adventure Golf</a>
+                <a href="mitglied-werden.html" class="nav-link" data-i18n="navMember">Mitglied werden</a>
+                <a href="gast-info.html" class="nav-link" data-i18n="navGuest">Gast-Info</a>
+                <a href="golfakademie.html" class="nav-link" data-i18n="navAcademy">Akademie</a>
+                <a href="news.html" class="nav-link" data-i18n="navNews">WiHo-News</a>
+                <a href="karriere.html" class="nav-link" data-i18n="navCareer">Karriere</a>
+                <a href="https://webcam.wissmannshof.golf/static-cam/" target="_blank" class="nav-link" data-i18n="navWebcam">WEBCAM</a>
             </nav>
 
             <div style="display: flex; align-items: center; gap: 12px;">
@@ -65,10 +69,14 @@
                         <svg class="flag-icon" viewBox="0 0 60 30"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
                         <span>EN</span>
                     </button>
+                    <button class="lang-btn" data-lang="nl" title="Nederlands">
+                        <svg class="flag-icon" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#FFF"/><rect y="4" width="9" height="2" fill="#21468B"/></svg>
+                        <span>NL</span>
+                    </button>
                 </div>
 
                 <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="nav-btn-cta" style="background: var(--color-gold); border-color: var(--color-gold); color: #07150E;">
-                    <span>Gutschein kaufen</span>
+                    <span data-i18n="navBuyVoucher">Gutschein kaufen</span>
                 </a>
                 <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menü öffnen">
                     <span></span>
@@ -86,16 +94,16 @@
         <section class="voucher-hero">
             <div class="container">
                 <div class="voucher-hero-content">
-                    <span class="voucher-eyebrow">Geschenke &amp; Erlebnisse</span>
-                    <h1>Gutscheine schenken.<br><em>Freude bereiten.</em></h1>
-                    <p class="voucher-hero-lead">
+                    <span class="voucher-eyebrow" data-i18n="heroEyebrow">Geschenke &amp; Erlebnisse</span>
+                    <h1 data-i18n="heroTitle">Gutscheine schenken.<br><em>Freude bereiten.</em></h1>
+                    <p class="voucher-hero-lead" data-i18n="heroLead">
                         Ob für passionierte Golfer, Golf-Einsteiger oder Abenteurer beim Adventure Golf: Mit einem Gutschein für unser Sport- und Golf-Resort schenken Sie unvergessliche Momente. Bequem online bestellen, sicher bezahlen und sofort als PDF ausdrucken (Print@Home).
                     </p>
                     <div class="voucher-hero-actions">
-                        <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn btn-gold">
+                        <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn btn-gold" data-i18n="heroBtnBuy">
                             Gutschein online kaufen ↗
                         </a>
-                        <a href="#kategorien" class="btn btn-outline-white">
+                        <a href="#kategorien" class="btn btn-outline-white" data-i18n="heroBtnExplore">
                             Gutschein-Kategorien entdecken ↓
                         </a>
                     </div>
@@ -112,32 +120,32 @@
                     <div class="voucher-trust-item">
                         <span class="voucher-trust-bullet"></span>
                         <div>
-                            <strong>Print@Home PDF</strong>
-                            <span>Sofort ausdrucken &amp; verschenken</span>
+                            <strong data-i18n="trust1Title">Print@Home PDF</strong>
+                            <span data-i18n="trust1Sub">Sofort ausdrucken &amp; verschenken</span>
                         </div>
                     </div>
 
                     <div class="voucher-trust-item">
                         <span class="voucher-trust-bullet"></span>
                         <div>
-                            <strong>100% Flexibel</strong>
-                            <span>Im gesamten Golfbereich einlösbar</span>
+                            <strong data-i18n="trust2Title">100% Flexibel</strong>
+                            <span data-i18n="trust2Sub">Im gesamten Golfbereich einlösbar</span>
                         </div>
                     </div>
 
                     <div class="voucher-trust-item">
                         <span class="voucher-trust-bullet"></span>
                         <div>
-                            <strong>Sichere Bezahlung</strong>
-                            <span>Kreditkarte, PayPal &amp; Lastschrift</span>
+                            <strong data-i18n="trust3Title">Sichere Bezahlung</strong>
+                            <span data-i18n="trust3Sub">Kreditkarte, PayPal &amp; Lastschrift</span>
                         </div>
                     </div>
 
                     <div class="voucher-trust-item">
                         <span class="voucher-trust-bullet"></span>
                         <div>
-                            <strong>Auch in der App</strong>
-                            <span>Direkt in PC CADDIE verwalten</span>
+                            <strong data-i18n="trust4Title">Auch in der App</strong>
+                            <span data-i18n="trust4Sub">Direkt in PC CADDIE verwalten</span>
                         </div>
                     </div>
                 </div>
@@ -150,9 +158,9 @@
         <section class="voucher-section" id="kategorien">
             <div class="container">
                 <div class="voucher-sec-header">
-                    <span class="voucher-eyebrow" style="color: var(--color-gold-hover); background: #FAF7EE;">Für jeden Anlass das Passende</span>
-                    <h2>Unsere Gutschein-Welten</h2>
-                    <p>
+                    <span class="voucher-eyebrow" style="color: var(--color-gold-hover); background: #FAF7EE;" data-i18n="secCatEyebrow">Für jeden Anlass das Passende</span>
+                    <h2 data-i18n="secCatTitle">Unsere Gutschein-Welten</h2>
+                    <p data-i18n="secCatLead">
                         Wählen Sie zwischen flexiblen Wertgutscheinen oder gezielten Erlebnis-Gutscheinen für Golfplatz, Golfakademie, E-Carts, Pro Shop und Adventure Golf.
                     </p>
                 </div>
@@ -160,23 +168,23 @@
                 <div class="voucher-cards-grid">
                     <!-- Card 1: Wertgutschein -->
                     <div class="voucher-card">
-                        <span class="voucher-card-badge">Beliebtester Allrounder</span>
+                        <span class="voucher-card-badge" data-i18n="c1Badge">Beliebtester Allrounder</span>
                         <div class="voucher-card-img-wrap">
                             <img src="assets/gallery_golden_hour_tree_lake.jpg" alt="Wertgutschein Gut Wissmannshof">
                         </div>
                         <div class="voucher-card-body">
-                            <span class="voucher-card-tag">Freie Betragswahl</span>
-                            <h3>Wertgutschein</h3>
-                            <p>
+                            <span class="voucher-card-tag" data-i18n="c1Tag">Freie Betragswahl</span>
+                            <h3 data-i18n="c1Title">Wertgutschein</h3>
+                            <p data-i18n="c1Desc">
                                 Die maximale Freiheit beim Schenken. Der Betrag ist frei wählbar und kann im gesamten Golfbereich flexibel für Greenfees, Pro Shop, E-Golfcarts, Trainerstunden oder Adventure Golf eingelöst werden.
                             </p>
                             <ul class="voucher-card-perks">
-                                <li>Frei wählbarer Wunschbetrag</li>
-                                <li>Gilt für Golfplatz, Pro Shop, Akademie &amp; Adventure Golf</li>
-                                <li>Restguthaben bleibt erhalten</li>
+                                <li data-i18n="c1P1">Frei wählbarer Wunschbetrag</li>
+                                <li data-i18n="c1P2">Gilt für Golfplatz, Pro Shop, Akademie &amp; Adventure Golf</li>
+                                <li data-i18n="c1P3">Restguthaben bleibt erhalten</li>
                             </ul>
                             <div class="voucher-card-actions">
-                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action">
+                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action" data-i18n="c1Btn">
                                     Wertgutschein kaufen ↗
                                 </a>
                             </div>
@@ -189,18 +197,18 @@
                             <img src="assets/hero_fairway_sunset_glow.jpg" alt="Greenfee Gutschein Wissmannshof">
                         </div>
                         <div class="voucher-card-body">
-                            <span class="voucher-card-tag">Golf Course</span>
-                            <h3>Greenfee &amp; Runden</h3>
-                            <p>
+                            <span class="voucher-card-tag" data-i18n="c2Tag">Golf Course</span>
+                            <h3 data-i18n="c2Title">Greenfee &amp; Runden</h3>
+                            <p data-i18n="c2Desc">
                                 Eine unvergessliche Golfrunde auf unserem 18-Loch Resort Course mit atemberaubenden Blicken ins Kasseler Land. Auch als 9-Loch Runde, Sundowner oder 5+1 Mehrfachkarte erhältlich.
                             </p>
                             <ul class="voucher-card-perks">
-                                <li>18-Loch oder 9-Loch Spielrechte</li>
-                                <li>Wochentags &amp; Wochenende einlösbar</li>
-                                <li>Das ideale Geschenk für Golfer</li>
+                                <li data-i18n="c2P1">18-Loch oder 9-Loch Spielrechte</li>
+                                <li data-i18n="c2P2">Wochentags &amp; Wochenende einlösbar</li>
+                                <li data-i18n="c2P3">Das ideale Geschenk für Golfer</li>
                             </ul>
                             <div class="voucher-card-actions">
-                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action">
+                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action" data-i18n="c2Btn">
                                     Greenfee-Gutschein wählen ↗
                                 </a>
                             </div>
@@ -213,18 +221,18 @@
                             <img src="assets/course_view.jpg" alt="E-Golfcart Gutschein">
                         </div>
                         <div class="voucher-card-body">
-                            <span class="voucher-card-tag">Mobilität &amp; Komfort</span>
-                            <h3>E-Golfcart &amp; Verleih</h3>
-                            <p>
+                            <span class="voucher-card-tag" data-i18n="c3Tag">Mobilität &amp; Komfort</span>
+                            <h3 data-i18n="c3Title">E-Golfcart &amp; Verleih</h3>
+                            <p data-i18n="c3Desc">
                                 Schenken Sie puren Komfort: Eine entspannte Fahrt mit unseren modernen E-Golf-Carts über die sanft hügeligen Fairways unseres Resorts.
                             </p>
                             <ul class="voucher-card-perks">
-                                <li>Modernste E-Carts mit GPS</li>
-                                <li>Für 18 oder 9 Loch Runden</li>
-                                <li>Maximaler Komfort bei jedem Wetter</li>
+                                <li data-i18n="c3P1">Modernste E-Carts mit GPS</li>
+                                <li data-i18n="c3P2">Für 18 oder 9 Loch Runden</li>
+                                <li data-i18n="c3P3">Maximaler Komfort bei jedem Wetter</li>
                             </ul>
                             <div class="voucher-card-actions">
-                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action">
+                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action" data-i18n="c3Btn">
                                     Cart-Gutschein wählen ↗
                                 </a>
                             </div>
@@ -237,18 +245,18 @@
                             <img src="assets/resort_academy.jpg" alt="Golfakademie Gutschein">
                         </div>
                         <div class="voucher-card-body">
-                            <span class="voucher-card-tag">Lernen &amp; Verbessern</span>
-                            <h3>Golfunterricht &amp; Kurse</h3>
-                            <p>
+                            <span class="voucher-card-tag" data-i18n="c4Tag">Lernen &amp; Verbessern</span>
+                            <h3 data-i18n="c4Title">Golfunterricht &amp; Kurse</h3>
+                            <p data-i18n="c4Desc">
                                 Ob Schnupperkurs für absolute Einsteiger, Platzreifekurs oder exklusives Einzeltraining bei Stefan Quirmbach und unseren PGA-Professionals – Schwungverbesserung garantiert!
                             </p>
                             <ul class="voucher-card-perks">
-                                <li>Schnupperkurse für Neugierige</li>
-                                <li>DGV-Platzreifekurse</li>
-                                <li>Individuelle PGA-Trainerstunden</li>
+                                <li data-i18n="c4P1">Schnupperkurse für Neugierige</li>
+                                <li data-i18n="c4P2">DGV-Platzreifekurse</li>
+                                <li data-i18n="c4P3">Individuelle PGA-Trainerstunden</li>
                             </ul>
                             <div class="voucher-card-actions">
-                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action">
+                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action" data-i18n="c4Btn">
                                     Akademie-Gutschein wählen ↗
                                 </a>
                             </div>
@@ -257,23 +265,23 @@
 
                     <!-- Card 5: Adventure Golf & Familie -->
                     <div class="voucher-card">
-                        <span class="voucher-card-badge" style="background: #2E8B57;">Familienspaß</span>
+                        <span class="voucher-card-badge" style="background: #2E8B57;" data-i18n="c5Badge">Familienspaß</span>
                         <div class="voucher-card-img-wrap">
                             <img src="assets/adventure_golf_map.jpg" alt="Adventure Golf Gutschein">
                         </div>
                         <div class="voucher-card-body">
-                            <span class="voucher-card-tag">Spiel &amp; Abenteuer</span>
-                            <h3>Adventure Golf</h3>
-                            <p>
+                            <span class="voucher-card-tag" data-i18n="c5Tag">Spiel &amp; Abenteuer</span>
+                            <h3 data-i18n="c5Title">Adventure Golf</h3>
+                            <p data-i18n="c5Desc">
                                 18 spektakuläre Adventure-Golf-Bahnen mit Piratenschiff, Safaripfad und Wasserhindernissen. Ein Riesenspaß für die ganze Familie, Freunde oder Kindergeburtstage.
                             </p>
                             <ul class="voucher-card-perks">
-                                <li>Keine Vorkenntnisse oder Ausrüstung nötig</li>
-                                <li>Inklusive Schläger &amp; Bälle</li>
-                                <li>Perfekt für Familien, Paare &amp; Gruppen</li>
+                                <li data-i18n="c5P1">Keine Vorkenntnisse oder Ausrüstung nötig</li>
+                                <li data-i18n="c5P2">Inklusive Schläger &amp; Bälle</li>
+                                <li data-i18n="c5P3">Perfekt für Familien, Paare &amp; Gruppen</li>
                             </ul>
                             <div class="voucher-card-actions">
-                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action">
+                                <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-voucher-action" data-i18n="c5Btn">
                                     Adventure-Gutschein wählen ↗
                                 </a>
                             </div>
@@ -282,23 +290,23 @@
 
                     <!-- Card 6: Hotel & Restaurant (Eigenständiger Bereich) -->
                     <div class="voucher-card voucher-card-partner">
-                        <span class="voucher-card-badge" style="background: var(--color-primary, #0D2218); border: 1px solid var(--color-gold, #B8963E);">Eigenständiger Bereich</span>
+                        <span class="voucher-card-badge" style="background: var(--color-primary, #0D2218); border: 1px solid var(--color-gold, #B8963E);" data-i18n="c6Badge">Eigenständiger Bereich</span>
                         <div class="voucher-card-img-wrap">
                             <img src="assets/restaurant_indoor.jpg" alt="Restaurant & Hotel Gutschein">
                         </div>
                         <div class="voucher-card-body">
-                            <span class="voucher-card-tag">Kulinarik &amp; Auszeit</span>
-                            <h3>Hotel &amp; Restaurant</h3>
-                            <p>
+                            <span class="voucher-card-tag" data-i18n="c6Tag">Kulinarik &amp; Auszeit</span>
+                            <h3 data-i18n="c6Title">Hotel &amp; Restaurant</h3>
+                            <p data-i18n="c6Desc">
                                 Hotel und Restaurant sind wirtschaftlich eigenständige Bereiche – unsere Golf-Gutscheine können dort daher nicht eingelöst werden. Gutscheine für das Hotel oder Restaurant erhalten Sie direkt über die dortige Webseite:
                             </p>
                             <ul class="voucher-card-perks">
-                                <li>Separater Gutscheinverkauf über das Hotel</li>
-                                <li>Für Restaurant, Sonnenterrasse &amp; Übernachtung</li>
-                                <li>Direkt online auf der Hotel-Webseite bestellbar</li>
+                                <li data-i18n="c6P1">Separater Gutscheinverkauf über das Hotel</li>
+                                <li data-i18n="c6P2">Für Restaurant, Sonnenterrasse &amp; Übernachtung</li>
+                                <li data-i18n="c6P3">Direkt online auf der Hotel-Webseite bestellbar</li>
                             </ul>
                             <div class="voucher-card-actions" style="display: flex; flex-direction: column; gap: 8px;">
-                                <a href="https://hotel-wissmannshof.com/" target="_blank" rel="noopener" class="btn-voucher-action" style="background: transparent; color: var(--color-primary, #0D2218) !important; border: 1.5px solid var(--color-gold, #B8963E);">
+                                <a href="https://hotel-wissmannshof.com/" target="_blank" rel="noopener" class="btn-voucher-action" style="background: transparent; color: var(--color-primary, #0D2218) !important; border: 1.5px solid var(--color-gold, #B8963E);" data-i18n="c6Btn">
                                     Zur Webseite von Hotel &amp; Restaurant ↗
                                 </a>
                             </div>
@@ -310,22 +318,22 @@
                 <div class="voucher-portal-box">
                     <div class="voucher-portal-inner">
                         <div class="voucher-portal-text">
-                            <span class="app-eyebrow" style="color: var(--color-gold-hover);">Offizielles Gutschein-Portal</span>
-                            <h3>Jetzt Gutschein online konfigurieren</h3>
-                            <p>
+                            <span class="app-eyebrow" style="color: var(--color-gold-hover);" data-i18n="portalEyebrow">Offizielles Gutschein-Portal</span>
+                            <h3 data-i18n="portalTitle">Jetzt Gutschein online konfigurieren</h3>
+                            <p data-i18n="portalText">
                                 Klicken Sie auf den Button, um direkt in unser gesichertes PC CADDIE Gutschein-Portal zu gelangen. Dort wählen Sie Ihren Wunschbetrag, können eine persönliche Widmung hinterlegen und erhalten den Gutschein in Sekunden als druckfertiges PDF.
                             </p>
                             <div style="display: flex; gap: 10px; align-items: center; font-size: 0.85rem; color: #555;">
-                                <span>256-Bit SSL-Verschlüsselung</span>
+                                <span data-i18n="portalSsl">256-Bit SSL-Verschlüsselung</span>
                                 <span>·</span>
-                                <span>Sofortige PDF-Zustellung per E-Mail</span>
+                                <span data-i18n="portalEmail">Sofortige PDF-Zustellung per E-Mail</span>
                             </div>
                         </div>
                         <div class="voucher-portal-cta-wrap">
-                            <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-portal-giant">
+                            <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" class="btn-portal-giant" data-i18n="portalBtn">
                                 Zum Gutschein-Kauf ↗
                             </a>
-                            <p style="font-size: 0.78rem; color: #666; margin-top: 8px;">
+                            <p style="font-size: 0.78rem; color: #666; margin-top: 8px;" data-i18n="portalSub">
                                 Öffnet das offizielle PC CADDIE Bestellportal
                             </p>
                         </div>
@@ -340,32 +348,32 @@
         <section class="voucher-section voucher-section-cream">
             <div class="container">
                 <div class="voucher-sec-header">
-                    <span class="voucher-eyebrow">Einfach &amp; Schnell</span>
-                    <h2>In drei Schritten zum perfekten Geschenk</h2>
-                    <p>So unkompliziert bestellen Sie Ihren Gutschein auf Gut Wissmannshof:</p>
+                    <span class="voucher-eyebrow" data-i18n="stepsEyebrow">Einfach &amp; Schnell</span>
+                    <h2 data-i18n="stepsTitle">In drei Schritten zum perfekten Geschenk</h2>
+                    <p data-i18n="stepsLead">So unkompliziert bestellen Sie Ihren Gutschein auf Gut Wissmannshof:</p>
                 </div>
 
                 <div class="voucher-steps-grid">
                     <div class="voucher-step-card">
                         <div class="voucher-step-num">1</div>
-                        <h4>Gutscheinart wählen</h4>
-                        <p>
+                        <h4 data-i18n="step1Title">Gutscheinart wählen</h4>
+                        <p data-i18n="step1Text">
                             Entscheiden Sie sich für einen flexiblen Wertgutschein oder einen Themengutschein (z. B. Greenfee, Cart, Golfkurs oder Adventure Golf).
                         </p>
                     </div>
 
                     <div class="voucher-step-card">
                         <div class="voucher-step-num">2</div>
-                        <h4>Betrag &amp; Widmung festlegen</h4>
-                        <p>
+                        <h4 data-i18n="step2Title">Betrag &amp; Widmung festlegen</h4>
+                        <p data-i18n="step2Text">
                             Bestimmen Sie den Gutscheinwert und tragen Sie auf Wunsch den Namen des Beschenkten sowie eine persönliche Grußbotschaft ein.
                         </p>
                     </div>
 
                     <div class="voucher-step-card">
                         <div class="voucher-step-num">3</div>
-                        <h4>Bezahlen &amp; Sofort drucken</h4>
-                        <p>
+                        <h4 data-i18n="step3Title">Bezahlen &amp; Sofort drucken</h4>
+                        <p data-i18n="step3Text">
                             Bezahlen Sie bequem per Kreditkarte oder PayPal. Der Gutschein steht sofort als Print@Home PDF zum Download und Ausdrucken bereit.
                         </p>
                     </div>
@@ -374,14 +382,14 @@
                 <!-- Cross Promotion to PC CADDIE App -->
                 <div class="voucher-app-cross">
                     <div class="voucher-app-text">
-                        <span class="service-highlight-tag">Mobile Anwendung</span>
-                        <h4>Gutscheine auch mobil in der PC CADDIE App kaufen &amp; verwalten</h4>
-                        <p>
+                        <span class="service-highlight-tag" data-i18n="appTag">Mobile Anwendung</span>
+                        <h4 data-i18n="appTitle">Gutscheine auch mobil in der PC CADDIE App kaufen &amp; verwalten</h4>
+                        <p data-i18n="appText">
                             In der offiziellen PC CADDIE App für Gut Wissmannshof können Sie Gutscheine direkt auf dem Smartphone erwerben, speichern und vor Ort bargeldlos einlösen.
                         </p>
                     </div>
                     <div>
-                        <a href="pccaddie-app.html" class="btn btn-gold" style="white-space: nowrap; font-size: 0.9rem; padding: 10px 20px;">
+                        <a href="pccaddie-app.html" class="btn btn-gold" style="white-space: nowrap; font-size: 0.9rem; padding: 10px 20px;" data-i18n="appBtn">
                             Zur PC CADDIE App Info →
                         </a>
                     </div>
@@ -395,54 +403,54 @@
         <section class="voucher-section">
             <div class="container">
                 <div class="voucher-sec-header">
-                    <span class="voucher-eyebrow">Gut zu wissen</span>
-                    <h2>Häufige Fragen zu Gutscheinen</h2>
+                    <span class="voucher-eyebrow" data-i18n="faqEyebrow">Gut zu wissen</span>
+                    <h2 data-i18n="faqTitle">Häufige Fragen zu Gutscheinen</h2>
                 </div>
 
                 <div class="voucher-faq-wrap">
                     <details class="voucher-faq-item" open>
-                        <summary class="voucher-faq-summary">Wie und wann erhalte ich den Gutschein?</summary>
-                        <p>
+                        <summary class="voucher-faq-summary" data-i18n="faq1Q">Wie und wann erhalte ich den Gutschein?</summary>
+                        <p data-i18n="faq1A">
                             Direkt nach erfolgreicher Bezahlung im PC CADDIE Portal wird der Gutschein als PDF-Datei erzeugt. Sie können ihn sofort herunterladen und ausdrucken oder digital per E-Mail an den Beschenkten weiterleiten. Zusätzlich erhalten Sie eine Bestätigung an Ihre E-Mail-Adresse.
                         </p>
                     </details>
 
                     <details class="voucher-faq-item">
-                        <summary class="voucher-faq-summary">Wo können die Gutscheine eingelöst werden (auch im Hotel &amp; Restaurant)?</summary>
-                        <p>
+                        <summary class="voucher-faq-summary" data-i18n="faq2Q">Wo können die Gutscheine eingelöst werden (auch im Hotel &amp; Restaurant)?</summary>
+                        <p data-i18n="faq2A">
                             Unsere Gutscheine gelten im gesamten <strong>Golf- und Freizeitbereich</strong> von Gut Wissmannshof (Greenfee, Golfcarts, Pro Shop, Golfakademie, Driving Range und Adventure Golf). Da das <strong>Hotel und das Restaurant</strong> wirtschaftlich eigenständige Bereiche sind, können unsere Golf-Gutscheine dort nicht eingelöst werden. Gutscheine für das Hotel oder Restaurant können Sie direkt auf der dortigen Webseite bestellen.
                         </p>
                         <div style="margin-top: 12px;">
-                            <a href="https://hotel-wissmannshof.com/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 700; color: var(--color-primary, #0D2218); background: #FAF7EE; border: 1.5px solid var(--color-gold, #B8963E); padding: 7px 16px; border-radius: 999px; text-decoration: none;">
+                            <a href="https://hotel-wissmannshof.com/" target="_blank" rel="noopener" data-i18n="faq2Btn" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 700; color: var(--color-primary, #0D2218); background: #FAF7EE; border: 1.5px solid var(--color-gold, #B8963E); padding: 7px 16px; border-radius: 999px; text-decoration: none;">
                                 Zur Webseite von Hotel &amp; Restaurant ↗
                             </a>
                         </div>
                     </details>
 
                     <details class="voucher-faq-item">
-                        <summary class="voucher-faq-summary">Wie lange ist ein Gutschein von Gut Wissmannshof gültig?</summary>
-                        <p>
+                        <summary class="voucher-faq-summary" data-i18n="faq3Q">Wie lange ist ein Gutschein von Gut Wissmannshof gültig?</summary>
+                        <p data-i18n="faq3A">
                             Unsere Gutscheine haben die gesetzliche Gültigkeitsdauer von <strong>3 vollen Kalenderjahren</strong> ab dem Ausstellungsdatum. Der Beschenkte hat also reichlich Zeit, seinen Gutschein ganz entspannt einzulösen.
                         </p>
                     </details>
 
                     <details class="voucher-faq-item">
-                        <summary class="voucher-faq-summary">Kann das Guthaben in Teilbeträgen eingelöst werden?</summary>
-                        <p>
+                        <summary class="voucher-faq-summary" data-i18n="faq4Q">Kann das Guthaben in Teilbeträgen eingelöst werden?</summary>
+                        <p data-i18n="faq4A">
                             Ja, absolut! Wertgutscheine müssen nicht auf einmal eingelöst werden. Ein verbleibendes Restguthaben bleibt auf dem Gutscheincode gespeichert und kann bei folgenden Besuchen flexibel weiter genutzt werden.
                         </p>
                     </details>
 
                     <details class="voucher-faq-item">
-                        <summary class="voucher-faq-summary">Gibt es Gutscheine für Firmen, Jubiläen und Incentives?</summary>
-                        <p>
+                        <summary class="voucher-faq-summary" data-i18n="faq5Q">Gibt es Gutscheine für Firmen, Jubiläen und Incentives?</summary>
+                        <p data-i18n="faq5A">
                             Sehr gerne! Wenn Sie Gutscheine für Mitarbeiter, Geschäftspartner oder Firmenevents in größerer Stückzahl oder mit individuellem Branding wünschen, berät Sie unser Service-Team persönlich. Rufen Sie uns einfach an oder schreiben Sie an <a href="mailto:info@wissmannshof.de">info@wissmannshof.de</a>.
                         </p>
                     </details>
 
                     <details class="voucher-faq-item">
-                        <summary class="voucher-faq-summary">Kann ich Gutscheine auch vor Ort im Service Center erwerben?</summary>
-                        <p>
+                        <summary class="voucher-faq-summary" data-i18n="faq6Q">Kann ich Gutscheine auch vor Ort im Service Center erwerben?</summary>
+                        <p data-i18n="faq6A">
                             Selbstverständlich. Sie können Gutscheine auch jederzeit während der Öffnungszeiten persönlich im Golfsekretariat und Pro Shop erwerben.
                         </p>
                     </details>
@@ -466,13 +474,13 @@
                         Wissmannshof 1<br>
                         34355 Staufenberg
                     </p>
-                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 8px;">
+                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 8px;" data-i18n="footerSub">
                         18-Loch Resort Course, Canyon Academy Kurs, Adventure Golf &amp; Premium-Golfresort.
                     </p>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Direktkontakt &amp; Anreise</h4>
+                    <h4 data-i18n="footerContactHeading">Direktkontakt &amp; Anreise</h4>
                     <p>Golfsekretariat: <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a></p>
                     <p>Hotel &amp; Restaurant: <a href="tel:+4955439992239">+49 (0) 55 43 / 999 22 39</a></p>
                     <p>Digitale Rezeption (24/7): <a href="#" onclick="openVoiceReceptionist('footer'); return false;" style="color: var(--color-gold-light, #D4AF37); font-weight: 600;">Jetzt im Browser sprechen →</a></p>
@@ -483,37 +491,38 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Resort &amp; Online-Services</h4>
+                    <h4 data-i18n="footerServicesHeading">Resort &amp; Online-Services</h4>
                     <ul class="footer-links">
-                        <li><a href="gutscheine.html" style="color: var(--color-gold-light, #D4AF37); font-weight: 700;">Gutscheine online kaufen</a></li>
-                        <li><a href="pccaddie-app.html">PC CADDIE App Übersicht</a></li>
-                        <li><a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=tt_timetable_course" target="_blank" rel="noopener">Startzeiten online reservieren</a></li>
-                        <li><a href="gast-info.html">Gast-Informationen &amp; Greenfee</a></li>
+                        <li><a href="gutscheine.html" style="color: var(--color-gold-light, #D4AF37); font-weight: 700;" data-i18n="footerLinkVouchers">Gutscheine online kaufen</a></li>
+                        <li><a href="pccaddie-app.html" data-i18n="footerLinkApp">PC CADDIE App Übersicht</a></li>
+                        <li><a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=tt_timetable_course" target="_blank" rel="noopener" data-i18n="footerLinkTeeTimes">Startzeiten online reservieren</a></li>
+                        <li><a href="gast-info.html" data-i18n="footerLinkGuestInfo">Gast-Informationen &amp; Greenfee</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Rechtliches &amp; Information</h4>
+                    <h4 data-i18n="footerLegalHeading">Rechtliches &amp; Information</h4>
                     <ul class="footer-links">
-                        <li><a href="impressum.html">Impressum</a></li>
-                        <li><a href="datenschutz.html">Datenschutz</a></li>
-                        <li><a href="karriere.html">Karriere im Resort</a></li>
-                        <li><a href="#" onclick="window.SGRConsent && window.SGRConsent.openSettings(); return false;">Cookie-Einstellungen</a></li>
+                        <li><a href="impressum.html" data-i18n="footerImprint">Impressum</a></li>
+                        <li><a href="datenschutz.html" data-i18n="footerPrivacy">Datenschutz</a></li>
+                        <li><a href="karriere.html" data-i18n="footerCareer">Karriere im Resort</a></li>
+                        <li><a href="#" onclick="window.SGRConsent && window.SGRConsent.openSettings(); return false;" data-i18n="footerCookies">Cookie-Einstellungen</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <div class="footer-bottom-inner">
-                    <p>&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle Rechte vorbehalten.</p>
-                    <p class="footer-tagline">Besser als gut. Ihr Premium-Golf-Erlebnis.</p>
+                    <p data-i18n="footerCopyright">&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle Rechte vorbehalten.</p>
+                    <p class="footer-tagline" data-i18n="footerTagline">Besser als gut. Ihr Premium-Golf-Erlebnis.</p>
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="cookie-consent.js?v=1790864300000"></script>
+    <script src="gutscheine.js?v=1794000000000"></script>
+    <script src="cookie-consent.js?v=1794000000000"></script>
     <script src="analytics-tracker.js?v=1790864300000" defer></script>
     <script src="voice-receptionist.js?v=2"></script>
     <script src="https://ionos.ai-voicereceptionist.com/widget/v1/embed.js" data-agent-id="c79edcd2-83ef-4eee-93cb-0ee927e0b73a" defer></script>

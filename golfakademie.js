@@ -6,9 +6,9 @@
     'use strict';
 
     const urlParams = new URLSearchParams(window.location.search);
-const urlLang = urlParams.get('lang');
-let currentLang = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
+    const urlLang = urlParams.get('lang');
+    let currentLang = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+    if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') currentLang = 'de';
 
     const TRANSLATIONS = {
         de: {
@@ -17,7 +17,7 @@ if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
             navAdvGolf: 'Adventure Golf',
             navMember: 'Mitglied werden',
             navGuest: 'Gast-Info',
-            navAcademy: 'Golf Akademie',
+            navAcademy: 'Akademie',
             navNews: 'WiHo-News',
             navCareer: 'Karriere',
             navWebcam: 'WEBCAM',
@@ -182,7 +182,7 @@ if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
             navAdvGolf: 'Adventure Golf',
             navMember: 'Become a Member',
             navGuest: 'Guest Info',
-            navAcademy: 'Golf Academy',
+            navAcademy: 'Academy',
             navNews: 'WiHo News',
             navCareer: 'Careers',
             navWebcam: 'WEBCAM',
@@ -340,6 +340,171 @@ if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
             footerCookies: 'Cookie Settings',
             footerCopyright: '&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. All rights reserved.',
             footerTagline: 'Better than good. Your premium golf experience.'
+        },
+        nl: {
+            // Navigation
+            navCourse: 'Golf Course',
+            navAdvGolf: 'Adventure Golf',
+            navMember: 'Lid worden',
+            navGuest: 'Gastinfo',
+            navAcademy: 'Academie',
+            navNews: 'WiHo-Nieuws',
+            navCareer: 'Vacatures',
+            navWebcam: 'WEBCAM',
+            navBookTeeTime: 'Starttijd boeken',
+
+            // Hero
+            heroBadge: 'Sport- en Golf-Resort Gut Wissmannshof',
+            heroTitle: 'Golfacademie &amp; Coaching',
+            heroLead: 'Of het nu gaat om uw eerste slagen in een kennismakingscursus, een gedegen baanpermissie-cursus (DGV/GVB), individuele privélessen of gespecialiseerde clinics over golfmentaliteit en regels: onze PGA-professionals begeleiden u met moderne methodieken naar uw beste spel.',
+            btnHeroCourses: 'Cursusaanbod ontdekken ↓',
+            btnHeroDates: 'Cursussen &amp; Info',
+            btnHeroBook: 'Les bij een pro boeken',
+
+            // Facilities
+            fac1Title: '25 Overdekte Afslagplaatsen',
+            fac1Desc: 'Weeronafhankelijk trainen met moderne ballenautomaten &amp; doelgreens.',
+            fac2Title: 'Putting &amp; Chipping Areal',
+            fac2Desc: 'Ruime oefengreens met realistische breaks en oefenbunkers.',
+            fac3Title: 'Canyon Academy Course',
+            fac3Desc: 'Ideaal voor praktijkgerichte korte-speltraining en ontspannen beginnersrondes.',
+            fac4Title: 'Moderne Analyse',
+            fac4Desc: 'Nauwkeurige swing- en balvluchtoptimalisatie bij onze PGA-professionals.',
+
+            // Courses Section
+            courseTag: 'Trainingsaanbod',
+            courseHeading: 'Cursusprogramma op maat',
+            courseSub: 'Voor beginners, ambitieuze handicappers en ervaren clubspelers: vind het perfecte trainingsformat voor uw swing.',
+
+            // Card 1
+            c1Badge: 'Individueel &amp; Gericht',
+            c1Title: 'Privéles &amp; Personal Coaching',
+            c1Desc: 'De meest effectieve training voor snelle vooruitgang: sessies op maat met video- en balvluchtanalyse, volledig afgestemd op uw persoonlijke doelen.',
+            c1F1: 'Gedetailleerde swinganalyse &amp; correctie',
+            c1F2: 'Clubfitting &amp; materiaaladvies',
+            c1F3: 'Baantactiek &amp; baanles over 9 of 18 holes',
+            c1F4: 'Flexibele afspraakplanning naar wens',
+            c1Btn: 'Les boeken',
+
+            // Card 2
+            c2Badge: 'Team &amp; Dynamiek',
+            c2Title: 'Groepstraining &amp; Club-Clinics',
+            c2Desc: 'Samen trainen, van elkaar leren en plezier hebben: regelmatige thematrainingen voor leden en teams tegen aantrekkelijke tarieven.',
+            c2F1: 'Thema’s: Driver &amp; lengte, wedge-precisie, bunkerspel',
+            c2F2: 'Kleine, homogene groepen voor maximale aandacht',
+            c2F3: 'Regelmatige wekelijkse data',
+            c2F4: 'Optimale voorbereiding op wedstrijden',
+            c2Btn: 'Groep aanvragen',
+
+            // Card 3
+            c3Badge: 'Instap zonder voorkennis',
+            c3Title: 'Kennismakingscursus Golf',
+            c3Desc: 'Ontdek de fascinatie van golf in een ontspannen sfeer. Kom gewoon langs en maak uw eerste swings op de Driving Range!',
+            c3F1: '2 uur durende cursus onder begeleiding van PGA-pros',
+            c3F2: 'Oefenballen inbegrepen',
+            c3F3: 'Basisprincipes van afslaan, chippen &amp; putten',
+            c3F4: 'Geen ervaring of lidmaatschap vereist',
+            c3Btn: 'Data bekijken',
+
+            // Card 4
+            c4Badge: 'Het officiële golfbewijs',
+            c4Title: 'DGV-Baanpermissie / Handicap 54',
+            c4Desc: 'Uw gestructureerde en ontspannen weg naar zelfstandig golfen op topbanen wereldwijd – met officieel DGV-certificaat.',
+            c4F1: 'Theorie: golfregels &amp; etiquette praktijkgericht uitgelegd',
+            c4F2: 'Praktijk: lang &amp; kort spel, bunkers &amp; putten',
+            c4F3: 'Baanrondes op de 18-holes Resort Course &amp; Canyon Course',
+            c4F4: 'Officieel DGV-examen in een ontspannen sfeer',
+            c4Btn: 'Baanpermissie kiezen',
+
+            // Card 5
+            c5Badge: 'Speciale Workshops',
+            c5Title: 'Mentaal, Regels &amp; Speciale Clinics',
+            c5Desc: 'Meer dan alleen swingtechniek: verdiep uw kennis in gespecialiseerde workshops om uw scorepotentieel op de baan volledig te benutten.',
+            c5F1: '<strong>Mentale training:</strong> pre-shot routine, focus &amp; rust',
+            c5F2: '<strong>Regelpraktijk:</strong> ontwijken, hindernissen &amp; actuele regels',
+            c5F3: '<strong>Lezingen &amp; Fitness:</strong> biomechanica, blessurepreventie &amp; voeding',
+            c5F4: 'Boeiende avond- en weekendformats',
+            c5Btn: 'Workshop aanvragen',
+
+            // Card 6
+            c6Badge: 'Business &amp; Events',
+            c6Title: 'Bedrijfsuitjes &amp; Golf-Incentives',
+            c6Desc: 'Verras medewerkers, partners of klanten met een onvergetelijke golfdag op Gut Wissmannshof inclusief eersteklas resorthotel-gastronomie.',
+            c6F1: 'Exclusieve clinic &amp; gezellige fun-wedstrijd',
+            c6F2: 'Uitstekend te combineren met 18-holes Adventure Golf',
+            c6F3: 'Zonneterras &amp; barbecue na afloop',
+            c6F4: 'Volledig op maat samengesteld volgens uw wensen',
+            c6Btn: 'Event aanvragen',
+
+            // Dates Section
+            datesTag: 'Cursusprogramma &amp; Coaching',
+            datesHeading: 'Cursussen &amp; Trainingsinformatie',
+            datesSub: 'Overzicht van onze cursusformats en trainingsmogelijkheden. Hieronder vindt u actuele informatie over data, boekingsmogelijkheden en de komende seizoensfasen.',
+            d1Month: 'Cursus',
+            d1Year: 'Info',
+            d1Title: 'Kennismakingscursus Golf',
+            d1Desc: 'Instap in de golfsport: intensieve kennismaking op de Driving Range &amp; oefengreens onder professionele begeleiding van onze PGA-pros.',
+            d1Meta: 'ℹ️ Data, cursusvorm en details worden binnenkort bekendgemaakt.',
+
+            d2Month: 'DGV',
+            d2Year: 'Info',
+            d2Title: 'DGV-Baanpermissie / Hcp 54',
+            d2Desc: 'Compacte cursussen en weekendcursussen voor de officiële baanpermissie met praktijk- en theorielessen en een ontspannen examen.',
+            d2Meta: 'ℹ️ Data, cursusvorm en details worden binnenkort bekendgemaakt.',
+
+            d3Month: 'Clinic',
+            d3Year: 'Info',
+            d3Title: 'Speciale Clinics (Kort Spel &amp; Baanstrategie)',
+            d3Desc: 'Gerichte trainingsworkshops in kleine groepen voor pitchen, bunkerslagen, baanstrategie en mentale training.',
+            d3Meta: 'ℹ️ Data, thema’s en details worden binnenkort bekendgemaakt.',
+
+            d4Month: 'Online',
+            d4Year: 'Boeken',
+            d4Title: 'Individuele Privélessen',
+            d4Desc: 'Privéles op maat op afspraak. Gemakkelijk direct online te boeken via PC CADDIE of via het clubsecretariaat.',
+            d4Meta: '⚡ Direct online te boeken via PC CADDIE',
+
+            seasonAutumnTitle: '<span>🍂</span> Herfstseizoen 2026',
+            seasonAutumnText: 'Individuele golflessen en swinganalyses gaan in de herfst gewoon door. Dankzij 25 overdekte afslagplaatsen traint u bij ons altijd droog.',
+            seasonWinterTitle: '<span>❄️</span> Winterseizoen 2026/27',
+            seasonWinterText: 'Voor het winterseizoen (november tot april) bieden wij gerichte privélessen, winter-range-sessies en jeugdtraining aan. Afspraken in onderling overleg.',
+            seasonNextYearTitle: '<span>☀️</span> Vooruitblik Seizoen 2027',
+            seasonNextYearText: 'Het nieuwe, uitgebreide cursusprogramma (kennismakingscursussen, DGV-baanpermissie &amp; speciale clinics) voor voorjaar/zomer 2027 bevindt zich in de eindfase en wordt hier binnenkort gepubliceerd.',
+
+            // Booking & Contact
+            bookingTag: 'Direct Contact',
+            bookingHeading: 'Golflessen of cursus aanvragen',
+            bookingSub: 'Heeft u vragen over onze cursussen of wilt u een individuele les afspreken? Neem gerust contact op via het formulier, e-mail of boek direct online via PC CADDIE.',
+            pccaddieBoxTitle: '⚡ Direct boeken via PC CADDIE',
+            pccaddieBoxDesc: 'Boek uw golflessen eenvoudig in realtime via het officiële PC CADDIE lesrooster.',
+            btnPCCaddieCoach: 'Naar het PC CADDIE Lesboekingsportaal ↗',
+            formCardTitle: 'Cursus- / Trainingsaanvraag',
+            formCardSub: 'Wij nemen zo snel mogelijk persoonlijk contact met u op.',
+            labelFormat: 'Gewenst cursusformat *',
+            optFormat1: 'Kennismakingscursus Golf',
+            optFormat2: 'DGV-Baanpermissie / Hcp 54 cursus',
+            optFormat3: 'Individuele les / Privétraining',
+            optFormat4: 'Groepstraining / Club-Clinic',
+            optFormat5: 'Speciale Workshop (Regels / Mentaal / Lezing)',
+            optFormat6: 'Bedrijfsuitje / Groep',
+            optFormat7: 'Algemeen trainingsadvies',
+            labelName: 'Uw naam *',
+            labelPhone: 'Telefoonnummer *',
+            labelEmail: 'E-mailadres *',
+            labelMsg: 'Uw bericht of gewenste data (optioneel)',
+            btnSubmit: 'Aanvraag versturen',
+            formPrivacyNote: 'Uw aanvraag wordt per e-mail verzonden naar info@wissmannshof.de.',
+
+            // Footer
+            footerDesc: '18-Holes Resort Course, Canyon Academy Course, Driving Range &amp; Golfacademie.',
+            footerDirectHeading: 'Direct contact &amp; Route',
+            footerLegalHeading: 'Juridisch &amp; Informatie',
+            footerImprint: 'Colofon / Impressum',
+            footerPrivacy: 'Privacyverklaring',
+            footerCareer: 'Werken bij het Resort',
+            footerCookies: 'Cookie-instellingen',
+            footerCopyright: '&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle rechten voorbehouden.',
+            footerTagline: 'Beter dan goed. Uw premium golfevenement.'
         }
     };
 
@@ -347,6 +512,11 @@ if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
         currentLang = lang;
         try {
             localStorage.setItem('sgr_lang', lang);
+            const url = new URL(window.location.href);
+            if (url.searchParams.has('lang')) {
+                url.searchParams.set('lang', lang);
+                window.history.replaceState({}, '', url.toString());
+            }
         } catch (e) {}
         document.documentElement.lang = lang;
 

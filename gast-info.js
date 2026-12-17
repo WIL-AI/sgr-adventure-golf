@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
  Sport- und Golf-Resort Gut Wissmannshof - Gäste-Info Landing Page JS
  Interactive Logic, Bilingual Translation Engine (DE / EN) & Form Handler
  ========================================================================== */
@@ -233,17 +233,17 @@ const translations = {
  navHotel: "Hotel & Dining",
  navBtnBooking: "Book Tee Time",
 
- tagMap: "Lage &amp; Anreise",
-        mapHeading: "Schnelle Anfahrt zum Gut Wissmannshof",
-        mapSub: "Im malerischen Dreiländereck Hessen, Niedersachsen und Thüringen – nur ca. 15 Minuten von Kassel und wenige Fahrminuten von der A7 entfernt.",
-        mapCardTitle: "Ihr Weg zu uns",
-        navAlertTitle: "Wichtiger Navigationshinweis:",
-        navAlertText: "Für eine stets korrekte und direkte Zielführung geben Sie in Ihr Navigationsgerät bitte immer die vollständige Adresse mit der Straße <strong>„Wissmannshof 1“ (in 34355 Staufenberg)</strong> ein.",
-        tip1Title: "Über die Autobahn A7:",
-        tip1Desc: "Ausfahrt Kassel-Nord oder Hedemünden / Hann. Münden – von dort bequem ausgeschildert.",
-        tip2Title: "Kostenfreie Parkplätze &amp; E-Ladestationen:",
-        tip2Desc: "Großzügige Parkmöglichkeiten direkt am Clubhaus und Resorthotel vorhanden.",
-        btnGoogleRoute: "Schnelle Route mit Google Maps berechnen ↗",
+ tagMap: "Location &amp; Directions",
+        mapHeading: "Fast Route to Gut Wissmannshof",
+        mapSub: "Located in the scenic border triangle of Hesse, Lower Saxony, and Thuringia – just 15 minutes from Kassel and minutes off the A7 motorway.",
+        mapCardTitle: "Your Way to Us",
+        navAlertTitle: "Important Navigation Note:",
+        navAlertText: "For accurate satellite navigation, please always enter the full street address <strong>\"Wissmannshof 1\" (34355 Staufenberg)</strong> into your GPS device.",
+        tip1Title: "Via the A7 Motorway:",
+        tip1Desc: "Exit Kassel-Nord or Hedemünden / Hann. Münden – clearly signposted from there.",
+        tip2Title: "Free Parking &amp; EV Charging:",
+        tip2Desc: "Spacious parking directly adjacent to the clubhouse and resort hotel.",
+        btnGoogleRoute: "Calculate Route with Google Maps ↗",
         heroBadge: "Guests & Visitors Warmly Welcome",
  heroTitle: "Information for <span class=\"hero-gold-text\">Our Guests.</span>",
  heroLead: "Experience one of Germany's most captivating 18-hole golf resorts – with an incomparable highlight: Our resort hotel is located directly on the course. Step right out of your room onto the fairway. Modern golf carts, extensive practice areas, and genuine hospitality ensure an unforgettable golf day.",
@@ -259,17 +259,6 @@ const translations = {
  trust4Title: "From Room to Fairway",
  trust4Sub: "Hotel & dining right on the golf course",
 
- tagMap: "Lage &amp; Anreise",
-        mapHeading: "Schnelle Anfahrt zum Gut Wissmannshof",
-        mapSub: "Im malerischen Dreiländereck Hessen, Niedersachsen und Thüringen – nur ca. 15 Minuten von Kassel und wenige Fahrminuten von der A7 entfernt.",
-        mapCardTitle: "Ihr Weg zu uns",
-        navAlertTitle: "Wichtiger Navigationshinweis:",
-        navAlertText: "Für eine stets korrekte und direkte Zielführung geben Sie in Ihr Navigationsgerät bitte immer die vollständige Adresse mit der Straße <strong>„Wissmannshof 1“ (in 34355 Staufenberg)</strong> ein.",
-        tip1Title: "Über die Autobahn A7:",
-        tip1Desc: "Ausfahrt Kassel-Nord oder Hedemünden / Hann. Münden – von dort bequem ausgeschildert.",
-        tip2Title: "Kostenfreie Parkplätze &amp; E-Ladestationen:",
-        tip2Desc: "Großzügige Parkmöglichkeiten direkt am Clubhaus und Resorthotel vorhanden.",
-        btnGoogleRoute: "Schnelle Route mit Google Maps berechnen ↗",
         tagGreenfee: "Transparent Playing Rates",
  greenfeeHeading: "Green Fee Overview",
  greenfeeSub: "Choose your ideal round at Gut Wissmannshof. All green fee rates include full use of all practice facilities and statutory VAT.",
@@ -442,14 +431,223 @@ const translations = {
  fTerms: "Terms & Course Rules",
  fCopyright: "&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. All rights reserved.",
  fTagline: "Better than good. Your premium golf resort experience."
+ },
+ nl: {
+ navGreenfee: "Greenfee & Tarieven",
+ navAbos: "5+1 Abonnementen",
+ navEquipment: "Carts & Verhuur",
+ navAdventure: "Cursussen & Adventure",
+ navKnigge: "Gast-Etiquette",
+ navHotel: "Hotel & Genieten",
+ navBtnBooking: "Starttijd boeken",
+
+ tagMap: "Ligging &amp; Route",
+ mapHeading: "Snel naar Gut Wissmannshof",
+ mapSub: "In het schilderachtige drielandenpunt van Hessen, Nedersaksen en Thüringen – slechts ca. 15 minuten van Kassel en enkele minuten vanaf de snelweg A7.",
+ mapCardTitle: "Uw route naar ons",
+ navAlertTitle: "Belangrijke navigatietip:",
+ navAlertText: "Voor een nauwkeurige routebegeleiding voert u in uw navigatiesysteem altijd het volledige adres met straatnaam in: <strong>„Wissmannshof 1“ (34355 Staufenberg)</strong>.",
+ tip1Title: "Via de snelweg A7:",
+ tip1Desc: "Afslag Kassel-Nord of Hedemünden / Hann. Münden – vanaf daar duidelijk bewegwijzerd.",
+ tip2Title: "Gratis parkeren &amp; E-laadpalen:",
+ tip2Desc: "Ruime parkeergelegenheid direct bij het clubhuis en het resorthotel.",
+ btnGoogleRoute: "Route berekenen met Google Maps ↗",
+
+ heroBadge: "Gasten & Bezoekers van harte welkom",
+ heroTitle: "Informatie voor <span class=\"hero-gold-text\">onze gasten.</span>",
+ heroLead: "18-holes Resort Course, moderne e-carts, ruime oefenfaciliteiten & hartelijke gastvrijheid direct bij het resorthotel.",
+ btnHeroBook: "Starttijd aanvragen & reserveren",
+ btnHeroPrices: "Greenfee & Prijzen in één oogopslag ↓",
+
+ trust1Title: "18-Holes Resort Course",
+ trust1Sub: "Baan Blauw-Geel · Het hele jaar bespeelbaar",
+ trust2Title: "Moderne E-Cart Vloot",
+ trust2Sub: "9-holes, 18-holes & exclusieve VIP-carts",
+ trust3Title: "Early Bird & Sundowner vanaf € 80",
+ trust3Sub: "Vroeg in de ochtend & laat in de middag",
+ trust4Title: "Van uw kamer de fairway op",
+ trust4Sub: "Hotel & gastronomie direct aan de golfbaan",
+
+ tagGreenfee: "Transparante speeltarieven",
+ greenfeeHeading: "Greenfee-overzicht",
+ greenfeeSub: "Kies uw ideale ronde op Gut Wissmannshof. Alle greenfeetarieven zijn inclusief gebruik van alle oefenfaciliteiten en btw.",
+
+ badge18L: "Top-Belevenis",
+ card18Title: "18-Holes Resort-Ronde",
+ card18Course: "Baan Blauw-Geel",
+ card18Desc: "De volledige afstand: adembenemende uitzichten, uitdagende greens en perfect verzorgde fairways.",
+ rowWeekday: "Maandag – Vrijdag <small>(werkdagen)</small>",
+ rowWeekend: "Zaterdag, Zondag & Feestdagen",
+ rowSundowner: "Early Bird & Sundowner",
+ rowSundownerSub: "’s Ochtends tot 09:00 uur & ’s avonds vanaf 17:00 uur",
+ btnBook18: "18-Holes starttijd boeken",
+
+ card9Title: "9-Holes Golfronde",
+ card9Course: "Baan op basis van beschikbaarheid",
+ card9Desc: "Perfect voor een ontspannen ronde na het werk of een kort golfuitstapje.",
+ row9Info: "Inclusief gebruik van Driving Range & kortspelgebied voorafgaand aan uw ronde.",
+ btnBook9: "9-Holes starttijd boeken",
+
+ cardCanyonTitle: "Canyon Academy Course",
+ cardCanyonCourse: "6-Holes Academy Banen <small style=\"display:block; font-size:0.8rem; color:var(--color-gold); font-weight:700; margin-top:3px;\">(Binnenkort 9 holes beschikbaar!)</small>",
+ cardCanyonDesc: "Ideaal om snel in te spelen, voor beginners zonder officiële handicap of voor gerichte korte-speltraining. Binnenkort staan hier 9 uitdagende holes voor u klaar!",
+ rowCanyonDaily: "Dagkaart Canyon Academy Course",
+ rowCanyonInfo: "Geen handicap vereist. Perfect te combineren met een les bij onze golfprofessionals.",
+ btnBookCanyon: "Canyon Academy Course aanvragen",
+
+ tagAbos: "Voordeel voor veelspelers",
+ abosHeading: "18-Holes & 9-Holes Abonnementen (5 plus 1)",
+ abosSub: "6 rondes spelen, slechts 5 betalen! Onze populaire 5+1 rittenkaarten zijn ideaal voor vaste gasten, vakantiegangers en partners.",
+ badge5plus1: "5 + 1 Gratis",
+ abo18Title: "18-Holes Abonnement (6 Rondes)",
+ abo18Desc: "Volledige 18-holes rondes op de Resort Course met aantrekkelijk prijsvoordeel.",
+ aboWeekday: "Doordeweeks (ma.–vr.)",
+ aboAllDays: "Alle dagen incl. weekend",
+ abo18SaveWk: "(U bespaart € 100!)",
+ abo18SaveAll: "(U bespaart € 110!)",
+ btnAbo18: "18-Holes abonnement aanvragen",
+
+ abo9Title: "9-Holes Abonnement (6 Rondes)",
+ abo9Desc: "6 flexibele 9-holes rondes voor snelle rondes doordeweeks of in het weekend.",
+ abo9SaveWk: "(U bespaart € 60!)",
+ abo9SaveAll: "(U bespaart € 70!)",
+ btnAbo9: "9-Holes abonnement aanvragen",
+
+ tagEquipment: "Comfort tijdens uw ronde",
+ equipHeading: "E-Carts, Trolleys & Huurclubs",
+ equipSub: "Geniet van uw ronde met maximaal rijcomfort of huur ter plaatse eenvoudig hoogwaardige golfuitrusting.",
+ equipCartTitle: "E-Carts (Golfbuggy’s)",
+ equipCartDesc: "Moderne vloot voor ontspannen rijden door het heuvelachtige landschap.",
+ cart9: "9-Holes E-Cart",
+ cart18Reg: "18-Holes E-Cart <small>(Hotelgasten & reg. greenfee)</small>",
+ cart18Spec: "18-Holes E-Cart <small>(bij speciale tarieven)</small>",
+ cartVIP: "18-Holes VIP-Cart",
+ cartHint: "Tip: reserveer e-carts bij voorkeur tijdig vooraf!",
+
+ equipETrolleyTitle: "Elektrische Trolleys",
+ equipETrolleyDesc: "Moeiteloos wandelen: krachtige e-trolleys voor de gehele 18-holes ronde.",
+ per18Round: "per 18-holes ronde",
+ eTrolleyExtra: "Incl. volledig opgeladen accu en eenvoudige snelheidsregeling.",
+
+ equipPullTitle: "Trektrolleys",
+ equipPullDesc: "Stevige, soepel lopende trektrolleys voor uw eigen golftas.",
+ perDayRound: "per dag / ronde",
+ pullExtra: "Altijd spontaan verkrijgbaar bij het clubsecretariaat of bij de start.",
+
+ equipClubsTitle: "Huurset Golfclubs",
+ equipClubsDesc: "Volledige merkset voor dames of heren inclusief trektrolley.",
+ completeSetSub: "Complete set incl. trolley",
+ clubsExtra: "Rechts- en linkshandige sets beschikbaar voor gasten en beginners.",
+
+ tagAdv: "Vrijetijdsplezier voor iedereen",
+ advTitle: "Adventure Golf Wissmannshof",
+ advDesc: "18 spectaculaire kunstgrasbanen in piraten- en avonturendesign! Met bunkers, zwerfkeien, waterhindernissen en bruggen – het perfecte gezinsuitje direct bij het resort.",
+ advAdult: "Volwassenen",
+ advKid: "Kinderen (t/m 12 jaar)",
+ advNote: "Automatische club- en baluitgifte ter plaatse bij de ticketautomaat (dagelijks 07:00 – 21:00 uur bespeelbaar, afhankelijk van daglicht). 10-rittenkaarten en gezinskaarten beschikbaar.",
+ btnAdvPage: "Naar de Adventure Golf infopagina ↗",
+
+ tagKnigge: "Goed om te weten",
+ kniggeHeading: "Belangrijke info voor uw speeldag",
+ kniggeSub: "Wij willen dat uw verblijf bij ons volledig ontspannen en geslaagd is. Hier vindt u de belangrijkste richtlijnen op een rij.",
+ knigge1Title: "Voorwaarden",
+ knigge1Desc: "Voor de 18-holes Resort Course is een officieel handicapbewijs (Hcp 54 / GVB) vereist. De Canyon Academy Course kan ook zonder handicap worden gespeeld.",
+ knigge2Title: "Dresscode & Spikes",
+ knigge2Desc: "Wij verzoeken u om gepaste golfkleding (softspikes of noppenschoenen). Spijkerbroeken, mouwloze shirts (heren) of trainingspakken zijn op de baan niet toegestaan.",
+ knigge3Title: "Honden tijdens de ronde",
+ knigge3Desc: "Goed opgevoede honden zijn aangelijnd van harte welkom op onze baan. Neem alstublieft poepzakjes mee en houd rekening met medespelers.",
+ knigge4Title: "Starttijden & Check-in",
+ knigge4Desc: "Meld u alstublieft minimaal 15 minuten voor uw gereserveerde starttijd aan bij het clubsecretariaat, zodat u voldoende tijd heeft om in te slaan op de range.",
+
+ tagStay: "Stay & Play",
+ hotelHeading: "Hotel & Golf-Restaurant Wissmannshof",
+ hotelDesc: "Combineer uw golfronde met een eersteklas korte vakantie. Ons resorthotel biedt 53 stijlvolle kamers en suites in unieke ronde gebouwen – op slechts enkele stappen van de eerste tee.",
+ hotelP1Title: "Zonneterras:",
+ hotelP1Desc: "Verse regionale & mediterrane keuken met uitzicht over het meer",
+ hotelP2Title: "Golfarrangementen:",
+ hotelP2Desc: "Aantrekkelijke overnachtingspakketten inclusief greenfee & cart",
+ hotelP3Title: "Events & Groepen:",
+ hotelP3Desc: "De perfecte locatie voor bedrijfsuitjes, clubreizen en toernooien",
+ btnHotelView: "Hotel & Kamers bekijken ↗",
+ btnHotelCall: "Restaurant reserveren: +49 (0) 55 43 / 999 22 39",
+
+ tagDirect: "Direct contact",
+ contactHeading: "Starttijd aanvragen & Contact",
+ contactLead: "Reserveer uw gewenste starttijd eenvoudig via ons formulier of bel ons rechtstreeks op het secretariaat. Wij kijken uit naar uw bezoek!",
+ teamName: "Team Wissmannshof",
+ teamRole: "Clubsecretariaat & Gastenservice",
+ teamQuote: "„Wij reserveren graag uw starttijd en zetten uw e-cart met plezier voor u klaar.“",
+ lblGolfSec: "Golfsecretariaat",
+ lblHotelRest: "Hotel & Restaurant",
+ lblEmail: "E-mail",
+ lblAddress: "Adres",
+
+ pccBadge: "⚡ PC CADDIE://online",
+ pccCardTitle: "Realtime Starttijden Boeken",
+ pccCardDesc: "Boek uw gewenste starttijd direct en definitief in het live-systeem van PC CADDIE:",
+ btnPccDirect: "Nu via PC CADDIE boeken ↗",
+
+ pccPill: "Live Starttijden",
+ pccBannerTitle: "Liever direct online boeken?",
+ pccBannerSub: "Via PC CADDIE kunt u vrije starttijden in realtime reserveren:",
+ btnPccBanner: "Starttijd op PC CADDIE boeken ↗",
+ formDivider: "of stuur hier een vrijblijvende aanvraag",
+
+ formHeaderTitle: "Starttijd / Gastaanvraag versturen",
+ formHeaderSub: "Geef ons uw gewenste datum, tijd en aantal spelers door:",
+ lblRoundType: "Gewenste ronde / aanbieding *",
+ opt18: "18-Holes Resort-Ronde",
+ opt9: "9-Holes Ronde",
+ optSundowner: "Early Bird & Sundowner (€ 88)",
+ opt18Abo: "18-Holes Abonnement (5+1)",
+ opt9Abo: "9-Holes Abonnement (5+1)",
+ optCanyon: "Canyon Academy Course (6 Holes)",
+ optGroup: "Groeps- / Bedrijfstoernooi",
+ optHotelPkg: "Golf & Hotel Overnachtingspakket",
+ lblDate: "Gewenste datum *",
+ lblTime: "Gewenste tijd",
+ phTime: "bijv. ca. 10:30 uur",
+ lblPlayers: "Aantal spelers *",
+ lblCarts: "E-Carts gewenst?",
+ optNoCart: "Geen e-cart nodig",
+ opt1Cart: "1 E-Cart",
+ opt2Carts: "2 E-Carts",
+ optVipCart: "1 VIP-Cart",
+ optMoreCarts: "Meerdere carts (Groep)",
+ lblName: "Uw naam *",
+ phName: "Voor- en achternaam",
+ lblPhone: "Telefoonnummer *",
+ phPhone: "Voor bevestiging",
+ lblEmail: "Uw e-mailadres *",
+ phEmail: "naam@voorbeeld.nl",
+ lblMsg: "Speciale wensen / Bericht",
+ phMsg: "Huurclubs nodig, handicaps van spelers of restaurantreservering...",
+ btnSubmit: "Starttijd vrijblijvend aanvragen",
+ formDisclaimer: "Uw aanvraag wordt rechtstreeks naar ons secretariaat doorgestuurd.",
+
+ fColResort: "Aanbod & Resort",
+ fLinkHome: "Hoofdwebsite Wissmannshof",
+ fLinkMember: "Lid worden",
+ fLinkAdv: "Adventure Golf",
+ fLinkAcad: "Golfacademie",
+ fColContact: "Direct contact",
+ fPhoneSec: "Golfsecretariaat: <a href=\"tel:+495543999335\">+49 (0) 55 43 / 999 335</a>",
+ fPhoneHotel: "Hotel & Restaurant: <a href=\"tel:+4955439992239\">+49 (0) 55 43 / 999 22 39</a>",
+ fEmailSec: "E-mail: <a href=\"mailto:info@wissmannshof.de\">info@wissmannshof.de</a>",
+ fColLegal: "Juridisch",
+ fImprint: "Colofon / Impressum",
+ fPrivacy: "Privacyverklaring",
+ fTerms: "Algemene voorwaarden & Baanregels",
+ fCopyright: "&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle rechten voorbehouden.",
+ fTagline: "Beter dan goed. Uw premium golfevenement."
  }
 };
 
 // Global Language State (Shared across all pages)
 const urlParams = new URLSearchParams(window.location.search);
 const urlLang = urlParams.get('lang');
-let currentLang = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
+let currentLang = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') currentLang = 'de';
 
 document.addEventListener('DOMContentLoaded', () => {
  initLanguage();
@@ -474,6 +672,12 @@ function initLanguage() {
  btn.addEventListener('click', (e) => {
  e.preventDefault();
  setLanguage('en');
+ });
+ });
+ document.querySelectorAll('.lang-btn-nl').forEach(btn => {
+ btn.addEventListener('click', (e) => {
+ e.preventDefault();
+ setLanguage('nl');
  });
  });
 
@@ -502,6 +706,9 @@ function updateLanguageUI() {
  });
  document.querySelectorAll('.lang-btn-en').forEach(btn => {
  btn.classList.toggle('active', currentLang === 'en');
+ });
+ document.querySelectorAll('.lang-btn-nl').forEach(btn => {
+ btn.classList.toggle('active', currentLang === 'nl');
  });
 
  // Translate text nodes
@@ -629,7 +836,8 @@ function initBookingForm() {
 		const msg = document.getElementById('gf-msg').value.trim();
 
 		if (!name || !phone || !email || !date) {
-			alert(currentLang === 'de' ? 'Bitte füllen Sie alle Pflichtfelder aus.' : 'Please fill in all required fields.');
+			const reqMsg = currentLang === 'en' ? 'Please fill in all required fields.' : (currentLang === 'nl' ? 'Vul alstublieft alle verplichte velden in.' : 'Bitte füllen Sie alle Pflichtfelder aus.');
+			alert(reqMsg);
 			return;
 		}
 

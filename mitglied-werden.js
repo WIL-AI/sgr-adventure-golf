@@ -472,14 +472,248 @@ const translations = {
  fTerms: "Terms & Course Rules",
  fCopyright: "&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. All rights reserved.",
  fTagline: "One Price. One Promise. Golfing at Gut Wissmannshof."
+ },
+ nl: {
+ navPhilosophy: "Filosofie",
+ navMemberships: "Lidmaatschappen",
+ navTrial: "Kennismaken",
+ navContracts: "Transparantie",
+ navResort: "Resort",
+ navFaq: "FAQ",
+ navBtnContact: "Gesprek plannen",
+
+ heroBadge: "Sport- en Golf-Resort Gut Wissmannshof",
+ heroTitle: "Eén prijs.<br><span class=\"hero-gold-text\">Eén belofte.</span>",
+ heroLead: "Lidmaatschap op Gut Wissmannshof: vaste contributies, € 0 inschrijfgeld, geen extra heffingen en geen verrassingen achteraf.",
+ btnHeroTrial: "Proeflidmaatschap aanvragen",
+ btnHeroRates: "Tarieven in één oogopslag ↓",
+
+ trust1Title: "Het hele jaar bespeelbaar",
+ trust1Sub: "Volledig speelrecht op de Resort Course",
+ trust2Title: "€ 0 inschrijfgeld",
+ trust2Sub: "Geen inleg, geen participaties",
+ trust3Title: "Geen extra heffingen",
+ trust3Sub: "Investeringen worden door de exploitant gedragen",
+ trust4Title: "100% duidelijkheid",
+ trust4Sub: "Maandelijks zonder toeslag te betalen",
+
+ tagTransparency: "Maximale Transparantie",
+ pillarsHeading: "Drie dingen die u bij ons niet zult vinden",
+ pillarsSub: "Wij geloven dat modern golf draait om vertrouwen, duidelijkheid en betrouwbaarheid. Daarom laten we consequent alles weg wat elders ergernis oplevert.",
+ pillar1Title: "Geen inschrijfgeld",
+ pillar1Desc: "Lid worden van onze gemeenschap kost niets extra. U betaalt uw contributie en verder niets. Geen entreegeld, geen inschrijfgeld, geen inleg, geen participatiebewijs.",
+ pillar2Title: "Geen extra heffingen",
+ pillar2Desc: "Nieuwe beregening, nieuw machinepark, nieuw clubhuis: alles wat op de baan wordt geïnvesteerd, betalen wij als exploitant. Onze leden krijgen nooit een naheffing.",
+ pillar3Title: "Geen verborgen kosten",
+ pillar3Desc: "Uiteraard zijn er een speelrechtovereenkomst en algemene voorwaarden. Wij schrijven ze in duidelijke taal en geven ze vooraf. Wat er niet in staat, wordt later ook niet berekend.",
+ calloutTitle: "Volledige openheid vóór ondertekening:",
+ calloutSub: "U kunt ons inschrijfformulier, de spelvoorwaarden en algemene voorwaarden op elk moment inzien.",
+ btnCallout: "Inschrijfformulier & Voorwaarden (05/2026) bekijken",
+
+ tagFair: "Helder & Eerlijk",
+ ratesHeading: "Eén bedrag. Helder, vast, overzichtelijk.",
+ ratesSub: "U weet vanaf dag één precies wat het jaar kost. De contributie staat vast, wordt tussentijds niet aangepast en omvat alles wat bij uw lidmaatschap hoort. Desgewenst betaalt u maandelijks – zonder toeslag, gewoon in twaalf gelijke termijnen.",
+
+ badgeTrial: "Aanrader om te starten",
+ cardTrialTitle: "Proeflidmaatschap",
+ cardTrialSub: "Volledig speelrecht om vrijblijvend kennis te maken",
+ priceTrialPeriod: "per maand <span class=\"price-yearly-sub\">(€ 1.020 per jaar)</span>",
+ trialF1: "Volledig speelrecht op de 18-holes Resort Course & Canyon Course",
+ trialF2: "Volledig gebruik van alle trainingsfaciliteiten (Driving Range, Pitching & Putting)",
+ trialF3: "Officieel DGV-pasje & handicapregistratie",
+ trialF4: "Alle reguliere clubvoordelen & gastenprivileges",
+ trialF5: "Vrij gebruik van alle oefenfaciliteiten (Driving Range & greens)",
+ trialF6: "12 maanden kennismakingsfase – transparante instap",
+ btnSelectTrial: "Proeflidmaatschap aanvragen",
+
+ badgeFull: "De Premium Belevenis",
+ cardFullTitle: "Volledig Lidmaatschap",
+ cardFullSub: "Onbeperkt en zorgeloos golfplezier",
+ priceFullPeriod: "per maand <span class=\"price-yearly-sub\">(€ 1.836 per jaar)</span>",
+ fullF1: "Onbeperkt speelrecht op de 18-holes Resort Course & Canyon Course",
+ fullF2: "Incl. alle oefenfaciliteiten, Driving Range & kortspelgebieden",
+ fullF3: "DGV-pasje & wereldwijde toernooideelname",
+ fullF4: "Exclusief voordeel: jaarlijks 5 gratis greenfeerondes bij Golfresort Hardenberg inbegrepen!",
+ fullF5: "Voordeeltarieven voor meespelende gasten",
+ fullF6: "Locker- & garderobeservice inbegrepen",
+ fullF7: "Clubwedstrijden, competitie & exclusieve leden-events",
+ btnSelectFull: "Volledig lidmaatschap aanvragen",
+
+ moreRatesTitle: "Overige lidmaatschapsvormen op maat",
+ periodMonth: "/ maand",
+ btnInquire: "Aanvragen",
+
+ catWeekTitle: "Weeklidmaatschap",
+ catWeekTag: "Ma. – Vr.",
+ catWeekDesc: "Voor wie flexibel doordeweeks (ma.–vr., m.u.v. feestdagen) wil spelen. Spelen in het weekend en op feestdagen mogelijk tegen gereduceerde greenfee.",
+ catWeekYearly: "(€ 1.596 per jaar)",
+
+ catSecondTitle: "Tweede Lidmaatschap",
+ catSecondTag: "Homeclub<br>elders",
+ catSecondDesc: "Voor golfers met een bestaand volledig lidmaatschap bij een andere erkende golfclub.",
+ catSecondYearly: "(€ 1.656 per jaar)",
+
+ cat85Title: "Lid 85+",
+ cat85Tag: "Vanaf 86<br>jaar",
+ cat85Desc: "Speciaal tarief voor onze oudere golfvrienden vanaf het bereiken van het 85e levensjaar.",
+ cat85Yearly: "(€ 996 per jaar)",
+
+ catGreenfeeTitle: "Greenfee-Lidmaatschap",
+ catGreenfeeTag: "12 × 9 Holes",
+ catGreenfeeDesc: "Incl. 12 × 9-holes rondes per jaar, officieel DGV-pasje en wereldwijde handicapregistratie. Extra rondes mogelijk tegen gereduceerde greenfee.",
+ catGreenfeeYearly: "(€ 780 per jaar)",
+
+ catRemoteTitle: "Afstandslidmaatschap (1e pers.)",
+ catRemoteTag: "Woonplaats<br>vanaf 100 km",
+ catRemoteDesc: "Voor golfers op minstens 100 km reisafstand. Inclusief officieel DGV-pasje en handicapregistratie. Spelen tegen gereduceerde greenfee mogelijk.",
+ catRemoteYearly: "(€ 444 per jaar)",
+
+ catRemote2Title: "Afstandslidmaatschap (2e pers.)",
+ catRemote2Tag: "Partner<br>Tarief",
+ catRemote2Desc: "Partnertarief: voorwaarde is dat echtgenoot of partner reeds afstandslid is. Spelen tegen gereduceerde greenfee mogelijk.",
+ catRemote2Yearly: "(€ 348 per jaar)",
+
+ catTrainTitle: "Trainingslidmaatschap",
+ catTrainTag: "Range &amp;<br>Canyon",
+ catTrainDesc: "Volledig gebruik van alle oefenfaciliteiten (Driving Range, Pitching & Putting) en de Canyon Course.",
+ catTrainYearly: "(€ 504 per jaar)",
+
+ catStudentTitle: "Studenten & Scholieren",
+ catStudentTag: "19 – 27<br>jaar",
+ catStudentDesc: "Volledig 18-holes speelrecht tegen voordelige voorwaarden voor studenten en leerlingen op vertoon van bewijs.",
+ catStudentYearly: "(€ 528 per jaar)",
+
+ catYouthTitle: "Jeugd (13–18 jaar)",
+ catYouthTag: "13 – 18<br>jaar",
+ catYouthDesc: "Jeugdontwikkeling: vrij spelen op alle banen, jeugdtraining en wedstrijden.",
+ catYouthYearly: "(€ 372 per jaar)",
+
+ catChildTitle: "Kinderen (t/m 12 jaar)",
+ catChildTag: "T/m 12<br>jaar",
+ catChildDesc: "Spelenderwijs kennismaken met golf met toegang tot alle oefenfaciliteiten en cursussen.",
+ catChildYearly: "(€ 192 per jaar)",
+
+ catPassivTitle: "Passief Lidmaatschap",
+ catPassivTag: "Voorm.<br>Actief",
+ catPassivDesc: "Verbonden blijven met de club: alleen mogelijk indien er eerder een actief lidmaatschap bestond.",
+ catPassivYearly: "(€ 372 per jaar)",
+
+ tagStepByStep: "Eenvoudig proberen",
+ pathHeading: "De ontspannen weg naar de baan",
+ pathSub: "Wilt u golf zonder druk en zonder langdurige verplichtingen leren kennen? Bij ons zijn er geen drempels – start gewoon in uw eigen tempo.",
+ step1Title: "Kennismakingscursus & Driving Range",
+ step1Desc: "Eerste ballen slaan en het gevoel van de swing ervaren. Geheel ongedwongen op onze moderne Driving Range.",
+ step2Title: "Baanpermissie op Gut Wissmannshof",
+ step2Desc: "Leer de basis in een ontspannen sfeer bij onze golfprofessionals. Praktijkgericht, duidelijk en met plezier.",
+ step3Title: "1 jaar proeflidmaatschap",
+ step3Desc: "Voor slechts € 85 per maand 365 dagen onbeperkt spelen, trainen, wedstrijden spelen en clubvrienden maken.",
+ step4Title: "Vrij & flexibel beslissen",
+ step4Desc: "Na het proefjaar gaat uw speelrecht naadloos over in het reguliere lidmaatschap – met transparante opzegmogelijkheid.",
+
+ tagContracts: "Transparantie",
+ contractsHeading: "Alles zwart op wit.<br>Nog vóór uw beslissing.",
+ contractsLead: "Verborgen clausules, kleine lettertjes met onaangename verrassingen of ondoorzichtige clubregels? Niet bij ons. Wij stellen alle contractdocumenten openlijk beschikbaar.",
+ cL1: "Speelrechtovereenkomst in heldere, juridisch duidelijke taal",
+ cL2: "Duidelijk geregelde looptijden en transparante opzegtermijnen",
+ cL3: "Baan- en spelreglement gericht op respectvol samenspel",
+ cL4: "Privacybescherming volgens strenge Europese AVG-richtlijnen",
+ btnDownloadContract: "Inschrijfformulier (05/2026) bekijken & printen",
+ btnRequestCall: "Adviesgesprek aanvragen",
+ certTitle: "Gut Wissmannshof Transparantie-Garantie",
+ certDesc: "„Wat niet in de speelrechtovereenkomst staat, kan en zal u nooit achteraf in rekening worden gebracht.“",
+ certSig: "Team Wissmannshof",
+
+ tagResort: "Uw nieuwe golf-thuis",
+ resortHeading: "Meer dan 18 holes. Een echt resort.",
+ resortSub: "Gut Wissmannshof is geen anonieme golfbaan, maar een plek om u thuis te voelen, te ontspannen en te genieten.",
+ resort1Title: "18-Holes Resort Course",
+ resort1Desc: "Uitdagend ontwerp, glooiende heuvels, fraaie waterhindernissen en het hele jaar uitstekend onderhouden banen.",
+ resort2Title: "Resorthotel & Meerterras",
+ resort2Desc: "Verblijven in ronde gastenverblijven direct aan de baan en na de ronde op het zonneterras genieten van regionale en mediterrane topkeuken.",
+ resort3Title: "Golfacademie & Oefencentrum",
+ resort3Desc: "25 overdekte afslagplaatsen, chipping green, putting green en gerichte privé- en groepslessen bij PGA-pros.",
+ resort4Title: "Gemeenschap & Clubleven",
+ resort4Desc: "Hartelijke welkomstcultuur, open toernooien voor elk spelniveau en gezellige after-work rondes met vrienden.",
+
+ tagFaq: "Veelgestelde vragen",
+ faqHeading: "Vragen over het lidmaatschap? Hier zijn de antwoorden.",
+ faq1Q: "Is er echt geen inschrijfgeld of verborgen kosten?",
+ faq1A: "Ja, absoluut. Bij ons betaalt u uitsluitend de overeengekomen jaar- of maandcontributie. Er zijn geen inschrijfgelden, participaties, investeringsheffingen of naheffingen.",
+ faq2Q: "Kost maandelijks betalen extra?",
+ faq2A: "Nee. U kunt uw jaarcontributie gemakkelijk in 12 gelijke maandtermijnen via SEPA-incasso betalen – zonder enige toeslag.",
+ faq3Q: "Wat gebeurt er na het proefjaar?",
+ faq3A: "Het proeflidmaatschap is bedoeld om risicovrij kennis te maken. Na 12 maanden gaat uw speelrecht naadloos over in een regulier lidmaatschap, met heldere opzegmogelijkheid.",
+ faq4Q: "Is de baan echt het hele jaar door bespeelbaar?",
+ faq4A: "Ja! Dankzij ons uitstekende baanonderhoud en drainage speelt u bij ons vrijwel het hele jaar door op reguliere zomergreens (afhankelijk van de weersomstandigheden).",
+ faq5Q: "Welke voordelen biedt de samenwerking met Golfresort Hardenberg?",
+ faq5A: "Als volledig lid op Gut Wissmannshof ontvangt u elk jaar 5 gratis greenfeerondes bij Golfresort Hardenberg inbegrepen. Zo geniet u van extra variatie op meerdere topbanen!",
+
+ tagContact: "Persoonlijk contact",
+ contactHeading: "Laten we kennismaken.",
+ contactLead: "Golf begint met een eerste gesprek. Kom langs voor een kop koffie, speel een proefronde of laat u vrijblijvend adviseren.",
+ contactName: "Team Wissmannshof",
+ contactRole: "Ledenbegeleiding & Clubmanagement",
+ contactQuote: "„Wij nemen de tijd voor u. Transparant, eerlijk en op gelijk niveau.“",
+ labelAddress: "Adres",
+ labelPhone: "Telefoon",
+ labelEmail: "E-mail",
+
+ formTitle: "Vrijblijvende aanvraag versturen",
+ formSub: "Wij nemen zo snel mogelijk persoonlijk contact met u op.",
+ lblInterest: "Interesse in lidmaatschap",
+ optTrial: "Proeflidmaatschap (€ 85 / maand)",
+ optFull: "Volledig lidmaatschap (€ 153 / maand)",
+ optWeek: "Weeklidmaatschap ma.–vr. (€ 133 / maand)",
+ optSecond: "Tweede lidmaatschap (€ 138 / maand)",
+ opt85: "Lid 85+ (€ 83 / maand)",
+ optGreenfee: "Greenfee-lidmaatschap (€ 65 / maand)",
+ optRemote: "Afstandslidmaatschap (1e pers.) (€ 37 / maand)",
+ optRemote2: "Afstandslidmaatschap (2e pers.) (€ 29 / maand)",
+ optTrain: "Trainingslidmaatschap (€ 42 / maand)",
+ optStudent: "Studenten & Scholieren (€ 44 / maand)",
+ optYouth: "Jeugd 13–18 jaar (€ 31 / maand)",
+ optChild: "Kinderen t/m 12 jaar (€ 16 / maand)",
+ optPassiv: "Passief lidmaatschap (€ 31 / maand)",
+ optGeneral: "Algemeen advies & Proefspelen",
+ lblName: "Uw volledige naam *",
+ phName: "Voor- en achternaam",
+ lblPhone: "Telefoonnummer *",
+ phPhone: "Voor telefonisch contact",
+ lblEmail: "Uw e-mailadres *",
+ phEmail: "naam@voorbeeld.nl",
+ lblHcp: "Huidige golfstatus / Handicap",
+ optBeginner: "Golfbeginner (nog geen baanpermissie)",
+ optPR: "Baanpermissie / GVB aanwezig",
+ optHcp: "Actieve handicap (lid van andere club)",
+ optReturner: "Herintreder",
+ lblMessage: "Uw bericht of gewenste datum (optioneel)",
+ phMessage: "Wanneer kunnen wij u het beste bereiken? Heeft u specifieke vragen?",
+ btnSubmitForm: "Nu vrijblijvend aanvragen",
+ privacyNote: "Uw gegevens worden vertrouwelijk behandeld en uitsluitend gebruikt om uw aanvraag te beantwoorden.",
+
+ footerCol1: "Resort & Golf",
+ fLinkHome: "Startpagina Wissmannshof",
+ fLinkGuest: "Gasten & Greenfee",
+ fLinkAdv: "Adventure Golf",
+ fLinkAcad: "Golfacademie & Pros",
+ footerCol2: "Direct contact",
+ fPhone: "Telefoon: <a href=\"tel:+495543999335\">+49 (0) 55 43 / 999 335</a>",
+ fEmail: "E-mail: <a href=\"mailto:info@wissmannshof.de\">info@wissmannshof.de</a>",
+ fHours: "Secretariaat: ma.–zo. 08:00 – 18:00 uur",
+ footerCol3: "Juridisch",
+ fImprint: "Colofon / Impressum",
+ fPrivacy: "Privacyverklaring",
+ fTerms: "Algemene voorwaarden & Baanregels",
+ fCopyright: "&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle rechten voorbehouden.",
+ fTagline: "Eén prijs. Eén belofte. Golfen op Gut Wissmannshof."
  }
 };
 
 // Global Language State (Shared with Adventure Golf & Guest Info)
 const urlParams = new URLSearchParams(window.location.search);
 const urlLang = urlParams.get('lang');
-let currentLang = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
+let currentLang = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') currentLang = 'de';
 
 document.addEventListener('DOMContentLoaded', () => {
  initLanguage();
@@ -504,6 +738,12 @@ function initLanguage() {
  btn.addEventListener('click', (e) => {
  e.preventDefault();
  setLanguage('en');
+ });
+ });
+ document.querySelectorAll('.lang-btn-nl').forEach(btn => {
+ btn.addEventListener('click', (e) => {
+ e.preventDefault();
+ setLanguage('nl');
  });
  });
 
@@ -532,6 +772,9 @@ function updateLanguageUI() {
  });
  document.querySelectorAll('.lang-btn-en').forEach(btn => {
  btn.classList.toggle('active', currentLang === 'en');
+ });
+ document.querySelectorAll('.lang-btn-nl').forEach(btn => {
+ btn.classList.toggle('active', currentLang === 'nl');
  });
 
  // Translate text nodes
@@ -672,7 +915,8 @@ function initInquiryForm() {
 		const message = document.getElementById('mgl-message').value.trim();
 
 		if (!name || !phone || !email) {
-			alert(currentLang === 'de' ? 'Bitte füllen Sie alle Pflichtfelder aus.' : 'Please fill in all required fields.');
+			const reqMsg = currentLang === 'en' ? 'Please fill in all required fields.' : (currentLang === 'nl' ? 'Vul alstublieft alle verplichte velden in.' : 'Bitte füllen Sie alle Pflichtfelder aus.');
+			alert(reqMsg);
 			return;
 		}
 

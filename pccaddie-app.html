@@ -13,8 +13,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="home.css?v=1793200000000">
-    <link rel="stylesheet" href="pccaddie-app.css?v=1793200000000">
+    <link rel="stylesheet" href="home.css?v=1794000000000">
+    <link rel="stylesheet" href="pccaddie-app.css?v=1794000000000">
 
     <!-- Canonical Domain Routing -->
     <script>
@@ -25,6 +25,10 @@
 
     <!-- SEO & Social Meta -->
     <link rel="canonical" href="https://wissmannshof.golf/pccaddie-app.html">
+    <link rel="alternate" hreflang="de" href="https://wissmannshof.golf/pccaddie-app.html">
+    <link rel="alternate" hreflang="en" href="https://wissmannshof.golf/pccaddie-app.html?lang=en">
+    <link rel="alternate" hreflang="nl" href="https://wissmannshof.golf/pccaddie-app.html?lang=nl">
+    <link rel="alternate" hreflang="x-default" href="https://wissmannshof.golf/pccaddie-app.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sport- und Golf-Resort Gut Wissmannshof">
     <meta property="og:url" content="https://wissmannshof.golf/pccaddie-app.html">
@@ -44,14 +48,14 @@
             </a>
 
             <nav class="main-nav" id="main-nav">
-                <a href="golfcourse.html" class="nav-link">Golf Course</a>
-                <a href="adventure-golf.html" class="nav-link">Adventure Golf</a>
-                <a href="mitglied-werden.html" class="nav-link">Mitglied werden</a>
-                <a href="gast-info.html" class="nav-link">Gast-Info</a>
-                <a href="golfakademie.html" class="nav-link">Golf Akademie</a>
-                <a href="news.html" class="nav-link">WiHo-News</a>
-                <a href="karriere.html" class="nav-link">Karriere</a>
-                <a href="https://webcam.wissmannshof.golf/static-cam/" target="_blank" class="nav-link">WEBCAM</a>
+                <a href="golfcourse.html" class="nav-link" data-i18n="navCourse">Golf Course</a>
+                <a href="adventure-golf.html" class="nav-link" data-i18n="navAdvGolf">Adventure Golf</a>
+                <a href="mitglied-werden.html" class="nav-link" data-i18n="navMember">Mitglied werden</a>
+                <a href="gast-info.html" class="nav-link" data-i18n="navGuest">Gast-Info</a>
+                <a href="golfakademie.html" class="nav-link" data-i18n="navAcademy">Akademie</a>
+                <a href="news.html" class="nav-link" data-i18n="navNews">WiHo-News</a>
+                <a href="karriere.html" class="nav-link" data-i18n="navCareer">Karriere</a>
+                <a href="https://webcam.wissmannshof.golf/static-cam/" target="_blank" class="nav-link" data-i18n="navWebcam">WEBCAM</a>
             </nav>
 
             <div style="display: flex; align-items: center; gap: 12px;">
@@ -65,10 +69,14 @@
                         <svg class="flag-icon" viewBox="0 0 60 30"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
                         <span>EN</span>
                     </button>
+                    <button class="lang-btn" data-lang="nl" title="Nederlands">
+                        <svg class="flag-icon" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#FFF"/><rect y="4" width="9" height="2" fill="#21468B"/></svg>
+                        <span>NL</span>
+                    </button>
                 </div>
 
                 <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=tt_timetable_course" target="_blank" rel="noopener" class="nav-btn-cta">
-                    <span>Startzeit buchen</span>
+                    <span data-i18n="navBookTeeTime">Startzeit buchen</span>
                 </a>
                 <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menü öffnen">
                     <span></span>
@@ -87,19 +95,19 @@
             <div class="container">
                 <div class="app-hero-grid">
                     <div>
-                        <span class="app-eyebrow">Sport- und Golf-Resort Gut Wissmannshof</span>
-                        <h1>Deine PC CADDIE App kann jetzt <em>mehr</em>.</h1>
-                        <p class="app-hero-lead">
+                        <span class="app-eyebrow" data-i18n="heroEyebrow">Sport- und Golf-Resort Gut Wissmannshof</span>
+                        <h1 data-i18n="heroTitle">Deine PC CADDIE App kann jetzt <em>mehr</em>.</h1>
+                        <p class="app-hero-lead" data-i18n="heroLead">
                             Startzeiten, Turniere und Trainer kennst du schon. Neu hinzugekommen sind Gutscheine, Bälle direkt aus dem Automaten, Kurse und Events und bald eine eigene Infoseite zur Anlage. Hier zeigen wir dir, wo du alles findest und wie es funktioniert.
                         </p>
                         <nav class="app-jump-nav" aria-label="Schnellzugriff">
-                            <a href="#gutscheine">Gutscheine</a>
-                            <a href="#automaten">Ballautomaten</a>
-                            <a href="#kurse">Kurse &amp; Events</a>
-                            <a href="#info">Startseite</a>
-                            <a href="#meinbereich">Mein Bereich</a>
-                            <a href="#start">So startest du</a>
-                            <a href="gutscheine.html" style="border-color: var(--color-gold); background: var(--color-gold); color: #07150E; font-weight: 700;">Gutschein-Shop ↗</a>
+                            <a href="#gutscheine" data-i18n="jumpVouchers">Gutscheine</a>
+                            <a href="#automaten" data-i18n="jumpDispenser">Ballautomaten</a>
+                            <a href="#kurse" data-i18n="jumpCourses">Kurse &amp; Events</a>
+                            <a href="#info" data-i18n="jumpStartpage">Startseite</a>
+                            <a href="#meinbereich" data-i18n="jumpMyArea">Mein Bereich</a>
+                            <a href="#start" data-i18n="jumpHowToStart">So startest du</a>
+                            <a href="gutscheine.html" style="border-color: var(--color-gold); background: var(--color-gold); color: #07150E; font-weight: 700;" data-i18n="jumpVoucherShop">Gutschein-Shop ↗</a>
                         </nav>
                     </div>
 
@@ -136,7 +144,7 @@
                                 <div class="screen-it">Support &amp; Kontakt</div>
                             </div>
                         </div>
-                        <p class="app-phone-caption">Das komplette Menü der App mit markierten neuen Bereichen.</p>
+                        <p class="app-phone-caption" data-i18n="phoneCaption">Das komplette Menü der App mit markierten neuen Bereichen.</p>
                     </div>
                 </div>
             </div>
@@ -148,11 +156,11 @@
         <section class="app-section">
             <div class="container">
                 <div class="app-sec-head">
-                    <span class="app-eyebrow" style="color: var(--color-gold-hover);">Was ist neu?</span>
+                    <span class="app-eyebrow" style="color: var(--color-gold-hover);" data-i18n="secNewEyebrow">Was ist neu?</span>
                     <div>
-                        <h2>Das ist neu in deiner App</h2>
-                        <p>Du findest alles im Menü der App, das du oben links öffnest. Die Bezeichnungen unten entsprechen genau dem, was du dort liest.</p>
-                        <div class="app-note" style="margin-top: 16px;">
+                        <h2 data-i18n="secNewTitle">Das ist neu in deiner App</h2>
+                        <p data-i18n="secNewLead">Du findest alles im Menü der App, das du oben links öffnest. Die Bezeichnungen unten entsprechen genau dem, was du dort liest.</p>
+                        <div class="app-note" style="margin-top: 16px;" data-i18n="secNewNote">
                             Alle hier gezeigten Funktionen sind bereits verfügbar. Die Reihenfolge im Menü passen wir in den kommenden Wochen noch an, damit du die meistgenutzten Punkte schneller findest. Die Namen der Menüpunkte bleiben dabei gleich.
                         </div>
                     </div>
@@ -161,36 +169,36 @@
                 <!-- Feature: Gutscheine kaufen -->
                 <div class="app-feature-row" id="gutscheine">
                     <div class="app-where">
-                        <strong>Gutscheine kaufen</strong>
-                        Geschenke mit wenigen Klicks
+                        <strong data-i18n="feat1Title">Gutscheine kaufen</strong>
+                        <span data-i18n="feat1Sub">Geschenke mit wenigen Klicks</span>
                         <div class="app-menu-path"><span>Buchung</span> › <span>Gutscheine kaufen</span></div>
                     </div>
                     <div class="app-body">
-                        <p>
+                        <p data-i18n="feat1P1">
                             Ob zu Weihnachten, zum Geburtstag oder als Dankeschön: Gutscheine für Gut Wissmannshof kaufst du jetzt direkt in der App, rund um die Uhr und ohne Weg ins Service Center.
                         </p>
-                        <p>
+                        <p data-i18n="feat1P2">
                             <strong>Ab sofort erhältlich: Wertgutscheine.</strong> Sie gelten im gesamten Golfbereich der Anlage, also im Service Center, in der Golfschule, auf dem Golfplatz und beim Adventure Golf.
                         </p>
                         <div class="app-note" style="margin-top: 8px; margin-bottom: 12px; font-size: 0.88rem;">
-                            <strong>Hinweis zu Hotel &amp; Restaurant:</strong> Da Hotel und Restaurant wirtschaftlich eigenständige Bereiche sind, können unsere Golf-Gutscheine dort nicht eingelöst werden. Gutscheine für das Hotel oder Restaurant können Sie direkt auf der dortigen Webseite bestellen:
+                            <span data-i18n="feat1HotelNote"><strong>Hinweis zu Hotel &amp; Restaurant:</strong> Da Hotel und Restaurant wirtschaftlich eigenständige Bereiche sind, können unsere Golf-Gutscheine dort nicht eingelöst werden. Gutscheine für das Hotel oder Restaurant können Sie direkt auf der dortigen Webseite bestellen:</span>
                             <div style="margin-top: 8px;">
-                                <a href="https://hotel-wissmannshof.com/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: var(--color-primary, #0D2218); background: #FFFFFF; border: 1.5px solid var(--color-gold, #B8963E); padding: 5px 14px; border-radius: 999px; text-decoration: none;">
+                                <a href="https://hotel-wissmannshof.com/" target="_blank" rel="noopener" data-i18n="feat1HotelBtn" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: var(--color-primary, #0D2218); background: #FFFFFF; border: 1.5px solid var(--color-gold, #B8963E); padding: 5px 14px; border-radius: 999px; text-decoration: none;">
                                     Hotel &amp; Restaurant Webseite ↗
                                 </a>
                             </div>
                         </div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            <span class="badge badge-gold" style="font-size: 0.85rem; padding: 4px 12px;">Wertgutscheine verfügbar</span>
-                            <span class="badge badge-green" style="font-size: 0.85rem; padding: 4px 12px;">Sofort als PDF / Print@Home</span>
+                            <span class="badge badge-gold" style="font-size: 0.85rem; padding: 4px 12px;" data-i18n="feat1Badge1">Wertgutscheine verfügbar</span>
+                            <span class="badge badge-green" style="font-size: 0.85rem; padding: 4px 12px;" data-i18n="feat1Badge2">Sofort als PDF / Print@Home</span>
                         </div>
-                        <p>
+                        <p data-i18n="feat1P3">
                             <strong>In den nächsten Tagen kommen dazu:</strong> Themengutscheine, zum Beispiel für Greenfee, Golfcart, Abos und Adventure Golf.
                         </p>
-                        <p>Lieber am Computer? Gutscheine kannst du auch ohne App direkt im Browser kaufen oder unsere neue Gutschein-Seite besuchen.</p>
+                        <p data-i18n="feat1P4">Lieber am Computer? Gutscheine kannst du auch ohne App direkt im Browser kaufen oder unsere neue Gutschein-Seite besuchen.</p>
                         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-                            <a class="btn btn-gold" href="gutscheine.html">Zur Gutschein-Übersicht im Resort →</a>
-                            <a class="btn btn-outline-white" style="color: var(--color-primary); border-color: var(--color-primary);" href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener">Direkt im PC CADDIE Shop kaufen ↗</a>
+                            <a class="btn btn-gold" href="gutscheine.html" data-i18n="feat1Btn1">Zur Gutschein-Übersicht im Resort →</a>
+                            <a class="btn btn-outline-white" style="color: var(--color-primary); border-color: var(--color-primary);" href="https://www.pccaddie.net/clubs/0493402/app.php?cat=voucher" target="_blank" rel="noopener" data-i18n="feat1Btn2">Direkt im PC CADDIE Shop kaufen ↗</a>
                         </div>
                     </div>
                 </div>
@@ -198,31 +206,31 @@
                 <!-- Feature: Automaten -->
                 <div class="app-feature-row" id="automaten">
                     <div class="app-where">
-                        <strong>Automaten</strong>
-                        Bälle ziehen und Guthaben aufladen
+                        <strong data-i18n="feat2Title">Automaten</strong>
+                        <span data-i18n="feat2Sub">Bälle ziehen und Guthaben aufladen</span>
                         <div class="app-menu-path"><span>Kartenfunktionen</span> › <span>Automaten</span></div>
                     </div>
                     <div class="app-body">
-                        <p>Deine Ballkarte darf in der Tasche bleiben. Mit dem Smartphone holst du dir die Bälle direkt am Automaten auf der Driving Range.</p>
+                        <p data-i18n="feat2P1">Deine Ballkarte darf in der Tasche bleiben. Mit dem Smartphone holst du dir die Bälle direkt am Automaten auf der Driving Range.</p>
                         
                         <ol class="app-steps-list">
-                            <li><span>Stell dich vor den Ballautomaten und öffne die PC CADDIE App.</span></li>
-                            <li><span>Geh im Menü auf <strong>Kartenfunktionen › Automaten</strong>. Dort siehst du auch dein aktuelles Guthaben.</span></li>
-                            <li><span>Tippe auf den Automaten, vor dem du stehst. Die Bälle kommen heraus.</span></li>
+                            <li><span data-i18n="feat2Step1">Stell dich vor den Ballautomaten und öffne die PC CADDIE App.</span></li>
+                            <li><span data-i18n="feat2Step2">Geh im Menü auf <strong>Kartenfunktionen › Automaten</strong>. Dort siehst du auch dein aktuelles Guthaben.</span></li>
+                            <li><span data-i18n="feat2Step3">Tippe auf den Automaten, vor dem du stehst. Die Bälle kommen heraus.</span></li>
                         </ol>
 
-                        <div class="app-note">
+                        <div class="app-note" data-i18n="feat2Note">
                             <strong>Standortfreigabe erforderlich:</strong> Damit die App den richtigen Automaten erkennt, muss die Standortfreigabe für PC CADDIE auf deinem Smartphone eingeschaltet sein. Bist du zu weit entfernt, zeigt die App „Außerhalb Ihrer Reichweite“ an. Zur Auswahl stehen die Automaten <strong>Driving Range oben</strong> und <strong>Driving Range unten</strong>.
                         </div>
 
-                        <p>
+                        <p data-i18n="feat2P2">
                             <strong>Guthaben aufladen, auch wenn das Service Center geschlossen ist.</strong> Im selben Bereich lädst du dein Ballguthaben auf. Wähle 25, 50 oder 100 Euro und bezahle sicher per Kreditkarte oder PayPal.
                         </p>
 
                         <div class="app-amounts-bar">
-                            <div class="app-amount-box"><strong>25 €</strong><small>fester Betrag</small></div>
-                            <div class="app-amount-box"><strong>50 €</strong><small>fester Betrag</small></div>
-                            <div class="app-amount-box"><strong>100 €</strong><small>fester Betrag</small></div>
+                            <div class="app-amount-box"><strong>25 €</strong><small data-i18n="fixedAmt">fester Betrag</small></div>
+                            <div class="app-amount-box"><strong>50 €</strong><small data-i18n="fixedAmt">fester Betrag</small></div>
+                            <div class="app-amount-box"><strong>100 €</strong><small data-i18n="fixedAmt">fester Betrag</small></div>
                         </div>
 
                         <div class="app-mocks-row" aria-label="Beispielansichten aus der App">
@@ -275,15 +283,15 @@
                 <!-- Feature: Kurse & Events -->
                 <div class="app-feature-row" id="kurse">
                     <div class="app-where">
-                        <strong>Kurse &amp; Events</strong>
-                        Anmelden mit einem Tipp
+                        <strong data-i18n="feat3Title">Kurse &amp; Events</strong>
+                        <span data-i18n="feat3Sub">Anmelden mit einem Tipp</span>
                         <div class="app-menu-path"><span>Kurse &amp; Events</span> › <span>Kurs buchen</span> <span>Events buchen</span></div>
                     </div>
                     <div class="app-body">
-                        <p>
+                        <p data-i18n="feat3P1">
                             Alle Kurse und Veranstaltungen auf der Anlage findest du jetzt an einer zentralen Stelle: vom offenen Wintertraining über Regelkunde bis zu geselligen Abenden wie unserem beliebten Range Glow.
                         </p>
-                        <p>
+                        <p data-i18n="feat3P2">
                             Viele Angebote haben eine begrenzte Teilnehmerzahl. In der App siehst du transparent, wie viele Plätze noch frei sind, und meldest dich direkt an. Ist ein Termin ausgebucht, kannst du dich auf die Warteliste setzen lassen. Mit „Im Kalender speichern“ landen deine Termine automatisch in deinem Smartphone-Kalender.
                         </p>
 
@@ -330,15 +338,15 @@
                 <!-- Feature: Startseite -->
                 <div class="app-feature-row" id="info">
                     <div class="app-where">
-                        <strong>Startseite</strong>
-                        Quick Links &amp; Infos zur Anlage
+                        <strong data-i18n="feat4Title">Startseite</strong>
+                        <span data-i18n="feat4Sub">Quick Links &amp; Infos zur Anlage</span>
                         <div class="app-menu-path"><span>Navigation</span> › <span>Start</span></div>
                     </div>
                     <div class="app-body">
-                        <p>
+                        <p data-i18n="feat4P1">
                             Gleich beim Öffnen der App findest du unter <strong>Quick Links</strong> die wichtigsten Direktfunktionen für Gut Wissmannshof: Startzeit buchen, Turnier Kalender, Meine Reservierungen und Trainer buchen. Ein Fingertipp genügt.
                         </p>
-                        <div class="app-note">
+                        <div class="app-note" data-i18n="feat4Note">
                             <strong>In Kürze verfügbar:</strong> Aktuelle Clubnachrichten, was heute auf der Anlage los ist, der aktuelle Platzstatus und das lokale Golf-Wetter – alles gebündelt auf einer übersichtlichen Seite.
                         </div>
                     </div>
@@ -352,10 +360,10 @@
         <section class="app-section app-section-cream" id="meinbereich">
             <div class="container">
                 <div class="app-sec-head">
-                    <span class="app-eyebrow">Mein Bereich</span>
+                    <span class="app-eyebrow" data-i18n="mineEyebrow">Mein Bereich</span>
                     <div>
-                        <h2>Dein persönlicher Bereich</h2>
-                        <p>Tippe oben rechts auf den Kreis mit deinen Initialen. Dort findest du alles, was nur dich betrifft: deine Buchungen, deine Käufe und deine individuellen Einstellungen.</p>
+                        <h2 data-i18n="mineTitle">Dein persönlicher Bereich</h2>
+                        <p data-i18n="mineLead">Tippe oben rechts auf den Kreis mit deinen Initialen. Dort findest du alles, was nur dich betrifft: deine Buchungen, deine Käufe und deine individuellen Einstellungen.</p>
                     </div>
                 </div>
 
@@ -388,42 +396,42 @@
 
                     <div class="app-mine-dl-grid">
                         <div>
-                            <h3>Dein Golf</h3>
+                            <h3 data-i18n="mineGolfH3">Dein Golf</h3>
                             <dl>
                                 <dt>Mein Handicap Index</dt>
-                                <dd>Dein offizieller aktueller Handicap Index, immer sekundenschnell griffbereit.</dd>
+                                <dd data-i18n="mineD1">Dein offizieller aktueller Handicap Index, immer sekundenschnell griffbereit.</dd>
                                 
                                 <dt>Meine Freunde</dt>
-                                <dd>Spielpartner, die du regelmäßig mitbuchst, findest du hier blitzschnell wieder.</dd>
+                                <dd data-i18n="mineD2">Spielpartner, die du regelmäßig mitbuchst, findest du hier blitzschnell wieder.</dd>
                                 
                                 <dt>Meine Turniere / Events / Kurse</dt>
-                                <dd>Alles, wofür du angemeldet bist, übersichtlich auf einen Blick.</dd>
+                                <dd data-i18n="mineD3">Alles, wofür du angemeldet bist, übersichtlich auf einen Blick.</dd>
                                 
                                 <dt>Meine Reservierungen</dt>
-                                <dd>Deine gebuchten Startzeiten und Trainerstunden im Überblick.</dd>
+                                <dd data-i18n="mineD4">Deine gebuchten Startzeiten und Trainerstunden im Überblick.</dd>
                                 
                                 <dt>Meine Benachrichtigungen</dt>
-                                <dd>Aktuelle Hinweise und Mitteilungen, die wir dir direkt über die App senden.</dd>
+                                <dd data-i18n="mineD5">Aktuelle Hinweise und Mitteilungen, die wir dir direkt über die App senden.</dd>
                                 
                                 <dt>Meine Käufe</dt>
-                                <dd>Gekaufte Gutscheine und aufgeladenes Guthaben auf einen Blick.</dd>
+                                <dd data-i18n="mineD6">Gekaufte Gutscheine und aufgeladenes Guthaben auf einen Blick.</dd>
                             </dl>
                         </div>
 
                         <div>
-                            <h3>Dein Konto</h3>
+                            <h3 data-i18n="mineAccountH3">Dein Konto</h3>
                             <dl>
                                 <dt>Mein Profil &amp; Meine Einstellungen</dt>
-                                <dd>Persönliche Kontaktdaten und individuelle Benachrichtigungseinstellungen.</dd>
+                                <dd data-i18n="mineA1">Persönliche Kontaktdaten und individuelle Benachrichtigungseinstellungen.</dd>
                                 
                                 <dt>E-Mail &amp; Passwort ändern</dt>
-                                <dd>Zugangsdaten jederzeit selbstständig und sicher im Profil anpassen.</dd>
+                                <dd data-i18n="mineA2">Zugangsdaten jederzeit selbstständig und sicher im Profil anpassen.</dd>
                                 
                                 <dt>Mein Golf</dt>
-                                <dd>Dein Heimatclub und deine DGV-Ausweisnummer hinterlegt.</dd>
+                                <dd data-i18n="mineA3">Dein Heimatclub und deine DGV-Ausweisnummer hinterlegt.</dd>
                                 
                                 <dt>Benutzer wechseln</dt>
-                                <dd>Besonders praktisch, wenn mehrere Familienmitglieder die App auf einem Tablet oder Smartphone nutzen.</dd>
+                                <dd data-i18n="mineA4">Besonders praktisch, wenn mehrere Familienmitglieder die App auf einem Tablet oder Smartphone nutzen.</dd>
                             </dl>
                         </div>
                     </div>
@@ -437,36 +445,36 @@
         <section class="app-section">
             <div class="container">
                 <div class="app-sec-head">
-                    <span class="app-eyebrow">Bewährt</span>
+                    <span class="app-eyebrow" data-i18n="provenEyebrow">Bewährt</span>
                     <div>
-                        <h2>Was die App schon kann</h2>
-                        <p>Falls du die App bisher nur für Startzeiten nutzt: Diese Kernbereiche lohnen sich ebenfalls jeden Tag.</p>
+                        <h2 data-i18n="provenTitle">Was die App schon kann</h2>
+                        <p data-i18n="provenLead">Falls du die App bisher nur für Startzeiten nutzt: Diese Kernbereiche lohnen sich ebenfalls jeden Tag.</p>
                     </div>
                 </div>
 
                 <div class="app-grid-4">
                     <div class="app-feature-card">
-                        <span class="grp-label">Startzeiten</span>
-                        <h3>Startzeit buchen</h3>
-                        <p>Freie Abschlagszeiten in Echtzeit sehen, buchen und Mitspieler direkt mit eintragen.</p>
+                        <span class="grp-label" data-i18n="p1Tag">Startzeiten</span>
+                        <h3 data-i18n="p1Title">Startzeit buchen</h3>
+                        <p data-i18n="p1Text">Freie Abschlagszeiten in Echtzeit sehen, buchen und Mitspieler direkt mit eintragen.</p>
                     </div>
 
                     <div class="app-feature-card">
-                        <span class="grp-label">Turniere</span>
-                        <h3>Kalender, Startlisten, Ergebnisse</h3>
-                        <p>Melde dich unkompliziert zu Turnieren an und sieh nach, mit wem du spielst und wie das Turnier ausgegangen ist.</p>
+                        <span class="grp-label" data-i18n="p2Tag">Turniere</span>
+                        <h3 data-i18n="p2Title">Kalender, Startlisten, Ergebnisse</h3>
+                        <p data-i18n="p2Text">Melde dich unkompliziert zu Turnieren an und sieh nach, mit wem du spielst und wie das Turnier ausgegangen ist.</p>
                     </div>
 
                     <div class="app-feature-card">
-                        <span class="grp-label">Trainer</span>
-                        <h3>Trainer buchen</h3>
-                        <p>Im Live-Wochenplan siehst du, wann unsere Pros Zeit haben, und buchst deine Trainerstunde direkt.</p>
+                        <span class="grp-label" data-i18n="p3Tag">Trainer</span>
+                        <h3 data-i18n="p3Title">Trainer buchen</h3>
+                        <p data-i18n="p3Text">Im Live-Wochenplan siehst du, wann unsere Pros Zeit haben, und buchst deine Trainerstunde direkt.</p>
                     </div>
 
                     <div class="app-feature-card">
-                        <span class="grp-label">Scoring</span>
-                        <h3>Online Scorekarte</h3>
-                        <p>Ergebnisse während der Golfrunde digital erfassen und auswerten – ganz ohne Papier und Bleistift.</p>
+                        <span class="grp-label" data-i18n="p4Tag">Scoring</span>
+                        <h3 data-i18n="p4Title">Online Scorekarte</h3>
+                        <p data-i18n="p4Text">Ergebnisse während der Golfrunde digital erfassen und auswerten – ganz ohne Papier und Bleistift.</p>
                     </div>
                 </div>
             </div>
@@ -478,26 +486,26 @@
         <section class="app-start-section" id="start">
             <div class="container">
                 <div class="app-sec-head">
-                    <span class="app-eyebrow">So startest du</span>
+                    <span class="app-eyebrow" data-i18n="startEyebrow">So startest du</span>
                     <div>
-                        <h2>In drei Schritten startklar</h2>
-                        <p>Du hast die App noch nicht oder benötigst Hilfe bei der Registrierung? Unser Service Center hilft dir gern bei der Einrichtung, und für schnelle Fragen sind unser digitaler Assistent und Lina rund um die Uhr da.</p>
+                        <h2 data-i18n="startTitle">In drei Schritten startklar</h2>
+                        <p data-i18n="startLead">Du hast die App noch nicht oder benötigst Hilfe bei der Registrierung? Unser Service Center hilft dir gern bei der Einrichtung, und für schnelle Fragen sind unser digitaler Assistent und Lina rund um die Uhr da.</p>
                     </div>
                 </div>
 
                 <ol class="app-steps-list">
                     <li>
-                        <span>
+                        <span data-i18n="startS1">
                             Lade die kostenlose <strong>PC CADDIE Golf Club App</strong> aus dem App Store (iOS) oder von Google Play (Android) herunter.
                         </span>
                     </li>
                     <li>
-                        <span>
+                        <span data-i18n="startS2">
                             Wähle unter <strong>Anlagenauswahl</strong> das <em>Sport- und Golf-Resort Gut Wissmannshof</em>.
                         </span>
                     </li>
                     <li>
-                        <span>
+                        <span data-i18n="startS3">
                             Melde dich mit deinem persönlichen PC CADDIE Zugang an. Für Automaten und Ballguthaben hinterlegst du einmalig deine Kreditkarte oder PayPal.
                         </span>
                     </li>
@@ -505,22 +513,22 @@
 
                 <div class="app-store-badges">
                     <a href="https://apps.apple.com/de/app/pc-caddie/id1451556277" target="_blank" rel="noopener" class="btn-store-badge">
-                        <div><small style="font-size: 0.72rem; display: block; opacity: 0.85;">Download im</small><strong>App Store (iOS)</strong></div>
+                        <div><small style="font-size: 0.72rem; display: block; opacity: 0.85;">Download</small><strong>App Store (iOS)</strong></div>
                     </a>
                     <a href="https://play.google.com/store/apps/details?id=com.pccaddie.app" target="_blank" rel="noopener" class="btn-store-badge">
-                        <div><small style="font-size: 0.72rem; display: block; opacity: 0.85;">Download bei</small><strong>Google Play (Android)</strong></div>
+                        <div><small style="font-size: 0.72rem; display: block; opacity: 0.85;">Download</small><strong>Google Play (Android)</strong></div>
                     </a>
                 </div>
 
                 <div class="app-activation-box">
-                    <span class="app-activation-tag">Service Center Unterstützung</span>
-                    <h3>Noch keinen Zugang zur PC CADDIE App?</h3>
-                    <p class="app-activation-text">
+                    <span class="app-activation-tag" data-i18n="actTag">Service Center Unterstützung</span>
+                    <h3 data-i18n="actTitle">Noch keinen Zugang zur PC CADDIE App?</h3>
+                    <p class="app-activation-text" data-i18n="actText">
                         Sie haben noch keine Zugangsdaten oder nutzen die PC CADDIE App zum ersten Mal? Melden Sie sich einfach kurz bei unserem Service Center – telefonisch oder per E-Mail. Wir schalten Ihren Account umgehend frei und senden Ihnen Ihre persönliche Freischaltung bequem per E-Mail zu.
                     </p>
                     <div class="app-activation-actions">
-                        <a href="tel:+495543999335" class="btn btn-gold">Service Center anrufen: 05543 / 999 335 →</a>
-                        <a href="mailto:info@wissmannshof.de?subject=Freischaltung%20PC%20CADDIE%20App&amp;body=Guten%20Tag%2C%0A%0Abitte%20senden%20Sie%20mir%20die%20Freischaltung%20f%C3%BCr%20die%20PC%20CADDIE%20App%20zu.%0A%0AName%3A%20%0AVorname%3A%20%0A" class="btn btn-outline-gold">Freischaltung per E-Mail anfordern ↗</a>
+                        <a href="tel:+495543999335" class="btn btn-gold" data-i18n="actCallBtn">Service Center anrufen: 05543 / 999 335 →</a>
+                        <a href="mailto:info@wissmannshof.de?subject=Freischaltung%20PC%20CADDIE%20App&amp;body=Guten%20Tag%2C%0A%0Abitte%20senden%20Sie%20mir%20die%20Freischaltung%20f%C3%BCr%20die%20PC%20CADDIE%20App%20zu.%0A%0AName%3A%20%0AVorname%3A%20%0A" class="btn btn-outline-gold" data-i18n="actMailBtn">Freischaltung per E-Mail anfordern ↗</a>
                     </div>
                 </div>
 
@@ -535,7 +543,7 @@
                     </div>
                 </div>
 
-                <div class="app-assist-box">
+                <div class="app-assist-box" data-i18n="assistBox">
                     <strong>Fragen zur App? Frag einfach nach:</strong> Unser digitaler Assistent auf der Webseite sowie <strong>Lina</strong>, unsere digitale Assistentin am Telefon, kennen sich bestens mit der PC CADDIE App aus und helfen dir gern weiter – auch außerhalb der regulären Öffnungszeiten des Service Centers.
                 </div>
             </div>
@@ -547,31 +555,31 @@
         <section class="app-section">
             <div class="container">
                 <div class="app-sec-head">
-                    <span class="app-eyebrow">Fragen &amp; Antworten</span>
+                    <span class="app-eyebrow" data-i18n="faqEyebrow">Fragen &amp; Antworten</span>
                     <div>
-                        <h2>Häufig gestellte Fragen</h2>
+                        <h2 data-i18n="faqTitle">Häufig gestellte Fragen</h2>
                     </div>
                 </div>
 
                 <div style="max-width: 860px;">
                     <details class="app-faq-item" open>
-                        <summary class="app-faq-summary">Brauche ich meine bisherige Ballkarte noch?</summary>
-                        <p>Die physische Ballkarte funktioniert selbstverständlich weiterhin. Wer lieber das Smartphone nutzt, kann sie einfach in der Tasche lassen. Dein Kartenguthaben ist synchron dasselbe, ganz egal ob du mit Karte oder per App am Automaten Bälle ziehst.</p>
+                        <summary class="app-faq-summary" data-i18n="faq1Q">Brauche ich meine bisherige Ballkarte noch?</summary>
+                        <p data-i18n="faq1A">Die physische Ballkarte funktioniert selbstverständlich weiterhin. Wer lieber das Smartphone nutzt, kann sie einfach in der Tasche lassen. Dein Kartenguthaben ist synchron dasselbe, ganz egal ob du mit Karte oder per App am Automaten Bälle ziehst.</p>
                     </details>
 
                     <details class="app-faq-item">
-                        <summary class="app-faq-summary">Die App findet den Ballautomaten nicht. Was kann ich tun?</summary>
-                        <p>Prüfe bitte zuerst, ob die <strong>Standortfreigabe</strong> für die PC CADDIE App in den Einstellungen deines Smartphones auf „Beim Verwenden der App“ aktiviert ist und du dich in unmittelbarer Nähe des Automaten befindest. Sollte es dennoch haken, wende dich gerne an unser Service Center.</p>
+                        <summary class="app-faq-summary" data-i18n="faq2Q">Die App findet den Ballautomaten nicht. Was kann ich tun?</summary>
+                        <p data-i18n="faq2A">Prüfe bitte zuerst, ob die <strong>Standortfreigabe</strong> für die PC CADDIE App in den Einstellungen deines Smartphones auf „Beim Verwenden der App“ aktiviert ist und du dich in unmittelbarer Nähe des Automaten befindest. Sollte es dennoch haken, wende dich gerne an unser Service Center.</p>
                     </details>
 
                     <details class="app-faq-item">
-                        <summary class="app-faq-summary">Wie bezahle ich Ballguthaben und Gutscheine?</summary>
-                        <p>Bequem und sicher per Kreditkarte (Mastercard, Visa) oder PayPal. Die Zahlungsdaten werden einmalig verschlüsselt hinterlegt.</p>
+                        <summary class="app-faq-summary" data-i18n="faq3Q">Wie bezahle ich Ballguthaben und Gutscheine?</summary>
+                        <p data-i18n="faq3A">Bequem und sicher per Kreditkarte (Mastercard, Visa) oder PayPal. Die Zahlungsdaten werden einmalig verschlüsselt hinterlegt.</p>
                     </details>
 
                     <details class="app-faq-item">
-                        <summary class="app-faq-summary">Kann ich mich auch ohne App zu Events und Kursen anmelden?</summary>
-                        <p>Ja, natürlich! Schreibe uns einfach eine E-Mail an <a href="mailto:info@wissmannshof.de">info@wissmannshof.de</a> oder rufe kurz im Service Center an. Die App ist jedoch der schnellste Weg, weil du direkt die aktuellen freien Plätze und eventuelle Wartelistenplätze einsehen kannst.</p>
+                        <summary class="app-faq-summary" data-i18n="faq4Q">Kann ich mich auch ohne App zu Events und Kursen anmelden?</summary>
+                        <p data-i18n="faq4A">Ja, natürlich! Schreibe uns einfach eine E-Mail an <a href="mailto:info@wissmannshof.de">info@wissmannshof.de</a> oder rufe kurz im Service Center an. Die App ist jedoch der schnellste Weg, weil du direkt die aktuellen freien Plätze und eventuelle Wartelistenplätze einsehen kannst.</p>
                     </details>
                 </div>
             </div>
@@ -593,13 +601,13 @@
                         Wissmannshof 1<br>
                         34355 Staufenberg
                     </p>
-                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 8px;">
+                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 8px;" data-i18n="footerSub">
                         18-Loch Resort Course, Canyon Academy Kurs, Adventure Golf &amp; Premium-Golfresort.
                     </p>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Direktkontakt &amp; Anreise</h4>
+                    <h4 data-i18n="footerContactHeading">Direktkontakt &amp; Anreise</h4>
                     <p>Golfsekretariat: <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a></p>
                     <p>Hotel &amp; Restaurant: <a href="tel:+4955439992239">+49 (0) 55 43 / 999 22 39</a></p>
                     <p>Digitale Rezeption (24/7): <a href="#" onclick="openVoiceReceptionist('footer'); return false;" style="color: var(--color-gold-light, #D4AF37); font-weight: 600;">Jetzt im Browser sprechen →</a></p>
@@ -610,37 +618,38 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Resort &amp; Online-Services</h4>
+                    <h4 data-i18n="footerServicesHeading">Resort &amp; Online-Services</h4>
                     <ul class="footer-links">
-                        <li><a href="gutscheine.html">Gutscheine online kaufen</a></li>
-                        <li><a href="pccaddie-app.html" style="color: var(--color-gold-light, #D4AF37); font-weight: 700;">PC CADDIE App Übersicht</a></li>
-                        <li><a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=tt_timetable_course" target="_blank" rel="noopener">Startzeiten online reservieren</a></li>
-                        <li><a href="gast-info.html">Gast-Informationen &amp; Greenfee</a></li>
+                        <li><a href="gutscheine.html" data-i18n="footerLinkVouchers">Gutscheine online kaufen</a></li>
+                        <li><a href="pccaddie-app.html" style="color: var(--color-gold-light, #D4AF37); font-weight: 700;" data-i18n="footerLinkApp">PC CADDIE App Übersicht</a></li>
+                        <li><a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=tt_timetable_course" target="_blank" rel="noopener" data-i18n="footerLinkTeeTimes">Startzeiten online reservieren</a></li>
+                        <li><a href="gast-info.html" data-i18n="footerLinkGuestInfo">Gast-Informationen &amp; Greenfee</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Rechtliches &amp; Information</h4>
+                    <h4 data-i18n="footerLegalHeading">Rechtliches &amp; Information</h4>
                     <ul class="footer-links">
-                        <li><a href="impressum.html">Impressum</a></li>
-                        <li><a href="datenschutz.html">Datenschutz</a></li>
-                        <li><a href="karriere.html">Karriere im Resort</a></li>
-                        <li><a href="#" onclick="window.SGRConsent && window.SGRConsent.openSettings(); return false;">Cookie-Einstellungen</a></li>
+                        <li><a href="impressum.html" data-i18n="footerImprint">Impressum</a></li>
+                        <li><a href="datenschutz.html" data-i18n="footerPrivacy">Datenschutz</a></li>
+                        <li><a href="karriere.html" data-i18n="footerCareer">Karriere im Resort</a></li>
+                        <li><a href="#" onclick="window.SGRConsent && window.SGRConsent.openSettings(); return false;" data-i18n="footerCookies">Cookie-Einstellungen</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <div class="footer-bottom-inner">
-                    <p>&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle Rechte vorbehalten.</p>
-                    <p class="footer-tagline">Besser als gut. Ihr Premium-Golf-Erlebnis.</p>
+                    <p data-i18n="footerCopyright">&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle Rechte vorbehalten.</p>
+                    <p class="footer-tagline" data-i18n="footerTagline">Besser als gut. Ihr Premium-Golf-Erlebnis.</p>
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="cookie-consent.js?v=1790864300000"></script>
+    <script src="pccaddie-app.js?v=1794000000000"></script>
+    <script src="cookie-consent.js?v=1794000000000"></script>
     <script src="analytics-tracker.js?v=1790864300000" defer></script>
     <script src="voice-receptionist.js?v=2"></script>
     <script src="https://ionos.ai-voicereceptionist.com/widget/v1/embed.js" data-agent-id="c79edcd2-83ef-4eee-93cb-0ee927e0b73a" defer></script>

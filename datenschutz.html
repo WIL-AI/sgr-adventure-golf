@@ -13,7 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="home.css?v=1790864300000">
+    <link rel="stylesheet" href="home.css?v=1794000000000">
     <style>
         .legal-page-header {
             padding: 130px 0 60px;
@@ -139,6 +139,7 @@
     <link rel="canonical" href="https://wissmannshof.golf/datenschutz.html">
     <link rel="alternate" hreflang="de" href="https://wissmannshof.golf/datenschutz.html">
     <link rel="alternate" hreflang="en" href="https://wissmannshof.golf/datenschutz.html?lang=en">
+    <link rel="alternate" hreflang="nl" href="https://wissmannshof.golf/datenschutz.html?lang=nl">
     <link rel="alternate" hreflang="x-default" href="https://wissmannshof.golf/datenschutz.html">
 
     <!-- Open Graph / Facebook / WhatsApp -->
@@ -169,14 +170,14 @@
             </a>
 
             <nav class="main-nav" id="main-nav">
-                <a href="golfcourse.html" class="nav-link">Golf Course</a>
-                <a href="adventure-golf.html" class="nav-link">Adventure Golf</a>
-                <a href="mitglied-werden.html" class="nav-link">Mitglied werden</a>
-                <a href="gast-info.html" class="nav-link">Gast-Info</a>
-                <a href="golfakademie.html" class="nav-link">Golf Akademie</a>
-                <a href="news.html" class="nav-link">WiHo-News</a>
-                <a href="karriere.html" class="nav-link">Karriere</a>
-                <a href="https://webcam.wissmannshof.golf/static-cam/" target="_blank" class="nav-link">WEBCAM</a>
+                <a href="golfcourse.html" class="nav-link" data-i18n="navCourse">Golf Course</a>
+                <a href="adventure-golf.html" class="nav-link" data-i18n="navAdvGolf">Adventure Golf</a>
+                <a href="mitglied-werden.html" class="nav-link" data-i18n="navMember">Mitglied werden</a>
+                <a href="gast-info.html" class="nav-link" data-i18n="navGuest">Gast-Info</a>
+                <a href="golfakademie.html" class="nav-link" data-i18n="navAcademy">Akademie</a>
+                <a href="news.html" class="nav-link" data-i18n="navNews">WiHo-News</a>
+                <a href="karriere.html" class="nav-link" data-i18n="navCareer">Karriere</a>
+                <a href="https://webcam.wissmannshof.golf/static-cam/" target="_blank" class="nav-link" data-i18n="navWebcam">WEBCAM</a>
             </nav>
 
             <div style="display: flex; align-items: center; gap: 12px;">
@@ -189,9 +190,13 @@
                         <svg class="flag-icon" viewBox="0 0 60 30"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
                         <span>EN</span>
                     </button>
+                    <button class="lang-btn" data-lang="nl" title="Nederlands">
+                        <svg class="flag-icon" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#FFF"/><rect y="4" width="9" height="2" fill="#21468B"/></svg>
+                        <span>NL</span>
+                    </button>
                 </div>
                 <a href="https://www.pccaddie.net/clubs/0493402/app.php?cat=tt_timetable_course" target="_blank" rel="noopener" class="nav-btn-cta">
-                    <span>Startzeit buchen</span>
+                    <span data-i18n="navBookTeeTime">Startzeit buchen</span>
                 </a>
                 <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menü öffnen">
                     <span></span><span></span><span></span>
@@ -203,9 +208,9 @@
     <!-- Header Hero -->
     <section class="legal-page-header">
         <div class="container">
-            <span class="hero-super-badge">Transparenz &amp; Sicherheit</span>
-            <h1>Datenschutzerklärung</h1>
-            <p style="color: rgba(255, 255, 255, 0.88); max-width: 650px; margin: 0 auto;">
+            <span class="hero-super-badge" data-i18n="privTag">Transparenz &amp; Sicherheit</span>
+            <h1 data-i18n="privTitle">Datenschutzerklärung</h1>
+            <p style="color: rgba(255, 255, 255, 0.88); max-width: 650px; margin: 0 auto;" data-i18n="privLead">
                 Informationen über die Erhebung und Verarbeitung Ihrer personenbezogenen Daten beim Besuch und bei der Nutzung unseres Webportals (DSGVO &amp; TDDDG)
             </p>
         </div>
@@ -428,13 +433,13 @@
                         Wissmannshof 1<br>
                         34355 Staufenberg
                     </p>
-                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 8px;">
+                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 8px;" data-i18n="footerSub">
                         18-Loch Resort Course, Canyon Academy Kurs, Adventure Golf &amp; 4-Sterne Golfresort.
                     </p>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Direktkontakt &amp; Anreise</h4>
+                    <h4 data-i18n="footerContactHeading">Direktkontakt &amp; Anreise</h4>
                     <p>Golfsekretariat: <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a></p>
                     <p>Hotel &amp; Restaurant: <a href="tel:+4955439992239">+49 (0) 55 43 / 999 22 39</a></p>
                     <p>E-Mail: <a href="mailto:info@wissmannshof.de">info@wissmannshof.de</a></p>
@@ -444,28 +449,29 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Rechtliches &amp; Information</h4>
+                    <h4 data-i18n="footerLegalHeading">Rechtliches &amp; Information</h4>
                     <ul class="footer-links">
-                        <li><a href="impressum.html">Impressum</a></li>
-                        <li><a href="datenschutz.html" class="active">Datenschutz</a></li>
-                        <li><a href="gast-info.html">Gast-Informationen</a></li>
-                        <li><a href="karriere.html">Karriere im Resort</a></li>
-                        <li><a href="#" onclick="window.SGRConsent &amp;&amp; window.SGRConsent.openSettings(); return false;">Cookie-Einstellungen</a></li>
+                        <li><a href="impressum.html" data-i18n="footerImprint">Impressum</a></li>
+                        <li><a href="datenschutz.html" class="active" data-i18n="footerPrivacy">Datenschutz</a></li>
+                        <li><a href="gast-info.html" data-i18n="footerGuestInfo">Gast-Informationen</a></li>
+                        <li><a href="karriere.html" data-i18n="footerCareer">Karriere im Resort</a></li>
+                        <li><a href="#" onclick="window.SGRConsent &amp;&amp; window.SGRConsent.openSettings(); return false;" data-i18n="footerCookies">Cookie-Einstellungen</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <div class="footer-bottom-inner">
-                    <p>&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle Rechte vorbehalten.</p>
-                    <p class="footer-tagline">Besser als gut. Ihr Premium-Golf-Erlebnis.</p>
+                    <p data-i18n="footerCopyright">&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle Rechte vorbehalten.</p>
+                    <p class="footer-tagline" data-i18n="footerTagline">Besser als gut. Ihr Premium-Golf-Erlebnis.</p>
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="cookie-consent.js?v=1790864300000"></script>
+    <script src="legal-i18n.js?v=1794000000000"></script>
+    <script src="cookie-consent.js?v=1794000000000"></script>
     <script>
         const mobileToggle = document.getElementById('mobile-toggle');
         const mainNav = document.getElementById('main-nav');

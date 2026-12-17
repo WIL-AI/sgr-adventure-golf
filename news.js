@@ -9,8 +9,8 @@
     // State & URL Parameter Support
     const urlParams = new URLSearchParams(window.location.search);
     const urlLang = urlParams.get('lang');
-    let currentLang = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-    if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
+    let currentLang = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+    if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') currentLang = 'de';
 
     let currentCategory = 'all';
     let currentSearchTerm = '';
@@ -40,7 +40,8 @@
             closeModal: 'Schließen',
             shareArticle: 'Artikel teilen',
             copiedNotification: 'Link in die Zwischenablage kopiert!',
-            backToOverview: '← Zurück zur Übersicht'
+            backToOverview: '← Zurück zur Übersicht',
+            authorPrefix: 'Verfasser:'
         },
         en: {
             heroBadge: 'Resort News & Insights',
@@ -64,19 +65,56 @@
             closeModal: 'Close',
             shareArticle: 'Share Article',
             copiedNotification: 'Link copied to clipboard!',
-            backToOverview: '← Back to Overview'
+            backToOverview: '← Back to Overview',
+            authorPrefix: 'Author:'
+        },
+        nl: {
+            heroBadge: 'Resortnieuws & Inzichten',
+            heroTitle: 'Actueel nieuws van<br><span class="hero-title-highlight">Gut Wissmannshof</span>',
+            heroLead: 'Ontdek het laatste nieuws, toernooihoogtepunten, baanupdates en exclusieve aanbiedingen van ons golfresort.',
+            allCategories: 'Alles',
+            catTurniere: 'Toernooien & Events',
+            catPlatz: 'Baan & Natuur',
+            catResort: 'Nieuws uit het golfresort',
+            catGolfschule: 'Golfacademie',
+            catProShop: 'Pro Shop',
+            catHotelGastro: 'Hotel & Gastronomie',
+            catAngebote: 'Aanbiedingen & Training',
+            searchPlaceholder: 'Zoek nieuwsberichten…',
+            readMore: 'Lees verder',
+            featuredBadge: 'Uitgelicht',
+            minRead: 'min. leestijd',
+            noNewsTitle: 'Geen nieuwsberichten gevonden',
+            noNewsText: 'Er zijn helaas geen berichten gevonden die aan uw zoekcriteria voldoen.',
+            resetFilter: 'Filters resetten',
+            closeModal: 'Sluiten',
+            shareArticle: 'Artikel delen',
+            copiedNotification: 'Link gekopieerd naar klembord!',
+            backToOverview: '← Terug naar overzicht',
+            authorPrefix: 'Auteur:'
         }
     };
 
+    const CATEGORY_I18N_MAP = {
+        turniere: 'catTurniere',
+        platz: 'catPlatz',
+        resort: 'catResort',
+        golfschule: 'catGolfschule',
+        proshop: 'catProShop',
+        hotel_gastro: 'catHotelGastro',
+        angebote: 'catAngebote'
+    };
+
     /**
-     * Format Date string (YYYY-MM-DD to "18. Okt 2026" or "Oct 18, 2026")
+     * Format Date string (YYYY-MM-DD to localized short date)
      */
     function formatDate(dateStr, lang) {
         if (!dateStr) return '';
         try {
             const date = new Date(dateStr);
             if (isNaN(date.getTime())) return dateStr;
-            return date.toLocaleDateString(lang === 'en' ? 'en-US' : 'de-DE', {
+            const locale = lang === 'en' ? 'en-US' : (lang === 'nl' ? 'nl-NL' : 'de-DE');
+            return date.toLocaleDateString(locale, {
                 year: 'numeric',
                 month: 'short',
                 day: 'numeric'
@@ -87,12 +125,22 @@
     }
 
     /**
-     * Helper to get localized string from string or object {de, en}
+     * Helper to get localized string from string or object {de, en, nl}
      */
     function getLoc(obj, lang) {
         if (!obj) return '';
         if (typeof obj === 'string') return obj;
         return obj[lang] || obj['de'] || obj['en'] || '';
+    }
+
+    function getCategoryLabel(item, lang) {
+        if (item && item.categoryLabel && typeof item.categoryLabel === 'object' && item.categoryLabel[lang]) {
+            return item.categoryLabel[lang];
+        }
+        const t = I18N[lang] || I18N.de;
+        const mapKey = item && CATEGORY_I18N_MAP[item.category];
+        if (mapKey && t[mapKey]) return t[mapKey];
+        return getLoc(item && item.categoryLabel, lang) || (item && item.category) || '';
     }
 
     /**
@@ -435,7 +483,7 @@
         filtered.forEach((item, index) => {
             const title = getLoc(item.title, currentLang);
             const teaser = getLoc(item.teaser, currentLang);
-            const categoryBadge = getLoc(item.categoryLabel, currentLang) || item.category;
+            const categoryBadge = getCategoryLabel(item, currentLang);
             const dateStr = formatDate(item.date, currentLang);
             const isFeatured = item.featured && index === 0 && currentCategory === 'all' && !currentSearchTerm;
             
@@ -491,10 +539,10 @@
      */
     function fillModalContent(article) {
         const title = getLoc(article.title, currentLang);
-        const categoryBadge = getLoc(article.categoryLabel, currentLang) || article.category;
+        const categoryBadge = getCategoryLabel(article, currentLang);
         const dateStr = formatDate(article.date, currentLang);
         const contentHtml = getLoc(article.content, currentLang);
-        const t = I18N[currentLang];
+        const t = I18N[currentLang] || I18N.de;
 
         if (elements.modalImage) {
             elements.modalImage.src = article.image || 'assets/hero_bg.jpg';
@@ -524,7 +572,7 @@
         const autoModalReadTime = calculateReadTime((contentHtml ? contentHtml + ' ' : '') + getLoc(article.teaser, currentLang), currentLang);
         if (elements.modalReadTime) elements.modalReadTime.textContent = article.readTime || autoModalReadTime;
         if (elements.modalTitle) elements.modalTitle.textContent = title;
-        if (elements.modalAuthor) elements.modalAuthor.textContent = article.author ? `Verfasser: ${article.author}` : '';
+        if (elements.modalAuthor) elements.modalAuthor.textContent = article.author ? `${t.authorPrefix || 'Verfasser:'} ${article.author}` : '';
         if (elements.modalContent) elements.modalContent.innerHTML = formatArticleContent(contentHtml);
         if (elements.modalShareBtn) elements.modalShareBtn.setAttribute('data-article-id', article.id);
     }

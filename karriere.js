@@ -9,8 +9,8 @@
         lang: (function() {
 	const urlParams = new URLSearchParams(window.location.search);
 	const urlLang = urlParams.get('lang');
-	let l = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-	return (l === 'en' || l === 'de') ? l : 'de';
+	let l = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+	return (l === 'en' || l === 'nl' || l === 'de') ? l : 'de';
 })()
     };
 
@@ -39,18 +39,18 @@
     // Render the 3 exact job postings
     function renderJobs() {
         if (!elements.jobsContainer || !CAREER_DATA.jobs) return;
-        const isDe = state.lang === 'de';
-        const dict = CAREER_DATA.i18n[state.lang];
+        const l = state.lang;
+        const dict = CAREER_DATA.i18n[l] || CAREER_DATA.i18n.de;
 
         elements.jobsContainer.innerHTML = CAREER_DATA.jobs.map(job => {
-            const title = isDe ? job.title_de : job.title_en;
-            const subtitle = isDe ? job.subtitle_de : job.subtitle_en;
-            const empType = isDe ? job.employment_type_de : job.employment_type_en;
-            const p1 = isDe ? job.text_p1_de : job.text_p1_en;
-            const p2 = isDe ? job.text_p2_de : job.text_p2_en;
-            const mitbringen = isDe ? job.mitbringen_de : job.mitbringen_en;
-            const erwartet = isDe ? job.erwartet_de : job.erwartet_en;
-            const conclusion = isDe ? job.conclusion_de : job.conclusion_en;
+            const title = job['title_' + l] || job.title_de;
+            const subtitle = job['subtitle_' + l] || job.subtitle_de;
+            const empType = job['employment_type_' + l] || job.employment_type_de;
+            const p1 = job['text_p1_' + l] || job.text_p1_de;
+            const p2 = job['text_p2_' + l] || job.text_p2_de;
+            const mitbringen = job['mitbringen_' + l] || job.mitbringen_de;
+            const erwartet = job['erwartet_' + l] || job.erwartet_de;
+            const conclusion = job['conclusion_' + l] || job.conclusion_de;
 
             return `
                 <article class="job-detail-card" id="${job.id}">
@@ -152,13 +152,13 @@
 
         // Update intro & contact notes
         if (elements.heroHeading && CAREER_DATA.intro) {
-            elements.heroHeading.innerHTML = lang === 'de' ? CAREER_DATA.intro.title_de : CAREER_DATA.intro.title_en;
+            elements.heroHeading.innerHTML = CAREER_DATA.intro['title_' + lang] || CAREER_DATA.intro.title_de;
         }
         if (elements.heroLeadText && CAREER_DATA.intro) {
-            elements.heroLeadText.innerHTML = lang === 'de' ? CAREER_DATA.intro.lead_de : CAREER_DATA.intro.lead_en;
+            elements.heroLeadText.innerHTML = CAREER_DATA.intro['lead_' + lang] || CAREER_DATA.intro.lead_de;
         }
         if (elements.applyNoteText && CAREER_DATA.contact) {
-            elements.applyNoteText.textContent = lang === 'de' ? CAREER_DATA.contact.note_de : CAREER_DATA.contact.note_en;
+            elements.applyNoteText.textContent = CAREER_DATA.contact['note_' + lang] || CAREER_DATA.contact.note_de;
         }
 
         // Re-render the jobs list
@@ -198,7 +198,12 @@
                 const privacy = document.getElementById('applicant-privacy').checked;
 
                 if (!name || !email || !phone || !job || !privacy) {
-                    alert(state.lang === 'de' ? 'Bitte füllen Sie alle erforderlichen Pflichtfelder (*) aus und bestätigen Sie die Datenschutzerklärung.' : 'Please fill in all mandatory fields (*) and accept the privacy terms.');
+                    const msg = state.lang === 'en'
+                        ? 'Please fill in all mandatory fields (*) and accept the privacy terms.'
+                        : (state.lang === 'nl'
+                            ? 'Vul alstublieft alle verplichte velden (*) in en ga akkoord met het privacybeleid.'
+                            : 'Bitte füllen Sie alle erforderlichen Pflichtfelder (*) aus und bestätigen Sie die Datenschutzerklärung.');
+                    alert(msg);
                     return;
                 }
 

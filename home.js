@@ -8,8 +8,8 @@
     // State
     const urlParams = new URLSearchParams(window.location.search);
     const urlLang = urlParams.get('lang');
-    let currentLang = (urlLang === 'en' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
-    if (currentLang !== 'en' && currentLang !== 'de') currentLang = 'de';
+    let currentLang = (urlLang === 'en' || urlLang === 'nl' || urlLang === 'de') ? urlLang : (localStorage.getItem('sgr_lang') || 'de');
+    if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') currentLang = 'de';
 
     // Translations Dictionary for Homepage
     const I18N_HOME = {
@@ -28,11 +28,38 @@
             navAdvGolf: 'Adventure Golf',
             navMember: 'Mitglied werden',
             navGuest: 'Gast-Info',
-            navAcademy: 'Golf Akademie',
+            navAcademy: 'Akademie',
             navNews: 'WiHo-News',
             navCareer: 'Karriere',
             navWebcam: 'WEBCAM',
             navBookTeeTime: 'Startzeit buchen',
+
+            // Christmas Bauble & Service Highlights
+            xmasEyebrow: '✦ Weihnachten im Resort ✦',
+            xmasHeading: 'Gutschein<br>verschenken',
+            xmasSubtext: 'Das passende Geschenk für Golfer &amp; Familien',
+            xmasBtn: 'Gutscheine kaufen →',
+            xmasMobEyebrow: '✦ Weihnachten im Resort',
+            xmasMobHeading: 'Gutscheine: Das passende Geschenk',
+            xmasMobBtn: 'Jetzt entdecken →',
+            hlVoucherTag: 'Gutschein-Shop',
+            hlVoucherTitle: 'Gutscheine online kaufen',
+            hlVoucherText: 'Das persönliche Geschenk für Golfer &amp; Abenteurer (Golfplatz, Pro Shop, Golfakademie &amp; Adventure Golf). Sofort als Print@Home PDF ausdrucken.',
+            hlVoucherBtn: 'Gutscheine entdecken →',
+            hlVoucherHint: '<strong>Hinweis:</strong> Gutscheine für Hotel &amp; Restaurant (eigenständige Bereiche) erhalten Sie direkt auf der dortigen Webseite:',
+            hlVoucherHotelBtn: 'Hotel &amp; Restaurant Gutscheine ↗',
+            hlAppTag: 'PC CADDIE App',
+            hlAppTitle: 'Deine PC CADDIE App kann mehr',
+            hlAppText: 'Bälle direkt am Automaten ziehen, Gutscheine kaufen, Startzeiten, Kurse &amp; Events auf Gut Wissmannshof mobil verwalten.',
+            hlAppBtn: 'Zur App-Übersicht →',
+            practiceAppBtn: 'Bälle per App am Automaten ziehen →',
+            footerServicesHeading: 'Online-Services &amp; Gutscheine',
+            footerLinkVouchers: 'Gutscheine online kaufen',
+            footerLinkApp: 'PC CADDIE App Übersicht',
+            footerLinkTeeTimes: 'Startzeiten online reservieren',
+            footerLinkGuestInfo: 'Gast-Informationen &amp; Greenfee',
+            footerVoiceLabel: 'Digitale Rezeption (24/7):',
+            footerVoiceLink: 'Jetzt im Browser sprechen →',
 
             // Hero Section
             heroOpeningLabel: 'Aktuelle Öffnungszeit:',
@@ -190,11 +217,38 @@
             navAdvGolf: 'Adventure Golf',
             navMember: 'Membership',
             navGuest: 'Guest Info',
-            navAcademy: 'Golf Academy',
+            navAcademy: 'Academy',
             navNews: 'WiHo-News',
             navCareer: 'Careers',
             navWebcam: 'WEBCAM',
             navBookTeeTime: 'Book Tee Time',
+
+            // Christmas Bauble & Service Highlights
+            xmasEyebrow: '✦ Christmas at the Resort ✦',
+            xmasHeading: 'Gift a<br>Voucher',
+            xmasSubtext: 'The perfect gift for golfers &amp; families',
+            xmasBtn: 'Buy Vouchers →',
+            xmasMobEyebrow: '✦ Christmas at the Resort',
+            xmasMobHeading: 'Vouchers: The Perfect Gift',
+            xmasMobBtn: 'Discover Now →',
+            hlVoucherTag: 'Voucher Shop',
+            hlVoucherTitle: 'Buy Vouchers Online',
+            hlVoucherText: 'The personal gift for golfers &amp; adventurers (Golf Course, Pro Shop, Golf Academy &amp; Adventure Golf). Print immediately as Print@Home PDF.',
+            hlVoucherBtn: 'Discover Vouchers →',
+            hlVoucherHint: '<strong>Note:</strong> Vouchers for Hotel &amp; Restaurant (independent businesses) can be ordered directly on their website:',
+            hlVoucherHotelBtn: 'Hotel &amp; Restaurant Vouchers ↗',
+            hlAppTag: 'PC CADDIE App',
+            hlAppTitle: 'Your PC CADDIE App Can Do More',
+            hlAppText: 'Get range balls directly from the dispenser, buy vouchers, and manage tee times, courses &amp; events at Gut Wissmannshof on your phone.',
+            hlAppBtn: 'App Overview →',
+            practiceAppBtn: 'Get range balls via App →',
+            footerServicesHeading: 'Online Services &amp; Vouchers',
+            footerLinkVouchers: 'Buy Vouchers Online',
+            footerLinkApp: 'PC CADDIE App Overview',
+            footerLinkTeeTimes: 'Book Tee Times Online',
+            footerLinkGuestInfo: 'Guest Info &amp; Green Fees',
+            footerVoiceLabel: 'Digital Reception (24/7):',
+            footerVoiceLink: 'Speak in Browser Now →',
 
             // Hero Section
             heroOpeningLabel: 'Current Opening Hours:',
@@ -336,6 +390,196 @@
             footerCookies: 'Cookie Settings',
             footerCopyright: '&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. All rights reserved.',
             footerTagline: 'Better than good. Your premier golf experience.'
+        },
+        nl: {
+            // Top Bar
+            topBarCourseStatus: '<span class="badge-live-dot"></span><strong>Baan geopend</strong> · Zomergreens',
+            topBarGolfSec: 'Golfsecretariaat: <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a>',
+            topBarHotel: 'Hotel &amp; Restaurant: <a href="tel:+4955439992239">+49 (0) 55 43 / 999 22 39</a>',
+            topBarPcCad: 'PC CADDIE Starttijden ↗',
+            topBarGuest: 'Gastinfo',
+            topBarMember: 'Lid worden',
+
+            // Navigation
+            navHome: 'HOME',
+            navCourse: 'Golf Course',
+            navAdvGolf: 'Adventure Golf',
+            navMember: 'Lid worden',
+            navGuest: 'Gastinfo',
+            navAcademy: 'Academie',
+            navNews: 'WiHo-Nieuws',
+            navCareer: 'Vacatures',
+            navWebcam: 'WEBCAM',
+            navBookTeeTime: 'Starttijd boeken',
+
+            // Christmas Bauble & Service Highlights
+            xmasEyebrow: '✦ Kerst in het Resort ✦',
+            xmasHeading: 'Cadeaubon<br>schenken',
+            xmasSubtext: 'Het ideale cadeau voor golfers &amp; gezinnen',
+            xmasBtn: 'Cadeaubonnen kopen →',
+            xmasMobEyebrow: '✦ Kerst in het Resort',
+            xmasMobHeading: 'Cadeaubonnen: Het ideale cadeau',
+            xmasMobBtn: 'Nu ontdekken →',
+            hlVoucherTag: 'Cadeaubon-Shop',
+            hlVoucherTitle: 'Cadeaubonnen online kopen',
+            hlVoucherText: 'Het persoonlijke cadeau voor golfers &amp; avonturiers (Golfbaan, Pro Shop, Golfacademie &amp; Adventure Golf). Direct als Print@Home PDF afdrukken.',
+            hlVoucherBtn: 'Cadeaubonnen ontdekken →',
+            hlVoucherHint: '<strong>Let op:</strong> Cadeaubonnen voor Hotel &amp; Restaurant (zelfstandige bedrijven) kunt u rechtstreeks op hun website bestellen:',
+            hlVoucherHotelBtn: 'Hotel &amp; Restaurant Cadeaubonnen ↗',
+            hlAppTag: 'PC CADDIE App',
+            hlAppTitle: 'Uw PC CADDIE App kan nu meer',
+            hlAppText: 'Direct ballen uit de ballenautomaat halen, cadeaubonnen kopen en starttijden, cursussen &amp; evenementen op Gut Wissmannshof mobiel beheren.',
+            hlAppBtn: 'Naar app-overzicht →',
+            practiceAppBtn: 'Ballen via de app bij de automaat halen →',
+            footerServicesHeading: 'Online Services &amp; Cadeaubonnen',
+            footerLinkVouchers: 'Cadeaubonnen online kopen',
+            footerLinkApp: 'PC CADDIE App Overzicht',
+            footerLinkTeeTimes: 'Starttijden online reserveren',
+            footerLinkGuestInfo: 'Gastinformatie &amp; Greenfee',
+            footerVoiceLabel: 'Digitale receptie (24/7):',
+            footerVoiceLink: 'Nu in de browser spreken →',
+
+            // Hero Section
+            heroOpeningLabel: 'Actuele openingstijden:',
+            heroBadge: 'Welkom bij het Golfresort',
+            heroTitle: 'Gut Wissmannshof',
+            heroLead: 'Golf. Hotel. Natuur. Op één plek.',
+            heroBtnGuest: 'Resort ontdekken →',
+            heroMemberTitle: 'Lidmaatschap zoals het hoort.',
+            heroMemberText: 'Geen inschrijfgeld · Geen extra heffingen · Vrijblijvend kennismaken',
+            heroMemberLink: 'Nu lid worden →',
+            heroBtnTee: 'Starttijd reserveren ↗',
+            heroBtnVoice: '<span class="voice-pulse-orb"></span> 24/7 Receptie vragen →',
+            heroBtnGolf: 'Golfbaan &amp; Holes',
+            heroBtnHotel: 'Hotel &amp; Kamers boeken ↗',
+            heroBtnNews: 'Actueel &amp; Nieuws',
+
+            // News Ticker
+            newsTickerBadge: 'Actueel',
+            newsTickerLabel: 'Nieuws uit het resort:',
+            newsTickerHeadline: '<a href="news.html">Stefan Quirmbach start als „Signature Pro“ op Gut Wissmannshof</a>',
+            newsTickerLink: 'Alle nieuws &amp; toernooien bekijken →',
+
+            // Welcome Section
+            welcomeTag: 'Sport- en Golf-Resort Gut Wissmannshof',
+            welcomeTitle: 'Hartelijk Welkom',
+            welcomeLead: 'Golf. Hotel. Genieten. Op één plek.',
+            welcomeText: `Sommige plekken bieden een golfbaan. Wij bieden meer.<br><br>Het <strong>Sport- en Golf-Resort Gut Wissmannshof</strong> combineert eersteklas golfsport met oprecht hotelcomfort en een gastronomie die de avond na de ronde tot een eigen belevenis maakt. Ingebed in een landschap dat al bij de eerste aanblik rust geeft.<br><br>Wie hier aankomt, merkt het meteen: dit is geen gewone golfclub. Dit is een plek waar alles samenkomt.<br><br>Of u nu lid bent, als gast langskomt of golf net voor uzelf ontdekt – u bent altijd welkom. Zonder voorwaarden.`,
+            welcomeCta: 'Informatie voor gasten →',
+
+            // Status Bar
+            shopTitle: 'Openingstijden Shop',
+            shopVal: 'dagelijks 08–18 uur',
+            trolleyTitle: 'Trolleys',
+            trolleyVal: '<span class="status-dot-green"></span> toegestaan',
+            cartTitle: 'Carts',
+            cartVal: '<span class="status-dot-green"></span> toegestaan',
+            courseStatusTitle: 'Baanstatus',
+            courseStatusVal: '<span class="status-dot-green"></span> geopend',
+            calendarTitle: 'Wedstrijdkalender',
+            calendarNotice: 'Wij werken momenteel aan de wedstrijdkalender 2027, die wij eind januari 2027 publiceren.',
+            calendarLink: 'Kalender 2026 ↗',
+            restaurantTitle: 'Restaurant',
+            restaurantVal: 'Tafel reserveren',
+            menuLink: 'Weekmenu ↗',
+
+            // Quick Services
+            quickTag: 'Uw instap',
+            quickTitle: 'Voor iedereen de passende belevenis',
+            quickSubtitle: 'Kies uw persoonlijke kennismaking met Sport- &amp; Golf-Resort Gut Wissmannshof',
+            quickTeeTitle: 'Ik ben gastspeler',
+            quickTeeText: 'Speel onze 18-holes Resort Course &amp; Canyon Course. Starttijden gemakkelijk online reserveren.',
+            quickTeeBtn: 'Gastinfo &amp; Starttijden →',
+            quickIntroTitle: 'Ik wil golf leren',
+            quickIntroText: 'Ontdek golf met onze PGA-professionals: kennismakingscursussen, baanpermissie (GVB/DGV) en moderne oefenfaciliteiten.',
+            quickIntroBtn: 'Golfacademie ontdekken →',
+            quickLessonTitle: 'Hotel, Genieten &amp; Vrije tijd',
+            quickLessonText: 'Overnachten in het resorthotel, regionale keuken op het meerterras en 18-holes Adventure Golf voor het hele gezin.',
+            quickLessonBtn: 'Hotel Wissmannshof ↗',
+            quickMemberTitle: 'Mijn golf-thuis',
+            quickMemberText: 'Word lid van onze golffamilie: € 0 inschrijfgeld, geen extra heffingen en 12 maanden proeflidmaatschap.',
+            quickMemberBtn: 'Lidmaatschap bekijken →',
+
+            // Course Section & Slider
+            courseTag: '18-Holes Resort Course &amp; Canyon Academy Course',
+            courseTitle: 'Onze Golfbaan',
+            courseLead: 'Een eersteklas Resort Course die golfersharten sneller doet kloppen. Perfect onderhouden, strategisch uitdagend en landschappelijk indrukwekkend.',
+            slide1Title: 'Spectaculaire Resort-holes',
+            slide1Text: 'Strategisch geplaatste bunkers en glooiende fairways te midden van een prachtige natuur.',
+            slide2Title: 'Waterhindernissen &amp; Panorama',
+            slide2Text: 'Uitdagende holes en kristalheldere meren passen harmonieus in het landschap.',
+            slide3Title: 'Golfen in harmonie met de natuur',
+            slide3Text: 'Onderscheiden met Golf &amp; Natur – een paradijs voor golfers en dieren.',
+            slide4Title: 'Gouden avonduren',
+            slide4Text: 'Onvergetelijke momenten bij zonsondergang direct op de golfbaan.',
+
+            courseHl1Title: '18-Holes Resort Course',
+            courseHl1Text: 'Een uitdagende lay-out met spectaculaire holes die elke handicap plezier bezorgen.',
+            courseHl1Link: 'Naar baanoverzicht →',
+            courseHl2Title: 'Putting &amp; Chipping Green',
+            courseHl2Text: 'Perfecte trainingsmogelijkheden voor uw korte spel op realistische greens.',
+            courseHl2Link: 'Oefenfaciliteiten bekijken →',
+            courseHl3Title: 'Toernooien &amp; Events',
+            courseHl3Text: 'Regelmatige clubwedstrijden, kampioenschappen en gezellige after-work rondes.',
+            courseHl3Link: 'Toernooien &amp; Nieuws →',
+
+            // Practice Section
+            practiceTag: 'Training &amp; Academie',
+            practiceTitle: 'Driving Range &amp; Practice',
+            practiceText: 'Onze moderne Driving Range biedt optimale omstandigheden voor uw training. 25 overdekte afslagplaatsen, doelgreens op verschillende afstanden en hoogwaardige oefenballen garanderen effectieve training bij elk weertype.',
+            practiceItem1: 'Overdekte afslagplaatsen met ballenautomaten',
+            practiceItem2: 'Putting Green met gevarieerde breaks',
+            practiceItem3: 'Chipping-gebied met oefenbunkers',
+            practiceScorecardBtn: 'Golfacademie &amp; Cursussen →',
+            practiceAcademyBtn: 'Golfacademie &amp; Cursussen →',
+            practiceHoleByHoleBtn: 'Oefenfaciliteiten &amp; Driving Range →',
+            practiceFacilitiesBtn: 'Oefenfaciliteiten &amp; Driving Range →',
+
+            // Hotel & Resort Section
+            hotelTag: 'Verblijven &amp; Genieten',
+            hotelTitle: 'Resort &amp; Hotel',
+            hotelLead: 'Geniet van eersteklas comfort en gastvrijheid in ons resort. Perfect voor golfvakanties, evenementen en ontspannen uitstapjes.',
+            cardRoomTitle: 'Comfortabele Kamers &amp; Suites',
+            cardRoomText: '57 individueel ingerichte kamers &amp; suites met uitzicht op de golfbaan. Elke kamer met een eigen karakter – gratis wifi en parkeren inbegrepen.',
+            cardRoomBtnBook: 'Kamer boeken ↗',
+            cardRoomBtnDetails: 'Details',
+            cardGastroTitle: 'Gastronomie &amp; Culinair',
+            cardGastroText: 'Regionale specialiteiten, seizoensgebonden menu’s en verfijnde wijnen. Heerlijk zonneterras met 120 zitplaatsen en panoramisch uitzicht op de 18e green.',
+            cardGastroBtnBook: 'Tafel reserveren ↗',
+            cardGastroBtnMenu: 'Menukaart',
+            cardAdvTitle: 'Adventure Golf &amp; Gezin',
+            cardAdvText: '18 spectaculaire Adventure-Golfbanen met piratenschip, safaripad en waterhindernissen – geweldig plezier voor het hele gezin en bedrijfsuitjes.',
+            cardAdvBtn: 'Adventure Golf ontdekken',
+
+            // Contact Section
+            contactTag: 'Wij staan voor u klaar',
+            contactTitle: 'Contact &amp; Route',
+            contactLead: 'Heeft u vragen of wensen? Neem gerust altijd contact met ons op.',
+            contactSecTitle: 'Sport- &amp; Golf-Resort Secretariaat',
+            contactHotelTitle: 'Hotel &amp; Restaurant',
+            contactAcadTitle: 'Golfacademie',
+            contactAddressTitle: 'Adres',
+            contactFormHeading: 'Laat een bericht achter!',
+            contactFormSub: 'Wij antwoorden u zo snel mogelijk.',
+            formLabelName: 'Uw naam *',
+            formPlaceholderName: 'Voor- en achternaam',
+            formLabelEmail: 'Uw e-mailadres *',
+            formPlaceholderEmail: 'naam@voorbeeld.nl',
+            formLabelMsg: 'Uw bericht *',
+            formPlaceholderMsg: 'Waarmee kunnen wij u helpen?',
+            formSubmitBtn: 'Bericht versturen',
+            formSuccessMsg: 'Hartelijk dank! Uw bericht is verzonden naar info@wissmannshof.de. Wij nemen zo snel mogelijk contact met u op.',
+
+            // Footer
+            footerSubtext: '18-Holes Resort Course, Canyon Academy Course, Adventure Golf &amp; Premium Golfresort.',
+            footerContactHeading: 'Direct contact &amp; Route',
+            footerLegalHeading: 'Juridisch &amp; Informatie',
+            footerImprint: 'Colofon / Impressum',
+            footerPrivacy: 'Privacyverklaring',
+            footerCareer: 'Werken bij het Resort',
+            footerCookies: 'Cookie-instellingen',
+            footerCopyright: '&copy; 2026 Sport- und Golf-Resort Gut Wissmannshof. Alle rechten voorbehouden.',
+            footerTagline: 'Beter dan goed. Uw premium golfevenement.'
         }
     };
 
@@ -374,7 +618,8 @@
         const latest3 = published.slice(0, 3);
 
         if (latest3.length === 0) {
-            track.innerHTML = `<div class="ticker-item"><span class="ticker-item-title">${currentLang === 'en' ? 'No recent announcements' : 'Zurzeit keine aktuellen Meldungen'}</span></div>`;
+            const emptyMsg = currentLang === 'en' ? 'No recent announcements' : (currentLang === 'nl' ? 'Momenteel geen actuele meldingen' : 'Zurzeit keine aktuellen Meldungen');
+            track.innerHTML = `<div class="ticker-item"><span class="ticker-item-title">${emptyMsg}</span></div>`;
             return;
         }
 
@@ -383,7 +628,8 @@
             try {
                 const d = new Date(dStr);
                 if (isNaN(d.getTime())) return dStr;
-                return d.toLocaleDateString(lang === 'en' ? 'en-US' : 'de-DE', {
+                const locale = lang === 'en' ? 'en-US' : (lang === 'nl' ? 'nl-NL' : 'de-DE');
+                return d.toLocaleDateString(locale, {
                     day: 'numeric',
                     month: 'short'
                 });
@@ -456,11 +702,12 @@
                 const m = d.getMonth();
                 const day = d.getDate();
                 const isEn = (lang === 'en');
-                let timeStr = isEn ? '08:00 – 18:00' : '8 – 18 Uhr';
+                const isNl = (lang === 'nl');
+                let timeStr = isEn ? '08:00 – 18:00' : (isNl ? '08:00 – 18:00 uur' : '8 – 18 Uhr');
                 if (m === 10 || m === 11 || m === 0 || m === 1) {
-                    timeStr = isEn ? '09:00 – 15:00' : '9 – 15 Uhr';
+                    timeStr = isEn ? '09:00 – 15:00' : (isNl ? '09:00 – 15:00 uur' : '9 – 15 Uhr');
                 } else if (m === 2 || (m === 9 && day >= 16)) {
-                    timeStr = isEn ? '09:00 – 17:00' : '9 – 17 Uhr';
+                    timeStr = isEn ? '09:00 – 17:00' : (isNl ? '09:00 – 17:00 uur' : '9 – 17 Uhr');
                 }
                 heroOpeningTimeEl.textContent = timeStr;
             }
@@ -559,7 +806,12 @@
             const msg = document.getElementById('contact-msg').value.trim();
 
             if (!name || !email || !msg) {
-                alert(currentLang === 'en' ? 'Please fill in all required fields (*).' : 'Bitte füllen Sie alle erforderlichen Pflichtfelder (*) aus.');
+                const reqMsg = currentLang === 'en'
+                    ? 'Please fill in all required fields (*).'
+                    : (currentLang === 'nl'
+                        ? 'Vul alstublieft alle verplichte velden (*) in.'
+                        : 'Bitte füllen Sie alle erforderlichen Pflichtfelder (*) aus.');
+                alert(reqMsg);
                 return;
             }
 
@@ -579,7 +831,9 @@
                 contactSuccess.style.display = 'block';
                 contactSuccess.innerHTML = currentLang === 'en'
                     ? 'Thank you! Your email program has been opened with your inquiry for info@wissmannshof.de (via Website).'
-                    : 'Vielen Dank! Ihr E-Mail-Programm wurde mit Ihrer Anfrage an info@wissmannshof.de (via Webseite) geöffnet.';
+                    : (currentLang === 'nl'
+                        ? 'Hartelijk dank! Uw e-mailprogramma is geopend met uw bericht aan info@wissmannshof.de (via Website).'
+                        : 'Vielen Dank! Ihr E-Mail-Programm wurde mit Ihrer Anfrage an info@wissmannshof.de (via Webseite) geöffnet.');
                 contactForm.reset();
                 setTimeout(() => {
                     contactSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
