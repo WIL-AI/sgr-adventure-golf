@@ -1,7 +1,7 @@
 {
   "openingHours": {
     "title": "Öffnungszeiten Shop",
-    "text": "täglich 09:00 – 15:00 Uhr"
+    "text": "10:00 – 14:00 Uhr · 24.12.–03.01. nicht besetzt (dringend? Kontaktieren Sie unsere Telefonassistentin)"
   },
   "trolleys": {
     "status": "erlaubt",
@@ -19,6 +19,6 @@
     "greens": "Sommergrüns",
     "note": ""
   },
-  "lastUpdated": "2026-12-11T07:39:05.348Z",
+  "lastUpdated": "2026-12-17T07:55:51.689Z",
   "updatedBy": "Admin Studio"
 }
