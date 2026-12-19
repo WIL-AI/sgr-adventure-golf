@@ -527,8 +527,9 @@ img {
    ========================================================================== */
 .greenfee-cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    grid-template-columns: 1.24fr 1fr 1fr;
+    gap: 28px;
+    align-items: start;
 }
 
 .gf-card {
@@ -657,6 +658,432 @@ img {
     font-weight: normal;
     font-size: 0.85rem;
     line-height: 1.5;
+}
+
+/* ==========================================================================
+   Interactive 18-Hole Greenfee Preisbox (Championship)
+   ========================================================================== */
+.gf-pricebox {
+    background-color: #FBF8F1;
+    border: 1.5px solid #D4B96E;
+    border-radius: var(--radius-md);
+    box-shadow: 0 12px 35px rgba(13, 34, 24, 0.11);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-smooth);
+}
+
+.gf-pricebox:hover {
+    box-shadow: 0 18px 42px rgba(13, 34, 24, 0.15);
+}
+
+.gf-pb-header {
+    background: linear-gradient(135deg, #163626 0%, #1C422F 100%);
+    padding: 20px 22px 18px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.gf-pb-eyebrow {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #D8C798;
+    margin-bottom: 4px;
+}
+
+.gf-pb-title {
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #DFBE65;
+    line-height: 1.15;
+    margin: 0;
+}
+
+.gf-pb-body {
+    padding: 18px 22px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.gf-pb-section-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #827354;
+    margin-bottom: 8px;
+}
+
+.gf-pb-day-toggle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #C8BEAA;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    margin-bottom: 18px;
+}
+
+.gf-pb-day-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    padding: 10px 8px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #2B3B33;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    text-align: center;
+    line-height: 1.25;
+}
+
+.gf-pb-day-btn + .gf-pb-day-btn {
+    border-left: 1px solid #D8D0C0;
+}
+
+.gf-pb-day-btn:hover:not(.active) {
+    background-color: #F4EFE4;
+    color: #163626;
+}
+
+.gf-pb-day-btn.active {
+    background-color: #183827;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.gf-pb-hero-price {
+    margin-bottom: 16px;
+}
+
+.gf-pb-price-amount {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    color: #183827;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+}
+
+.gf-pb-price-currency {
+    font-size: 2.05rem;
+    font-weight: 700;
+}
+
+.gf-pb-price-sub {
+    margin-top: 6px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #5C6A63;
+    line-height: 1.4;
+}
+
+/* Info Toggle Button */
+.gf-pb-info-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 11px 14px;
+    background-color: #F4ECD8;
+    border: 1px solid #CBB47C;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #183827;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    text-align: left;
+}
+
+.gf-pb-info-toggle:hover {
+    background-color: #EFE3C7;
+    border-color: #B8963E;
+}
+
+.gf-pb-info-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gf-pb-info-icon {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid #8A6D29;
+    color: #8A6D29;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.72rem;
+    font-weight: 800;
+    font-style: normal;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+.gf-pb-info-caret {
+    font-size: 0.72rem;
+    color: #7D642A;
+    transition: transform 0.25s ease;
+    flex-shrink: 0;
+}
+
+.gf-pb-info-toggle[aria-expanded="true"] .gf-pb-info-caret {
+    transform: rotate(180deg);
+}
+
+/* Collapsible Tariffs Panel */
+.gf-pb-panel {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.gf-pb-panel[hidden] {
+    display: none;
+}
+
+/* Non-selectable Listenpreis Reference Row */
+.gf-pb-listprice-ref {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 13px;
+    background-color: #EFE9DA;
+    border: 1px dashed rgba(130, 115, 84, 0.5);
+    border-radius: 6px;
+    cursor: default;
+    user-select: text;
+}
+
+.gf-pb-listprice-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.gf-pb-listprice-head {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.gf-pb-listprice-label {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6B614B;
+}
+
+.gf-pb-listprice-badge {
+    font-size: 0.64rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #7B6430;
+    background-color: rgba(184, 150, 62, 0.16);
+    padding: 1px 6px;
+    border-radius: 4px;
+}
+
+.gf-pb-listprice-note {
+    font-size: 0.72rem;
+    color: #6E6553;
+    line-height: 1.35;
+}
+
+.gf-pb-listprice-val {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #686257;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Selectable Tariff Cards */
+.gf-pb-tariffs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.gf-pb-tariff-opt {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 11px 13px;
+    background-color: #FFFFFF;
+    border: 1px solid #D5CEBC;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: left;
+    font-family: var(--font-body);
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gf-pb-tariff-opt:hover:not(.active) {
+    background-color: #FAF6EC;
+    border-color: #B8963E;
+}
+
+.gf-pb-tariff-opt.active {
+    background-color: #183827;
+    border-color: #183827;
+    box-shadow: 0 4px 12px rgba(24, 56, 39, 0.18);
+}
+
+.gf-pb-tariff-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+}
+
+.gf-pb-radio {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1.5px solid #969E99;
+    margin-top: 2px;
+    flex-shrink: 0;
+    position: relative;
+    transition: border-color 0.2s ease;
+}
+
+.gf-pb-tariff-opt.active .gf-pb-radio {
+    border-color: #DFBE65;
+}
+
+.gf-pb-tariff-opt.active .gf-pb-radio::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #DFBE65;
+}
+
+.gf-pb-tariff-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.gf-pb-tariff-name {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #19231E;
+    line-height: 1.25;
+}
+
+.gf-pb-tariff-opt.active .gf-pb-tariff-name {
+    color: #FFFFFF;
+}
+
+.gf-pb-tariff-desc {
+    font-size: 0.74rem;
+    font-weight: 400;
+    color: #626E68;
+    line-height: 1.35;
+}
+
+.gf-pb-tariff-opt.active .gf-pb-tariff-desc {
+    color: #CBD9D1;
+}
+
+.gf-pb-tariff-price {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #183827;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.gf-pb-tariff-opt.active .gf-pb-tariff-price {
+    color: #DFBE65;
+}
+
+.gf-pb-footnote {
+    margin-top: 4px;
+    padding-top: 10px;
+    border-top: 1px solid #E4DEC9;
+    font-size: 0.74rem;
+    color: #696E6A;
+    line-height: 1.48;
+}
+
+/* Primary CTA & Card Footer */
+.gf-pb-cta {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 13px 18px;
+    background-color: #183827;
+    color: #FFFFFF;
+    font-family: var(--font-body);
+    font-size: 0.94rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gf-pb-cta:hover {
+    background-color: #0D2218;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(13, 34, 24, 0.22);
+}
+
+.gf-pb-footer-note {
+    margin-top: 10px;
+    font-size: 0.73rem;
+    color: #69726D;
+    text-align: center;
+    line-height: 1.45;
+}
+
+.gf-pb-footer-note a {
+    color: #183827;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.gf-pb-footer-note a:hover {
+    color: var(--color-gold);
+    text-decoration: underline;
 }
 
 /* ==========================================================================
@@ -1560,6 +1987,23 @@ img {
     /* Cards */
     .gf-card {
         padding: 28px 18px;
+    }
+
+    .gf-pb-header {
+        padding: 18px 18px 16px;
+    }
+
+    .gf-pb-body {
+        padding: 16px 18px 18px;
+    }
+
+    .gf-pb-price-amount {
+        font-size: 2.65rem;
+    }
+
+    .gf-pb-day-btn {
+        font-size: 0.76rem;
+        padding: 9px 6px;
     }
 
     .gf-badge {

@@ -65,6 +65,31 @@ const translations = {
  rowSundownerSub: "Morgens bis 09:00 Uhr & abends ab 17:00 Uhr (Randzeiten)",
  btnBook18: "18-Loch Startzeit buchen",
 
+ gfPbEyebrow: "GREENFEE · 18 LOCH CHAMPIONSHIP",
+ gfPbTitle: "Ihr Greenfee",
+ gfPbDayLabel: "SPIELTAG",
+ gfPbDayWeekday: "Montag – Freitag",
+ gfPbDayWeekend: "Wochenende & Feiertag",
+ gfPbDayWeekdaySub: "Montag bis Freitag",
+ gfPbDayWeekendSub: "Wochenende/Feiertag",
+ gfPbHolesLabel: "18 Loch",
+ gfPbInfoToggle: "Online, Partnerkarte oder Hotel?",
+ gfPbListLabel: "LISTENPREIS",
+ gfPbListBadge: "Nur Berechnungsbasis",
+ gfPbListNote: "Nur darstellende Basis für Partnerkarten (z. B. Golfamore) – kein regulärer Buchungspreis",
+ gfPbTariffDirect: "Direktpreis",
+ gfPbTariffDirectDesc: "Bei Buchung direkt im Resort",
+ gfPbTariffOnline: "Online-Buchung",
+ gfPbTariffOnlineDesc: "20 % auf den Direktpreis, mind. 14 Tage im Voraus gebucht",
+ gfPbTariffPartner: "Partnerkarte (z. B. Golfamore)",
+ gfPbTariffPartnerDescTpl: "50 % auf den Listenpreis von {listPrice} €",
+ gfPbTariffHotel: "Hotelgast",
+ gfPbTariffHotelDesc: "Während Ihres Aufenthalts im Hotel Gut Wissmannshof",
+ gfPbFootnote: "Tarife sind nicht miteinander kombinierbar. Der Listenpreis dient ausschließlich darstellend als Berechnungsbasis für Partnerkarten (z. B. Golfamore). Partnerkarte oder Hotelbuchung bitte bei der Buchung angeben und am Check-in vorlegen.",
+ gfPbCta: "Startzeit buchen",
+ gfPbFooterNote: "Preise pro Person inkl. MwSt. · Fragen?",
+ gfPbSelectedPrefix: "Gewählter 18-Loch Tarif:",
+
  card9Title: "9-Loch Golfrunde",
  card9Course: "Kurs nach Verfügbarkeit",
  card9Desc: "Perfekt für die entspannte Runde nach Feierabend oder den schnellen Golfausflug.",
@@ -272,6 +297,31 @@ const translations = {
  rowSundowner: "Early Bird & Sundowner",
  rowSundownerSub: "Mornings until 09:00 AM & evenings from 05:00 PM",
  btnBook18: "Book 18-Hole Tee Time",
+
+ gfPbEyebrow: "GREEN FEE · 18-HOLE CHAMPIONSHIP",
+ gfPbTitle: "Your Green Fee",
+ gfPbDayLabel: "PLAYING DAY",
+ gfPbDayWeekday: "Monday – Friday",
+ gfPbDayWeekend: "Weekend & Public Holiday",
+ gfPbDayWeekdaySub: "Monday to Friday",
+ gfPbDayWeekendSub: "Weekend/Public Holiday",
+ gfPbHolesLabel: "18 Holes",
+ gfPbInfoToggle: "Online, Partner Card or Hotel?",
+ gfPbListLabel: "LIST PRICE",
+ gfPbListBadge: "Calculation Basis Only",
+ gfPbListNote: "Illustrative calculation basis for partner cards (e.g. Golfamore) only – not a regular booking rate",
+ gfPbTariffDirect: "Direct Rate",
+ gfPbTariffDirectDesc: "When booked directly at the resort",
+ gfPbTariffOnline: "Online Booking",
+ gfPbTariffOnlineDesc: "20% off the direct rate, booked at least 14 days in advance",
+ gfPbTariffPartner: "Partner Card (e.g. Golfamore)",
+ gfPbTariffPartnerDescTpl: "50% off the list price of €{listPrice}",
+ gfPbTariffHotel: "Hotel Guest",
+ gfPbTariffHotelDesc: "During your stay at Hotel Gut Wissmannshof",
+ gfPbFootnote: "Rates cannot be combined. The list price serves solely as an illustrative calculation basis for partner cards (e.g. Golfamore). Please mention your partner card or hotel reservation when booking and present it at check-in.",
+ gfPbCta: "Book Tee Time",
+ gfPbFooterNote: "Prices per person incl. VAT · Questions?",
+ gfPbSelectedPrefix: "Selected 18-hole rate:",
 
  card9Title: "9-Hole Golf Round",
  card9Course: "Course upon availability",
@@ -482,6 +532,31 @@ const translations = {
  rowSundownerSub: "’s Ochtends tot 09:00 uur & ’s avonds vanaf 17:00 uur",
  btnBook18: "18-Holes starttijd boeken",
 
+ gfPbEyebrow: "GREENFEE · 18-HOLES CHAMPIONSHIP",
+ gfPbTitle: "Uw Greenfee",
+ gfPbDayLabel: "SPEELDAG",
+ gfPbDayWeekday: "Maandag – Vrijdag",
+ gfPbDayWeekend: "Weekend & Feestdag",
+ gfPbDayWeekdaySub: "Maandag t/m vrijdag",
+ gfPbDayWeekendSub: "Weekend/Feestdag",
+ gfPbHolesLabel: "18 Holes",
+ gfPbInfoToggle: "Online, Partnerkaart of Hotel?",
+ gfPbListLabel: "LIJSTPRIJS",
+ gfPbListBadge: "Alleen rekenbasis",
+ gfPbListNote: "Uitsluitend ter illustratie als rekenbasis voor partnerkaarten (bijv. Golfamore) – geen regulier boekingstarief",
+ gfPbTariffDirect: "Direct tarief",
+ gfPbTariffDirectDesc: "Bij rechtstreekse boeking bij het resort",
+ gfPbTariffOnline: "Online boeking",
+ gfPbTariffOnlineDesc: "20% korting op het directe tarief, min. 14 dagen vooraf geboekt",
+ gfPbTariffPartner: "Partnerkaart (bijv. Golfamore)",
+ gfPbTariffPartnerDescTpl: "50% korting op de lijstprijs van € {listPrice}",
+ gfPbTariffHotel: "Hotelgast",
+ gfPbTariffHotelDesc: "Tijdens uw verblijf in Hotel Gut Wissmannshof",
+ gfPbFootnote: "Tarieven zijn niet onderling combineerbaar. De lijstprijs dient uitsluitend ter illustratie als rekenbasis voor partnerkaarten (bijv. Golfamore). Vermeld uw partnerkaart of hotelreservering bij het boeken en toon deze bij de check-in.",
+ gfPbCta: "Starttijd boeken",
+ gfPbFooterNote: "Prijzen per persoon incl. btw · Vragen?",
+ gfPbSelectedPrefix: "Gekozen 18-holes tarief:",
+
  card9Title: "9-Holes Golfronde",
  card9Course: "Baan op basis van beschikbaarheid",
  card9Desc: "Perfect voor een ontspannen ronde na het werk of een kort golfuitstapje.",
@@ -651,6 +726,7 @@ if (currentLang !== 'en' && currentLang !== 'nl' && currentLang !== 'de') curren
 
 document.addEventListener('DOMContentLoaded', () => {
  initLanguage();
+ initGreenfeePricebox();
  initHeaderScroll();
  initMobileNav();
  initPreselectHandlers();
@@ -725,6 +801,170 @@ function updateLanguageUI() {
  if (translations[currentLang] && translations[currentLang][key] !== undefined) {
  el.setAttribute('placeholder', translations[currentLang][key]);
  }
+ });
+
+ // Keep dynamic 18-hole Greenfee Preisbox synced with active language
+ renderGreenfeePricebox();
+}
+
+/* ==========================================================================
+ 0. Interactive 18-Hole Greenfee Preisbox
+ ========================================================================== */
+const gfPriceboxPricing = {
+ weekday: {
+ list: 150,
+ direct: 100,
+ online: 80,
+ partner: 75,
+ hotel: 80
+ },
+ weekend: {
+ list: 160,
+ direct: 110,
+ online: 88,
+ partner: 80,
+ hotel: 88
+ }
+};
+
+const gfPriceboxState = {
+ day: 'weekday',
+ tariff: 'direct',
+ expanded: false
+};
+
+function formatEuroPrice(amount) {
+ if (currentLang === 'en') return `€${amount}`;
+ if (currentLang === 'nl') return `€ ${amount}`;
+ return `${amount} €`;
+}
+
+function initGreenfeePricebox() {
+ const box = document.getElementById('gf-pricebox-18');
+ if (!box) return;
+
+ const dayBtns = box.querySelectorAll('[data-gf-day]');
+ const tariffBtns = box.querySelectorAll('[data-gf-tariff]');
+ const toggleBtn = document.getElementById('gf-pb-info-toggle');
+ const bookBtn = document.getElementById('gf-pb-book-btn');
+
+ dayBtns.forEach(btn => {
+ btn.addEventListener('click', () => {
+ const nextDay = btn.getAttribute('data-gf-day');
+ if (nextDay && gfPriceboxPricing[nextDay]) {
+ gfPriceboxState.day = nextDay;
+ renderGreenfeePricebox();
+ }
+ });
+ });
+
+ tariffBtns.forEach(btn => {
+ btn.addEventListener('click', () => {
+ const nextTariff = btn.getAttribute('data-gf-tariff');
+ if (nextTariff && gfPriceboxPricing.weekday[nextTariff] !== undefined) {
+ gfPriceboxState.tariff = nextTariff;
+ renderGreenfeePricebox();
+ }
+ });
+ });
+
+ if (toggleBtn) {
+ toggleBtn.addEventListener('click', () => {
+ gfPriceboxState.expanded = !gfPriceboxState.expanded;
+ renderGreenfeePricebox();
+ });
+ }
+
+ if (bookBtn) {
+ bookBtn.addEventListener('click', () => {
+ const msgEl = document.getElementById('gf-msg');
+ if (!msgEl) return;
+
+ const t = translations[currentLang] || translations.de;
+ const pricing = gfPriceboxPricing[gfPriceboxState.day];
+ const tariffNameKey = {
+ direct: 'gfPbTariffDirect',
+ online: 'gfPbTariffOnline',
+ partner: 'gfPbTariffPartner',
+ hotel: 'gfPbTariffHotel'
+ }[gfPriceboxState.tariff];
+ const dayLabel = gfPriceboxState.day === 'weekend' ? t.gfPbDayWeekend : t.gfPbDayWeekday;
+ const priceText = formatEuroPrice(pricing[gfPriceboxState.tariff]);
+ const autoNote = `${t.gfPbSelectedPrefix} ${t[tariffNameKey]} · ${dayLabel} (${priceText})`;
+
+ // Only populate if textarea is empty or still holds a previous auto-filled note
+ if (!msgEl.value.trim() || msgEl.dataset.autoTariffNote === msgEl.value.trim()) {
+ msgEl.value = autoNote;
+ msgEl.dataset.autoTariffNote = autoNote;
+ }
+ });
+ }
+
+ renderGreenfeePricebox();
+}
+
+function renderGreenfeePricebox() {
+ const box = document.getElementById('gf-pricebox-18');
+ if (!box) return;
+
+ const t = translations[currentLang] || translations.de;
+ const pricing = gfPriceboxPricing[gfPriceboxState.day];
+ const activePrice = pricing[gfPriceboxState.tariff];
+
+ // Update day toggle active state
+ box.querySelectorAll('[data-gf-day]').forEach(btn => {
+ const isActive = btn.getAttribute('data-gf-day') === gfPriceboxState.day;
+ btn.classList.toggle('active', isActive);
+ btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+ });
+
+ // Update hero price & subtitle
+ const heroValEl = document.getElementById('gf-pb-hero-value');
+ const heroSubEl = document.getElementById('gf-pb-hero-sub');
+ const tariffNameKey = {
+ direct: 'gfPbTariffDirect',
+ online: 'gfPbTariffOnline',
+ partner: 'gfPbTariffPartner',
+ hotel: 'gfPbTariffHotel'
+ }[gfPriceboxState.tariff];
+ const daySubLabel = gfPriceboxState.day === 'weekend' ? t.gfPbDayWeekendSub : t.gfPbDayWeekdaySub;
+
+ if (heroValEl) heroValEl.textContent = String(activePrice);
+ if (heroSubEl) {
+ heroSubEl.textContent = `${t[tariffNameKey]} · ${t.gfPbHolesLabel} · ${daySubLabel}`;
+ }
+
+ // Update expand/collapse state
+ const toggleBtn = document.getElementById('gf-pb-info-toggle');
+ const panelEl = document.getElementById('gf-pb-panel');
+ if (toggleBtn) toggleBtn.setAttribute('aria-expanded', gfPriceboxState.expanded ? 'true' : 'false');
+ if (panelEl) panelEl.hidden = !gfPriceboxState.expanded;
+
+ // Update non-selectable Listenpreis & Partnerkarte description
+ const listPriceEl = document.getElementById('gf-pb-list-price');
+ if (listPriceEl) listPriceEl.textContent = formatEuroPrice(pricing.list);
+
+ const partnerDescEl = document.getElementById('gf-pb-desc-partner');
+ if (partnerDescEl && t.gfPbTariffPartnerDescTpl) {
+ partnerDescEl.textContent = t.gfPbTariffPartnerDescTpl.replace('{listPrice}', String(pricing.list));
+ }
+
+ // Update each selectable tariff price & active state
+ const priceIds = {
+ direct: 'gf-pb-price-direct',
+ online: 'gf-pb-price-online',
+ partner: 'gf-pb-price-partner',
+ hotel: 'gf-pb-price-hotel'
+ };
+ Object.keys(priceIds).forEach(key => {
+ const el = document.getElementById(priceIds[key]);
+ if (el) el.textContent = formatEuroPrice(pricing[key]);
+ });
+
+ box.querySelectorAll('[data-gf-tariff]').forEach(btn => {
+ const isActive = btn.getAttribute('data-gf-tariff') === gfPriceboxState.tariff;
+ btn.classList.toggle('active', isActive);
+ btn.setAttribute('aria-checked', isActive ? 'true' : 'false');
  });
 }
 

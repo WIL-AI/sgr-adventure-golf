@@ -13,7 +13,7 @@
  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
  
  <!-- CSS Stylesheet -->
- <link rel="stylesheet" href="gast-info.css?v=1790864300000">
+ <link rel="stylesheet" href="gast-info.css?v=2026121901">
     <!-- Canonical Domain Routing: Ensure all traffic and admin sessions run on wissmannshof.golf -->
     <script>
         if (window.location.hostname.startsWith('adventure.')) {
@@ -150,36 +150,104 @@
 
  <div class="greenfee-cards-grid">
  
- <!-- 18-Loch Resort Course -->
- <div class="gf-card featured-gf">
- <div class="gf-badge badge-gold" data-t="badge18L">Top-Erlebnis</div>
- <div class="gf-header">
- <h3 data-t="card18Title">18-Loch Resort-Runde</h3>
- <span class="gf-course" data-t="card18Course">Kurs Blau-Gelb</span>
- <p class="gf-desc" data-t="card18Desc">Die volle Distanz: Atemberaubende Aussichten, anspruchsvolle Grüns und gepflegte Fairways.</p>
- </div>
+ <!-- 18-Loch Resort Course (Interaktive Preisbox) -->
+ <div class="gf-pricebox" id="gf-pricebox-18">
+  <div class="gf-pb-header">
+   <span class="gf-pb-eyebrow" data-t="gfPbEyebrow">GREENFEE · 18 LOCH CHAMPIONSHIP</span>
+   <h3 class="gf-pb-title" data-t="gfPbTitle">Ihr Greenfee</h3>
+  </div>
 
- <div class="gf-price-rows">
- <div class="price-row">
- <span class="row-label" data-t="rowWeekday">Montag – Freitag <small>(werktags)</small></span>
- <span class="row-price">100 €</span>
- </div>
- <div class="price-row">
- <span class="row-label" data-t="rowWeekend">Samstag, Sonntag &amp; Feiertage</span>
- <span class="row-price">110 €</span>
- </div>
- <div class="price-row highlight-row">
- <div>
- <span class="row-label"><strong data-t="rowSundowner">Early Bird &amp; Sundowner</strong></span>
- <span class="row-sub" data-t="rowSundownerSub">Morgens bis 09:00 Uhr &amp; abends ab 17:00 Uhr (Randzeiten)</span>
- </div>
- <span class="row-price highlight-price">80 €</span>
- </div>
- </div>
+  <div class="gf-pb-body">
+   <span class="gf-pb-section-label" data-t="gfPbDayLabel">SPIELTAG</span>
+   <div class="gf-pb-day-toggle" role="group" aria-label="Spieltag wählen">
+    <button type="button" class="gf-pb-day-btn active" data-gf-day="weekday" aria-pressed="true" data-t="gfPbDayWeekday">Montag – Freitag</button>
+    <button type="button" class="gf-pb-day-btn" data-gf-day="weekend" aria-pressed="false" data-t="gfPbDayWeekend">Wochenende &amp; Feiertag</button>
+   </div>
 
- <div class="gf-footer">
- <a href="#kontakt" class="btn btn-gold btn-block" data-preselect="18-Loch" data-t="btnBook18">18-Loch Startzeit buchen</a>
- </div>
+   <div class="gf-pb-hero-price" aria-live="polite">
+    <div class="gf-pb-price-amount"><span id="gf-pb-hero-value">100</span><span class="gf-pb-price-currency">€</span></div>
+    <div class="gf-pb-price-sub" id="gf-pb-hero-sub">Direktpreis · 18 Loch · Montag bis Freitag</div>
+   </div>
+
+   <button type="button" class="gf-pb-info-toggle" id="gf-pb-info-toggle" aria-expanded="false" aria-controls="gf-pb-panel">
+    <span class="gf-pb-info-left">
+     <i class="gf-pb-info-icon" aria-hidden="true">i</i>
+     <span data-t="gfPbInfoToggle">Online, Partnerkarte oder Hotel?</span>
+    </span>
+    <span class="gf-pb-info-caret" aria-hidden="true">&#9662;</span>
+   </button>
+
+   <div class="gf-pb-panel" id="gf-pb-panel" hidden>
+    <!-- Listenpreis: ausschließlich darstellende Berechnungsbasis (nicht auswählbar) -->
+    <div class="gf-pb-listprice-ref" role="note">
+     <div class="gf-pb-listprice-meta">
+      <div class="gf-pb-listprice-head">
+       <span class="gf-pb-listprice-label" data-t="gfPbListLabel">LISTENPREIS</span>
+       <span class="gf-pb-listprice-badge" data-t="gfPbListBadge">Nur Berechnungsbasis</span>
+      </div>
+      <span class="gf-pb-listprice-note" data-t="gfPbListNote">Nur darstellende Basis für Partnerkarten (z. B. Golfamore) – kein regulärer Buchungspreis</span>
+     </div>
+     <span class="gf-pb-listprice-val" id="gf-pb-list-price">150 €</span>
+    </div>
+
+    <!-- Wählbare Tarife -->
+    <div class="gf-pb-tariffs" role="radiogroup" aria-label="Tarif wählen">
+     <button type="button" class="gf-pb-tariff-opt active" role="radio" aria-checked="true" data-gf-tariff="direct">
+      <span class="gf-pb-tariff-left">
+       <span class="gf-pb-radio" aria-hidden="true"></span>
+       <span class="gf-pb-tariff-text">
+        <span class="gf-pb-tariff-name" data-t="gfPbTariffDirect">Direktpreis</span>
+        <span class="gf-pb-tariff-desc" data-t="gfPbTariffDirectDesc">Bei Buchung direkt im Resort</span>
+       </span>
+      </span>
+      <span class="gf-pb-tariff-price" id="gf-pb-price-direct">100 €</span>
+     </button>
+
+     <button type="button" class="gf-pb-tariff-opt" role="radio" aria-checked="false" data-gf-tariff="online">
+      <span class="gf-pb-tariff-left">
+       <span class="gf-pb-radio" aria-hidden="true"></span>
+       <span class="gf-pb-tariff-text">
+        <span class="gf-pb-tariff-name" data-t="gfPbTariffOnline">Online-Buchung</span>
+        <span class="gf-pb-tariff-desc" data-t="gfPbTariffOnlineDesc">20 % auf den Direktpreis, mind. 14 Tage im Voraus gebucht</span>
+       </span>
+      </span>
+      <span class="gf-pb-tariff-price" id="gf-pb-price-online">80 €</span>
+     </button>
+
+     <button type="button" class="gf-pb-tariff-opt" role="radio" aria-checked="false" data-gf-tariff="partner">
+      <span class="gf-pb-tariff-left">
+       <span class="gf-pb-radio" aria-hidden="true"></span>
+       <span class="gf-pb-tariff-text">
+        <span class="gf-pb-tariff-name" data-t="gfPbTariffPartner">Partnerkarte (z. B. Golfamore)</span>
+        <span class="gf-pb-tariff-desc" id="gf-pb-desc-partner">50 % auf den Listenpreis von 150 €</span>
+       </span>
+      </span>
+      <span class="gf-pb-tariff-price" id="gf-pb-price-partner">75 €</span>
+     </button>
+
+     <button type="button" class="gf-pb-tariff-opt" role="radio" aria-checked="false" data-gf-tariff="hotel">
+      <span class="gf-pb-tariff-left">
+       <span class="gf-pb-radio" aria-hidden="true"></span>
+       <span class="gf-pb-tariff-text">
+        <span class="gf-pb-tariff-name" data-t="gfPbTariffHotel">Hotelgast</span>
+        <span class="gf-pb-tariff-desc" data-t="gfPbTariffHotelDesc">Während Ihres Aufenthalts im Hotel Gut Wissmannshof</span>
+       </span>
+      </span>
+      <span class="gf-pb-tariff-price" id="gf-pb-price-hotel">80 €</span>
+     </button>
+    </div>
+
+    <p class="gf-pb-footnote" data-t="gfPbFootnote">
+     Tarife sind nicht miteinander kombinierbar. Der Listenpreis dient ausschließlich darstellend als Berechnungsbasis für Partnerkarten (z. B. Golfamore). Partnerkarte oder Hotelbuchung bitte bei der Buchung angeben und am Check-in vorlegen.
+    </p>
+   </div>
+
+   <a href="#kontakt" class="gf-pb-cta" id="gf-pb-book-btn" data-preselect="18-Loch" data-t="gfPbCta">Startzeit buchen</a>
+
+   <p class="gf-pb-footer-note">
+    <span data-t="gfPbFooterNote">Preise pro Person inkl. MwSt. · Fragen?</span> <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a>
+   </p>
+  </div>
  </div>
 
  <!-- 9-Loch Runde -->
@@ -784,7 +852,7 @@
  </footer>
 
  <!-- JavaScript Logic -->
- <script src="gast-info.js?v=1794000000000"></script>
+ <script src="gast-info.js?v=2026121901"></script>
     <script src="cookie-consent.js?v=1794000000000"></script>
     <!-- Datenschutzkonformer SGR Live-Analytics Tracker -->
     <script src="analytics-tracker.js?v=1790864300000" defer></script>
