@@ -934,12 +934,52 @@ function initGreenfeePricebox() {
  });
  });
 
+ let gfCollapseTimer = null;
+
  if (toggleBtn) {
  toggleBtn.addEventListener('click', () => {
- gfPriceboxState.expanded = !gfPriceboxState.expanded;
+ const grid = box.closest('.greenfee-cards-grid');
+ const nextExpanded = !gfPriceboxState.expanded;
+
+ if (gfCollapseTimer) {
+ clearTimeout(gfCollapseTimer);
+ gfCollapseTimer = null;
+ }
+
+ if (grid && nextExpanded && window.innerWidth > 1024) {
+ // Measure identical stretched card height before expanding 18-hole card
+ const siblingCard = document.getElementById('gf-pricebox-9') || box;
+ const baseHeight = Math.ceil(siblingCard.getBoundingClientRect().height);
+ if (baseHeight > 0) {
+ grid.style.setProperty('--gf-card-base-height', `${baseHeight}px`);
+ }
+ grid.classList.add('is-expanded-grid');
+ }
+
+ gfPriceboxState.expanded = nextExpanded;
  renderGreenfeePricebox();
+
+ if (grid && !nextExpanded) {
+ gfCollapseTimer = setTimeout(() => {
+ if (!gfPriceboxState.expanded) {
+ grid.classList.remove('is-expanded-grid');
+ grid.style.removeProperty('--gf-card-base-height');
+ }
+ }, 340);
+ }
  });
  }
+
+ window.addEventListener('resize', () => {
+ const grid = box.closest('.greenfee-cards-grid');
+ if (!grid) return;
+ if (window.innerWidth <= 1024) {
+ grid.style.removeProperty('--gf-card-base-height');
+ } else if (!gfPriceboxState.expanded) {
+ grid.classList.remove('is-expanded-grid');
+ grid.style.removeProperty('--gf-card-base-height');
+ }
+ });
 
  if (bookBtn) {
  bookBtn.addEventListener('click', () => {
