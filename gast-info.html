@@ -13,7 +13,7 @@
  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
  
  <!-- CSS Stylesheet -->
- <link rel="stylesheet" href="gast-info.css?v=2026121902">
+ <link rel="stylesheet" href="gast-info.css?v=2026121903">
     <!-- Canonical Domain Routing: Ensure all traffic and admin sessions run on wissmannshof.golf -->
     <script>
         if (window.location.hostname.startsWith('adventure.')) {
@@ -252,54 +252,70 @@
   </div>
  </div>
 
- <!-- 9-Loch Runde -->
- <div class="gf-card">
- <div class="gf-header">
- <h3 data-t="card9Title">9-Loch Golfrunde</h3>
- <span class="gf-course" data-t="card9Course">Kurs nach Verfügbarkeit</span>
- <p class="gf-desc" data-t="card9Desc">Perfekt für die entspannte Runde nach Feierabend oder den schnellen Golfausflug.</p>
+ <!-- 9-Loch Runde (Preisbox im einheitlichen Design) -->
+ <div class="gf-pricebox gf-pricebox-secondary" id="gf-pricebox-9">
+  <div class="gf-pb-header">
+   <span class="gf-pb-eyebrow" data-t="gfPb9Eyebrow">GREENFEE · 9 LOCH RESORT</span>
+   <h3 class="gf-pb-title" data-t="card9Title">9-Loch Golfrunde</h3>
+  </div>
+
+  <div class="gf-pb-body">
+   <span class="gf-pb-section-label" data-t="gfPbDayLabel">SPIELTAG</span>
+   <div class="gf-pb-day-toggle" role="group" aria-label="Spieltag 9-Loch wählen">
+    <button type="button" class="gf-pb-day-btn active" data-gf9-day="weekday" aria-pressed="true" data-t="gfPbDayWeekday">Montag – Freitag</button>
+    <button type="button" class="gf-pb-day-btn" data-gf9-day="weekend" aria-pressed="false" data-t="gfPbDayWeekend">Wochenende &amp; Feiertag</button>
+   </div>
+
+   <div class="gf-pb-hero-price" aria-live="polite">
+    <div class="gf-pb-price-amount"><span id="gf-pb9-hero-value">60</span><span class="gf-pb-price-currency">€</span></div>
+    <div class="gf-pb-price-sub" id="gf-pb9-hero-sub">9 Loch · Montag bis Freitag · Kurs nach Verfügbarkeit</div>
+   </div>
+
+   <div class="gf-pb-static-info">
+    <i class="gf-pb-info-icon" aria-hidden="true">i</i>
+    <div class="gf-pb-static-info-content">
+     <span data-t="gfPb9Info">Perfekt nach Feierabend oder für den kurzen Golfausflug. Inklusive Nutzung von Driving Range &amp; Kurzspielbereich vor der Runde.</span>
+    </div>
+   </div>
+
+   <a href="#kontakt" class="gf-pb-cta gf-pb-cta-outline" id="gf-pb9-book-btn" data-preselect="9-Loch" data-t="btnBook9">9-Loch Startzeit buchen</a>
+
+   <p class="gf-pb-footer-note">
+    <span data-t="gfPbFooterNote">Preise pro Person inkl. MwSt. · Fragen?</span> <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a>
+   </p>
+  </div>
  </div>
 
- <div class="gf-price-rows">
- <div class="price-row">
- <span class="row-label" data-t="rowWeekday">Montag – Freitag <small>(werktags)</small></span>
- <span class="row-price">60 €</span>
- </div>
- <div class="price-row">
- <span class="row-label" data-t="rowWeekend">Samstag, Sonntag &amp; Feiertage</span>
- <span class="row-price">70 €</span>
- </div>
- <div class="price-row info-row">
- <span class="row-sub" data-t="row9Info">Inklusive Nutzung von Driving Range &amp; Kurzspielbereich vor der Runde.</span>
- </div>
- </div>
+ <!-- Canyon Academy Kurs (Preisbox im einheitlichen Design) -->
+ <div class="gf-pricebox gf-pricebox-secondary" id="gf-pricebox-canyon">
+  <div class="gf-pb-header">
+   <span class="gf-pb-eyebrow" data-t="gfPbCanyonEyebrow">GREENFEE · 6-LOCH ACADEMY</span>
+   <h3 class="gf-pb-title" data-t="cardCanyonTitle">Canyon Academy Kurs</h3>
+  </div>
 
- <div class="gf-footer">
- <a href="#kontakt" class="btn btn-outline-dark btn-block" data-preselect="9-Loch" data-t="btnBook9">9-Loch Startzeit buchen</a>
- </div>
- </div>
+  <div class="gf-pb-body">
+   <span class="gf-pb-section-label" data-t="gfPbDayLabel">SPIELTAG</span>
+   <div class="gf-pb-day-static" data-t="gfPbCanyonDayBar">Täglich (Mo – So &amp; Feiertage)</div>
 
- <!-- Canyon Academy Kurs -->
- <div class="gf-card">
- <div class="gf-header">
- <h3 data-t="cardCanyonTitle">Canyon Academy Kurs</h3>
- <span class="gf-course" data-t="cardCanyonCourse">6-Loch Academy Bahnen <small style="display:block; font-size:0.8rem; color:var(--color-gold); font-weight:700; margin-top:3px;">(In Kürze 9 Loch verfügbar!)</small></span>
- <p class="gf-desc" data-t="cardCanyonDesc">Ideal zum schnellen Einspielen, für Einsteiger ohne festes Handicap oder konzentriertes Kurzspieltraining. In Kürze stehen Ihnen hier 9 anspruchsvolle Loch zur Verfügung!</p>
- </div>
+   <div class="gf-pb-hero-price">
+    <div class="gf-pb-price-amount"><span>30</span><span class="gf-pb-price-currency">€</span></div>
+    <div class="gf-pb-price-sub" data-t="gfPbCanyonSub">Tages-Spielrecht · Kein Handicap erforderlich</div>
+   </div>
 
- <div class="gf-price-rows">
- <div class="price-row">
- <span class="row-label" data-t="rowCanyonDaily">Tages-Spielrecht Canyon Academy Kurs</span>
- <span class="row-price">30 €</span>
- </div>
- <div class="price-row info-row">
- <span class="row-sub" data-t="rowCanyonInfo">Kein Handicap erforderlich. Perfekt kombinierbar mit einer Trainerstunde bei unseren Golf-Professionals.</span>
- </div>
- </div>
+   <div class="gf-pb-static-info">
+    <i class="gf-pb-info-icon" aria-hidden="true">i</i>
+    <div class="gf-pb-static-info-content">
+     <span class="gf-pb-coming-soon" data-t="gfPbCanyonSoon">In Kürze 9 Loch verfügbar!</span>
+     <span data-t="gfPbCanyonInfo">Ideal zum Einspielen, für Einsteiger ohne festes Handicap oder Kurzspieltraining – perfekt kombinierbar mit einer Trainerstunde.</span>
+    </div>
+   </div>
 
- <div class="gf-footer">
- <a href="#kontakt" class="btn btn-outline-dark btn-block" data-preselect="Canyon" data-t="btnBookCanyon">Canyon Academy Kurs anfragen</a>
- </div>
+   <a href="#kontakt" class="gf-pb-cta gf-pb-cta-outline" data-preselect="Canyon" data-t="btnBookCanyon">Canyon Academy Kurs anfragen</a>
+
+   <p class="gf-pb-footer-note">
+    <span data-t="gfPbFooterNote">Preise pro Person inkl. MwSt. · Fragen?</span> <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a>
+   </p>
+  </div>
  </div>
 
  </div>
@@ -868,7 +884,7 @@
  </footer>
 
  <!-- JavaScript Logic -->
- <script src="gast-info.js?v=2026121902"></script>
+ <script src="gast-info.js?v=2026121903"></script>
     <script src="cookie-consent.js?v=1794000000000"></script>
     <!-- Datenschutzkonformer SGR Live-Analytics Tracker -->
     <script src="analytics-tracker.js?v=1790864300000" defer></script>

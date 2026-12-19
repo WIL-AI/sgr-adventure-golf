@@ -527,8 +527,8 @@ img {
    ========================================================================== */
 .greenfee-cards-grid {
     display: grid;
-    grid-template-columns: 1.24fr 1fr 1fr;
-    gap: 28px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
     align-items: start;
 }
 
@@ -678,6 +678,19 @@ img {
     box-shadow: 0 18px 42px rgba(13, 34, 24, 0.15);
 }
 
+.gf-pricebox-secondary {
+    border: 1px solid #D8CEB8;
+    box-shadow: 0 8px 26px rgba(13, 34, 24, 0.07);
+}
+
+.gf-pricebox-secondary .gf-pb-header {
+    background: linear-gradient(135deg, #1B3E2D 0%, #244D39 100%);
+}
+
+.gf-pricebox-secondary .gf-pb-title {
+    color: #EFE1B8;
+}
+
 .gf-pb-header {
     background: linear-gradient(135deg, #163626 0%, #1C422F 100%);
     padding: 20px 22px 18px;
@@ -733,15 +746,19 @@ img {
     appearance: none;
     border: none;
     background: transparent;
-    padding: 10px 8px;
+    padding: 9px 6px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-family: var(--font-body);
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 600;
     color: #2B3B33;
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease;
     text-align: center;
-    line-height: 1.25;
+    line-height: 1.2;
 }
 
 .gf-pb-day-btn + .gf-pb-day-btn {
@@ -757,6 +774,73 @@ img {
     background-color: #183827;
     color: #FFFFFF;
     font-weight: 700;
+}
+
+/* Static day bar for flat-rate cards (aligns price baseline across all 3 cards) */
+.gf-pb-day-static {
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 12px;
+    background-color: #F3EDE0;
+    border: 1px solid #D5CBBA;
+    border-radius: 6px;
+    font-size: 0.79rem;
+    font-weight: 700;
+    color: #183827;
+    text-align: center;
+    margin-bottom: 18px;
+    line-height: 1.25;
+}
+
+/* Static Info Box (for cards without accordion tariff selector) */
+.gf-pb-static-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 13px;
+    background-color: #F4ECD8;
+    border: 1px solid #D5C497;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: #36453E;
+    line-height: 1.48;
+}
+
+.gf-pb-static-info .gf-pb-info-icon {
+    margin-top: 2px;
+}
+
+.gf-pb-static-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.gf-pb-coming-soon {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #7A5C18;
+    background-color: rgba(184, 150, 62, 0.22);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+/* Secondary outline-dark style CTA inside secondary Preisboxen */
+.gf-pb-cta-outline {
+    background-color: transparent;
+    color: #183827;
+    border: 1.5px solid #183827;
+}
+
+.gf-pb-cta-outline:hover {
+    background-color: #183827;
+    color: #FFFFFF;
 }
 
 .gf-pb-hero-price {

@@ -89,6 +89,16 @@ const translations = {
  gfPbCta: "Startzeit buchen",
  gfPbFooterNote: "Preise pro Person inkl. MwSt. · Fragen?",
  gfPbSelectedPrefix: "Gewählter 18-Loch Tarif:",
+ gfPb9Eyebrow: "GREENFEE · 9 LOCH RESORT",
+ gfPb9HolesLabel: "9 Loch",
+ gfPb9CourseNote: "Kurs nach Verfügbarkeit",
+ gfPb9Info: "Perfekt nach Feierabend oder für den kurzen Golfausflug. Inklusive Nutzung von Driving Range & Kurzspielbereich vor der Runde.",
+ gfPb9SelectedPrefix: "Gewählte 9-Loch Runde:",
+ gfPbCanyonEyebrow: "GREENFEE · 6-LOCH ACADEMY",
+ gfPbCanyonDayBar: "Täglich (Mo – So & Feiertage)",
+ gfPbCanyonSub: "Tages-Spielrecht · Kein Handicap erforderlich",
+ gfPbCanyonSoon: "In Kürze 9 Loch verfügbar!",
+ gfPbCanyonInfo: "Ideal zum Einspielen, für Einsteiger ohne festes Handicap oder Kurzspieltraining – perfekt kombinierbar mit einer Trainerstunde.",
 
  card9Title: "9-Loch Golfrunde",
  card9Course: "Kurs nach Verfügbarkeit",
@@ -322,6 +332,16 @@ const translations = {
  gfPbCta: "Book Tee Time",
  gfPbFooterNote: "Prices per person incl. VAT · Questions?",
  gfPbSelectedPrefix: "Selected 18-hole rate:",
+ gfPb9Eyebrow: "GREEN FEE · 9-HOLE RESORT",
+ gfPb9HolesLabel: "9 Holes",
+ gfPb9CourseNote: "Course upon availability",
+ gfPb9Info: "Ideal for a relaxing round after work or a short golf getaway. Includes driving range & short-game area before your round.",
+ gfPb9SelectedPrefix: "Selected 9-hole round:",
+ gfPbCanyonEyebrow: "GREEN FEE · 6-HOLE ACADEMY",
+ gfPbCanyonDayBar: "Daily (Mon – Sun & Public Holidays)",
+ gfPbCanyonSub: "Day Playing Pass · No handicap required",
+ gfPbCanyonSoon: "9 holes available soon!",
+ gfPbCanyonInfo: "Perfect for a quick warm-up, beginners without an official handicap, or short-game practice – ideal to combine with a pro lesson.",
 
  card9Title: "9-Hole Golf Round",
  card9Course: "Course upon availability",
@@ -556,6 +576,16 @@ const translations = {
  gfPbCta: "Starttijd boeken",
  gfPbFooterNote: "Prijzen per persoon incl. btw · Vragen?",
  gfPbSelectedPrefix: "Gekozen 18-holes tarief:",
+ gfPb9Eyebrow: "GREENFEE · 9-HOLES RESORT",
+ gfPb9HolesLabel: "9 Holes",
+ gfPb9CourseNote: "Baan op basis van beschikbaarheid",
+ gfPb9Info: "Perfect na het werk of voor een kort golfuitstapje. Inclusief gebruik van Driving Range & kortspelgebied voorafgaand aan uw ronde.",
+ gfPb9SelectedPrefix: "Gekozen 9-holes ronde:",
+ gfPbCanyonEyebrow: "GREENFEE · 6-HOLES ACADEMY",
+ gfPbCanyonDayBar: "Dagelijks (ma – zo & feestdagen)",
+ gfPbCanyonSub: "Dagkaart · Geen handicap vereist",
+ gfPbCanyonSoon: "Binnenkort 9 holes beschikbaar!",
+ gfPbCanyonInfo: "Ideaal om in te spelen, voor beginners zonder officiële handicap of korte-speltraining – perfect te combineren met een les bij onze pro's.",
 
  card9Title: "9-Holes Golfronde",
  card9Course: "Baan op basis van beschikbaarheid",
@@ -803,8 +833,9 @@ function updateLanguageUI() {
  }
  });
 
- // Keep dynamic 18-hole Greenfee Preisbox synced with active language
+ // Keep dynamic 18-hole & 9-hole Greenfee Preisboxen synced with active language
  renderGreenfeePricebox();
+ renderGreenfee9Pricebox();
 }
 
 /* ==========================================================================
@@ -832,6 +863,13 @@ const gfPriceboxState = {
  tariff: 'direct',
  expanded: false
 };
+
+const gf9PriceboxPricing = {
+ weekday: 60,
+ weekend: 70
+};
+
+let gf9PriceboxDay = 'weekday';
 
 function formatEuroPrice(amount) {
  if (currentLang === 'en') return `€${amount}`;
@@ -901,6 +939,65 @@ function initGreenfeePricebox() {
  }
 
  renderGreenfeePricebox();
+ initGreenfee9Pricebox();
+}
+
+function initGreenfee9Pricebox() {
+ const box9 = document.getElementById('gf-pricebox-9');
+ if (!box9) return;
+
+ box9.querySelectorAll('[data-gf9-day]').forEach(btn => {
+ btn.addEventListener('click', () => {
+ const nextDay = btn.getAttribute('data-gf9-day');
+ if (nextDay && gf9PriceboxPricing[nextDay] !== undefined) {
+ gf9PriceboxDay = nextDay;
+ renderGreenfee9Pricebox();
+ }
+ });
+ });
+
+ const bookBtn9 = document.getElementById('gf-pb9-book-btn');
+ if (bookBtn9) {
+ bookBtn9.addEventListener('click', () => {
+ const msgEl = document.getElementById('gf-msg');
+ if (!msgEl) return;
+
+ const t = translations[currentLang] || translations.de;
+ const dayLabel = gf9PriceboxDay === 'weekend' ? t.gfPbDayWeekend : t.gfPbDayWeekday;
+ const priceText = formatEuroPrice(gf9PriceboxPricing[gf9PriceboxDay]);
+ const autoNote = `${t.gfPb9SelectedPrefix} ${dayLabel} (${priceText})`;
+
+ if (!msgEl.value.trim() || msgEl.dataset.autoTariffNote === msgEl.value.trim()) {
+ msgEl.value = autoNote;
+ msgEl.dataset.autoTariffNote = autoNote;
+ }
+ });
+ }
+
+ renderGreenfee9Pricebox();
+}
+
+function renderGreenfee9Pricebox() {
+ const box9 = document.getElementById('gf-pricebox-9');
+ if (!box9) return;
+
+ const t = translations[currentLang] || translations.de;
+ const price = gf9PriceboxPricing[gf9PriceboxDay];
+
+ box9.querySelectorAll('[data-gf9-day]').forEach(btn => {
+ const isActive = btn.getAttribute('data-gf9-day') === gf9PriceboxDay;
+ btn.classList.toggle('active', isActive);
+ btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+ });
+
+ const heroValEl = document.getElementById('gf-pb9-hero-value');
+ const heroSubEl = document.getElementById('gf-pb9-hero-sub');
+ const daySubLabel = gf9PriceboxDay === 'weekend' ? t.gfPbDayWeekendSub : t.gfPbDayWeekdaySub;
+
+ if (heroValEl) heroValEl.textContent = String(price);
+ if (heroSubEl) {
+ heroSubEl.textContent = `${t.gfPb9HolesLabel} · ${daySubLabel} · ${t.gfPb9CourseNote}`;
+ }
 }
 
 function renderGreenfeePricebox() {
