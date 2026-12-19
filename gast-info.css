@@ -847,16 +847,31 @@ img {
     transform: rotate(180deg);
 }
 
-/* Collapsible Tariffs Panel */
+/* Collapsible Tariffs Panel (Smooth Aufklapp-Box) */
 .gf-pb-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    margin-top: 0;
+    pointer-events: none;
+    transition: grid-template-rows 0.32s cubic-bezier(0.25, 0.8, 0.25, 1),
+                opacity 0.24s ease,
+                margin-top 0.32s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.gf-pb-panel.is-open {
+    grid-template-rows: 1fr;
+    opacity: 1;
     margin-top: 12px;
+    pointer-events: auto;
+}
+
+.gf-pb-panel-inner {
+    overflow: hidden;
+    min-height: 0;
     display: flex;
     flex-direction: column;
     gap: 9px;
-}
-
-.gf-pb-panel[hidden] {
-    display: none;
 }
 
 /* Non-selectable Listenpreis Reference Row */

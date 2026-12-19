@@ -934,11 +934,19 @@ function renderGreenfeePricebox() {
  heroSubEl.textContent = `${t[tariffNameKey]} · ${t.gfPbHolesLabel} · ${daySubLabel}`;
  }
 
- // Update expand/collapse state
+ // Update expand/collapse state (smooth Aufklapp-Box)
  const toggleBtn = document.getElementById('gf-pb-info-toggle');
  const panelEl = document.getElementById('gf-pb-panel');
  if (toggleBtn) toggleBtn.setAttribute('aria-expanded', gfPriceboxState.expanded ? 'true' : 'false');
- if (panelEl) panelEl.hidden = !gfPriceboxState.expanded;
+ if (panelEl) {
+ panelEl.classList.toggle('is-open', gfPriceboxState.expanded);
+ panelEl.setAttribute('aria-hidden', gfPriceboxState.expanded ? 'false' : 'true');
+ if (gfPriceboxState.expanded) {
+ panelEl.removeAttribute('inert');
+ } else {
+ panelEl.setAttribute('inert', '');
+ }
+ }
 
  // Update non-selectable Listenpreis & Partnerkarte description
  const listPriceEl = document.getElementById('gf-pb-list-price');

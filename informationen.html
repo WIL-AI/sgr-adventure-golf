@@ -13,7 +13,7 @@
  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
  
  <!-- CSS Stylesheet -->
- <link rel="stylesheet" href="gast-info.css?v=2026121901">
+ <link rel="stylesheet" href="gast-info.css?v=2026121902">
     <!-- Canonical Domain Routing: Ensure all traffic and admin sessions run on wissmannshof.golf -->
     <script>
         if (window.location.hostname.startsWith('adventure.')) {
@@ -177,7 +177,8 @@
     <span class="gf-pb-info-caret" aria-hidden="true">&#9662;</span>
    </button>
 
-   <div class="gf-pb-panel" id="gf-pb-panel" hidden>
+   <div class="gf-pb-panel" id="gf-pb-panel" aria-hidden="true" inert>
+    <div class="gf-pb-panel-inner">
     <!-- Listenpreis: ausschließlich darstellende Berechnungsbasis (nicht auswählbar) -->
     <div class="gf-pb-listprice-ref" role="note">
      <div class="gf-pb-listprice-meta">
@@ -240,6 +241,7 @@
     <p class="gf-pb-footnote" data-t="gfPbFootnote">
      Tarife sind nicht miteinander kombinierbar. Der Listenpreis dient ausschließlich darstellend als Berechnungsbasis für Partnerkarten (z. B. Golfamore). Partnerkarte oder Hotelbuchung bitte bei der Buchung angeben und am Check-in vorlegen.
     </p>
+    </div>
    </div>
 
    <a href="#kontakt" class="gf-pb-cta" id="gf-pb-book-btn" data-preselect="18-Loch" data-t="gfPbCta">Startzeit buchen</a>
@@ -852,7 +854,7 @@
  </footer>
 
  <!-- JavaScript Logic -->
- <script src="gast-info.js?v=2026121901"></script>
+ <script src="gast-info.js?v=2026121902"></script>
     <script src="cookie-consent.js?v=1794000000000"></script>
     <!-- Datenschutzkonformer SGR Live-Analytics Tracker -->
     <script src="analytics-tracker.js?v=1790864300000" defer></script>
