@@ -697,6 +697,27 @@ img {
     border-bottom: 1px solid rgba(212, 175, 55, 0.25);
 }
 
+.gf-pb-header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.gf-pb-header-badge {
+    display: inline-block;
+    flex-shrink: 0;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #163626;
+    background-color: #DFBE65;
+    padding: 4px 10px;
+    border-radius: 50px;
+    margin-top: 2px;
+}
+
 .gf-pb-eyebrow {
     display: block;
     font-size: 0.68rem;
@@ -857,7 +878,22 @@ img {
     font-variant-numeric: tabular-nums;
     display: flex;
     align-items: baseline;
+    flex-wrap: wrap;
     gap: 3px;
+}
+
+.gf-pb-save-pill {
+    margin-left: 10px;
+    align-self: center;
+    font-family: var(--font-body);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: #7A5C18;
+    background-color: rgba(184, 150, 62, 0.2);
+    border: 1px solid rgba(184, 150, 62, 0.35);
+    padding: 4px 10px;
+    border-radius: 50px;
 }
 
 .gf-pb-price-currency {
@@ -1191,7 +1227,10 @@ img {
 .abos-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 36px;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    align-items: start;
 }
 
 .abo-card {

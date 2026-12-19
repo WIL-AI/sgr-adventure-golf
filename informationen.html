@@ -13,7 +13,7 @@
  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
  
  <!-- CSS Stylesheet -->
- <link rel="stylesheet" href="gast-info.css?v=2026121903">
+ <link rel="stylesheet" href="gast-info.css?v=2026121904">
     <!-- Canonical Domain Routing: Ensure all traffic and admin sessions run on wissmannshof.golf -->
     <script>
         if (window.location.hostname.startsWith('adventure.')) {
@@ -337,50 +337,88 @@
 
  <div class="abos-grid">
  
- <!-- 18-Loch Abo -->
- <div class="abo-card">
- <div class="abo-badge" data-t="badge5plus1">5 + 1 Gratis</div>
- <div class="abo-icon"></div>
- <h3 data-t="abo18Title">18-Loch Abo (6 Runden)</h3>
- <p class="abo-desc" data-t="abo18Desc">Volle 18-Loch Runden auf dem 18-Loch Resort Course mit echtem Preisvorteil.</p>
- 
- <div class="abo-pricing">
- <div class="abo-price-item">
- <span class="abo-type" data-t="aboWeekday">Wochentags (Mo.–Fr.)</span>
- <span class="abo-sum">500 €</span>
- <span class="abo-saving" data-t="abo18SaveWk">(Sie sparen 100 €!)</span>
- </div>
- <div class="abo-price-item">
- <span class="abo-type" data-t="aboAllDays">Alle Tage inkl. Wochenende</span>
- <span class="abo-sum">550 €</span>
- <span class="abo-saving" data-t="abo18SaveAll">(Sie sparen 110 €!)</span>
- </div>
- </div>
- 
- <a href="#kontakt" class="btn btn-primary btn-block" data-preselect="18-Loch Abo" data-t="btnAbo18">18-Loch Abo anfragen</a>
+ <!-- 18-Loch Abo (Preisbox im einheitlichen Design) -->
+ <div class="gf-pricebox" id="abo-pricebox-18">
+  <div class="gf-pb-header">
+   <div class="gf-pb-header-row">
+    <div>
+     <span class="gf-pb-eyebrow" data-t="aboPb18Eyebrow">5 + 1 ABO · 18 LOCH CHAMPIONSHIP</span>
+     <h3 class="gf-pb-title" data-t="abo18Title">18-Loch Abo (6 Runden)</h3>
+    </div>
+    <span class="gf-pb-header-badge" data-t="badge5plus1">5 + 1 Gratis</span>
+   </div>
+  </div>
+
+  <div class="gf-pb-body">
+   <span class="gf-pb-section-label" data-t="aboPbDaysLabel">GÜLTIGKEIT</span>
+   <div class="gf-pb-day-toggle" role="group" aria-label="Gültigkeit 18-Loch Abo wählen">
+    <button type="button" class="gf-pb-day-btn active" data-abo18-day="weekday" aria-pressed="true" data-t="aboWeekday">Wochentags (Mo.–Fr.)</button>
+    <button type="button" class="gf-pb-day-btn" data-abo18-day="all" aria-pressed="false" data-t="aboAllDays">Alle Tage inkl. Wochenende</button>
+   </div>
+
+   <div class="gf-pb-hero-price" aria-live="polite">
+    <div class="gf-pb-price-amount">
+     <span id="abo18-hero-value">500</span><span class="gf-pb-price-currency">€</span>
+     <span class="gf-pb-save-pill" id="abo18-save-pill">Sie sparen 100 €!</span>
+    </div>
+    <div class="gf-pb-price-sub" id="abo18-hero-sub">6 Runden à 18 Loch · rechnerisch 83,33 € / Runde · Mo.–Fr.</div>
+   </div>
+
+   <div class="gf-pb-static-info">
+    <i class="gf-pb-info-icon" aria-hidden="true">i</i>
+    <div class="gf-pb-static-info-content">
+     <span data-t="abo18Desc">Volle 18-Loch Runden auf dem 18-Loch Resort Course mit echtem Preisvorteil.</span>
+    </div>
+   </div>
+
+   <a href="#kontakt" class="gf-pb-cta" id="abo18-book-btn" data-preselect="18-Loch Abo" data-t="btnAbo18">18-Loch Abo anfragen</a>
+
+   <p class="gf-pb-footer-note">
+    <span data-t="aboPbFooterNote">Preise inkl. MwSt. · Fragen?</span> <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a>
+   </p>
+  </div>
  </div>
 
- <!-- 9-Loch Abo -->
- <div class="abo-card">
- <div class="abo-badge" data-t="badge5plus1">5 + 1 Gratis</div>
- <div class="abo-icon"></div>
- <h3 data-t="abo9Title">9-Loch Abo (6 Runden)</h3>
- <p class="abo-desc" data-t="abo9Desc">6 flexible 9-Loch Runden für schnelle Runden unter der Woche oder am Wochenende.</p>
- 
- <div class="abo-pricing">
- <div class="abo-price-item">
- <span class="abo-type" data-t="aboWeekday">Wochentags (Mo.–Fr.)</span>
- <span class="abo-sum">300 €</span>
- <span class="abo-saving" data-t="abo9SaveWk">(Sie sparen 60 €!)</span>
- </div>
- <div class="abo-price-item">
- <span class="abo-type" data-t="aboAllDays">Alle Tage inkl. Wochenende</span>
- <span class="abo-sum">350 €</span>
- <span class="abo-saving" data-t="abo9SaveAll">(Sie sparen 70 €!)</span>
- </div>
- </div>
- 
- <a href="#kontakt" class="btn btn-outline-dark btn-block" data-preselect="9-Loch Abo" data-t="btnAbo9">9-Loch Abo anfragen</a>
+ <!-- 9-Loch Abo (Preisbox im einheitlichen Design) -->
+ <div class="gf-pricebox gf-pricebox-secondary" id="abo-pricebox-9">
+  <div class="gf-pb-header">
+   <div class="gf-pb-header-row">
+    <div>
+     <span class="gf-pb-eyebrow" data-t="aboPb9Eyebrow">5 + 1 ABO · 9 LOCH RESORT</span>
+     <h3 class="gf-pb-title" data-t="abo9Title">9-Loch Abo (6 Runden)</h3>
+    </div>
+    <span class="gf-pb-header-badge" data-t="badge5plus1">5 + 1 Gratis</span>
+   </div>
+  </div>
+
+  <div class="gf-pb-body">
+   <span class="gf-pb-section-label" data-t="aboPbDaysLabel">GÜLTIGKEIT</span>
+   <div class="gf-pb-day-toggle" role="group" aria-label="Gültigkeit 9-Loch Abo wählen">
+    <button type="button" class="gf-pb-day-btn active" data-abo9-day="weekday" aria-pressed="true" data-t="aboWeekday">Wochentags (Mo.–Fr.)</button>
+    <button type="button" class="gf-pb-day-btn" data-abo9-day="all" aria-pressed="false" data-t="aboAllDays">Alle Tage inkl. Wochenende</button>
+   </div>
+
+   <div class="gf-pb-hero-price" aria-live="polite">
+    <div class="gf-pb-price-amount">
+     <span id="abo9-hero-value">300</span><span class="gf-pb-price-currency">€</span>
+     <span class="gf-pb-save-pill" id="abo9-save-pill">Sie sparen 60 €!</span>
+    </div>
+    <div class="gf-pb-price-sub" id="abo9-hero-sub">6 Runden à 9 Loch · rechnerisch 50,00 € / Runde · Mo.–Fr.</div>
+   </div>
+
+   <div class="gf-pb-static-info">
+    <i class="gf-pb-info-icon" aria-hidden="true">i</i>
+    <div class="gf-pb-static-info-content">
+     <span data-t="abo9Desc">6 flexible 9-Loch Runden für schnelle Runden unter der Woche oder am Wochenende.</span>
+    </div>
+   </div>
+
+   <a href="#kontakt" class="gf-pb-cta gf-pb-cta-outline" id="abo9-book-btn" data-preselect="9-Loch Abo" data-t="btnAbo9">9-Loch Abo anfragen</a>
+
+   <p class="gf-pb-footer-note">
+    <span data-t="aboPbFooterNote">Preise inkl. MwSt. · Fragen?</span> <a href="tel:+495543999335">+49 (0) 55 43 / 999 335</a>
+   </p>
+  </div>
  </div>
 
  </div>
@@ -870,7 +908,7 @@
  </footer>
 
  <!-- JavaScript Logic -->
- <script src="gast-info.js?v=2026121903"></script>
+ <script src="gast-info.js?v=2026121904"></script>
     <script src="cookie-consent.js?v=1794000000000"></script>
     <!-- Datenschutzkonformer SGR Live-Analytics Tracker -->
     <script src="analytics-tracker.js?v=1790864300000" defer></script>

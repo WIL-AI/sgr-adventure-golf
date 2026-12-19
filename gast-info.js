@@ -130,6 +130,15 @@ const translations = {
  abo9SaveWk: "(Sie sparen 60 €!)",
  abo9SaveAll: "(Sie sparen 70 €!)",
  btnAbo9: "9-Loch Abo anfragen",
+ aboPb18Eyebrow: "5 + 1 ABO · 18 LOCH CHAMPIONSHIP",
+ aboPb9Eyebrow: "5 + 1 ABO · 9 LOCH RESORT",
+ aboPbDaysLabel: "GÜLTIGKEIT",
+ aboPbFooterNote: "Preise inkl. MwSt. · Fragen?",
+ aboPbSaveTpl: "Sie sparen {save}!",
+ aboPb18SubTpl: "6 Runden à 18 Loch · rechnerisch {perRound} / Runde · {dayLabel}",
+ aboPb9SubTpl: "6 Runden à 9 Loch · rechnerisch {perRound} / Runde · {dayLabel}",
+ aboPb18SelectedPrefix: "Gewähltes 18-Loch Abo (5+1):",
+ aboPb9SelectedPrefix: "Gewähltes 9-Loch Abo (5+1):",
 
  tagEquipment: "Komfort auf der Runde",
  equipHeading: "E-Carts, Trolleys & Leihschläger",
@@ -373,6 +382,15 @@ const translations = {
  abo9SaveWk: "(You save €60!)",
  abo9SaveAll: "(You save €70!)",
  btnAbo9: "Inquire 9-Hole Pass",
+ aboPb18Eyebrow: "5 + 1 PASS · 18-HOLE CHAMPIONSHIP",
+ aboPb9Eyebrow: "5 + 1 PASS · 9-HOLE RESORT",
+ aboPbDaysLabel: "VALIDITY",
+ aboPbFooterNote: "Prices incl. VAT · Questions?",
+ aboPbSaveTpl: "You save {save}!",
+ aboPb18SubTpl: "6 rounds of 18 holes · equiv. {perRound} / round · {dayLabel}",
+ aboPb9SubTpl: "6 rounds of 9 holes · equiv. {perRound} / round · {dayLabel}",
+ aboPb18SelectedPrefix: "Selected 18-hole pass (5+1):",
+ aboPb9SelectedPrefix: "Selected 9-hole pass (5+1):",
 
  tagEquipment: "On-Course Comfort",
  equipHeading: "E-Carts, Trolleys & Rental Clubs",
@@ -617,6 +635,15 @@ const translations = {
  abo9SaveWk: "(U bespaart € 60!)",
  abo9SaveAll: "(U bespaart € 70!)",
  btnAbo9: "9-Holes abonnement aanvragen",
+ aboPb18Eyebrow: "5 + 1 ABONNEMENT · 18-HOLES CHAMPIONSHIP",
+ aboPb9Eyebrow: "5 + 1 ABONNEMENT · 9-HOLES RESORT",
+ aboPbDaysLabel: "GELDIGHEID",
+ aboPbFooterNote: "Prijzen incl. btw · Vragen?",
+ aboPbSaveTpl: "U bespaart {save}!",
+ aboPb18SubTpl: "6 rondes van 18 holes · omgerekend {perRound} / ronde · {dayLabel}",
+ aboPb9SubTpl: "6 rondes van 9 holes · omgerekend {perRound} / ronde · {dayLabel}",
+ aboPb18SelectedPrefix: "Gekozen 18-holes abonnement (5+1):",
+ aboPb9SelectedPrefix: "Gekozen 9-holes abonnement (5+1):",
 
  tagEquipment: "Comfort tijdens uw ronde",
  equipHeading: "E-Carts, Trolleys & Huurclubs",
@@ -833,9 +860,10 @@ function updateLanguageUI() {
  }
  });
 
- // Keep dynamic 18-hole & 9-hole Greenfee Preisboxen synced with active language
+ // Keep dynamic 18-hole, 9-hole & Abo Preisboxen synced with active language
  renderGreenfeePricebox();
  renderGreenfee9Pricebox();
+ renderAboPriceboxes();
 }
 
 /* ==========================================================================
@@ -940,6 +968,7 @@ function initGreenfeePricebox() {
 
  renderGreenfeePricebox();
  initGreenfee9Pricebox();
+ initAboPriceboxes();
 }
 
 function initGreenfee9Pricebox() {
@@ -998,6 +1027,114 @@ function renderGreenfee9Pricebox() {
  if (heroSubEl) {
  heroSubEl.textContent = `${t.gfPb9HolesLabel} · ${daySubLabel} · ${t.gfPb9CourseNote}`;
  }
+}
+
+/* ==========================================================================
+ 0b. Interactive 5+1 Abo Preisboxen (18-Hole & 9-Hole)
+ ========================================================================== */
+const aboPriceboxPricing = {
+ abo18: {
+ weekday: { total: 500, save: 100, perRound: 83.33 },
+ all: { total: 550, save: 110, perRound: 91.67 }
+ },
+ abo9: {
+ weekday: { total: 300, save: 60, perRound: 50.00 },
+ all: { total: 350, save: 70, perRound: 58.33 }
+ }
+};
+
+const aboPriceboxState = {
+ abo18: 'weekday',
+ abo9: 'weekday'
+};
+
+function formatEuroDecimal(amount) {
+ const formatted = currentLang === 'en'
+ ? amount.toFixed(2)
+ : amount.toFixed(2).replace('.', ',');
+ if (currentLang === 'en') return `€${formatted}`;
+ if (currentLang === 'nl') return `€ ${formatted}`;
+ return `${formatted} €`;
+}
+
+function initAboPriceboxes() {
+ const configs = [
+ { key: 'abo18', boxId: 'abo-pricebox-18', attr: 'data-abo18-day', btnId: 'abo18-book-btn', prefixKey: 'aboPb18SelectedPrefix' },
+ { key: 'abo9', boxId: 'abo-pricebox-9', attr: 'data-abo9-day', btnId: 'abo9-book-btn', prefixKey: 'aboPb9SelectedPrefix' }
+ ];
+
+ configs.forEach(cfg => {
+ const box = document.getElementById(cfg.boxId);
+ if (!box) return;
+
+ box.querySelectorAll(`[${cfg.attr}]`).forEach(btn => {
+ btn.addEventListener('click', () => {
+ const nextDay = btn.getAttribute(cfg.attr);
+ if (nextDay && aboPriceboxPricing[cfg.key][nextDay]) {
+ aboPriceboxState[cfg.key] = nextDay;
+ renderAboPriceboxes();
+ }
+ });
+ });
+
+ const bookBtn = document.getElementById(cfg.btnId);
+ if (bookBtn) {
+ bookBtn.addEventListener('click', () => {
+ const msgEl = document.getElementById('gf-msg');
+ if (!msgEl) return;
+
+ const t = translations[currentLang] || translations.de;
+ const mode = aboPriceboxState[cfg.key];
+ const data = aboPriceboxPricing[cfg.key][mode];
+ const dayLabel = mode === 'all' ? t.aboAllDays : t.aboWeekday;
+ const autoNote = `${t[cfg.prefixKey]} ${dayLabel} (${formatEuroPrice(data.total)})`;
+
+ if (!msgEl.value.trim() || msgEl.dataset.autoTariffNote === msgEl.value.trim()) {
+ msgEl.value = autoNote;
+ msgEl.dataset.autoTariffNote = autoNote;
+ }
+ });
+ }
+ });
+
+ renderAboPriceboxes();
+}
+
+function renderAboPriceboxes() {
+ const t = translations[currentLang] || translations.de;
+ const configs = [
+ { key: 'abo18', boxId: 'abo-pricebox-18', attr: 'data-abo18-day', valId: 'abo18-hero-value', saveId: 'abo18-save-pill', subId: 'abo18-hero-sub', subTplKey: 'aboPb18SubTpl' },
+ { key: 'abo9', boxId: 'abo-pricebox-9', attr: 'data-abo9-day', valId: 'abo9-hero-value', saveId: 'abo9-save-pill', subId: 'abo9-hero-sub', subTplKey: 'aboPb9SubTpl' }
+ ];
+
+ configs.forEach(cfg => {
+ const box = document.getElementById(cfg.boxId);
+ if (!box) return;
+
+ const mode = aboPriceboxState[cfg.key];
+ const data = aboPriceboxPricing[cfg.key][mode];
+ const dayLabel = mode === 'all' ? t.aboAllDays : t.aboWeekday;
+
+ box.querySelectorAll(`[${cfg.attr}]`).forEach(btn => {
+ const isActive = btn.getAttribute(cfg.attr) === mode;
+ btn.classList.toggle('active', isActive);
+ btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+ });
+
+ const valEl = document.getElementById(cfg.valId);
+ const saveEl = document.getElementById(cfg.saveId);
+ const subEl = document.getElementById(cfg.subId);
+
+ if (valEl) valEl.textContent = String(data.total);
+ if (saveEl && t.aboPbSaveTpl) {
+ saveEl.textContent = t.aboPbSaveTpl.replace('{save}', formatEuroPrice(data.save));
+ }
+ if (subEl && t[cfg.subTplKey]) {
+ subEl.textContent = t[cfg.subTplKey]
+ .replace('{perRound}', formatEuroDecimal(data.perRound))
+ .replace('{dayLabel}', dayLabel);
+ }
+ });
 }
 
 function renderGreenfeePricebox() {
